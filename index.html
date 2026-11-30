@@ -29,6 +29,11 @@
   .hp-bar{height:10px; background:var(--line); border-radius:6px; overflow:hidden;}
   .hp-fill{height:100%; background:var(--danger); width:100%; transition:width .25s;}
 
+  .player-row{display:flex; align-items:center; gap:14px; margin-top:10px;}
+  .player{font-size:32px;}
+  .hp-fill.player{background:var(--accent);}
+  #btn-restart{flex:1; background:var(--danger); font-weight:700;}
+
   .target{
     margin-top:12px; text-align:center; background:#171a21; border:1px dashed var(--line);
     border-radius:12px; padding:12px;
@@ -75,7 +80,7 @@
 <body>
 
   <h1>Chinese Trainer</h1>
-  <div class="sub">Draw the character</div>
+  <div class="sub">Draw character to attack the monster</div>
 
   <div class="battle">
     <div class="enemy-row">
@@ -85,8 +90,15 @@
         <div class="hp-bar"><div class="hp-fill" id="hp-fill"></div></div>
       </div>
     </div>
+    <div class="player-row">
+        <div class="player">❤️</div>
+        <div class="hp-wrap">
+            <div class="hp-label"><span>Your HP</span><span id="player-hp-text">3 / 3</span></div>
+            <div class="hp-bar"><div class="hp-fill" id="player-hp-fill"></div></div>
+        </div>
+    </div>
     <div class="target">
-      <div class="ch" id="target-ch">—</div>
+
       <div class="meta" id="target-meta">loading…</div>
     </div>
   </div>
@@ -96,9 +108,11 @@
     <div class="chips" id="chips"></div>
     <div class="feedback" id="feedback"></div>
     <div class="controls">
-      <button id="btn-clear">Clear</button>
-      <button id="btn-undo">Undo</button>
-      <button id="btn-skip">Skip ⏭</button>
+        <button id="btn-submit">Submit</button>
+        <button id="btn-clear">Clear</button>
+        <button id="btn-undo">Undo</button>
+        <button id="btn-skip">Skip ⏭</button>
+        <button id="btn-restart">Restart 🔁</button>
     </div>
     <div class="stats">
       <div>Wave <b id="wave">1</b></div>
@@ -135,7 +149,9 @@
   ];
 
   const HITS_TO_KILL = 3;
-  const state = { wave:1, score:0, hp:HITS_TO_KILL, current:null, pad:null, locked:false };
+  const PLAYER_MAX_HP = 3;
+  const TOTAL_CARDS = DECK.length;
+  const state = { queue: [], current: null, wave:1, score:0, enemy_hp:TOTAL_CARDS, player_hp:PLAYER_MAX_HP, gameOver: false, current:null, pad:null, locked:false };
 
   const $ = id => document.getElementById(id);
 
@@ -144,10 +160,52 @@
     do { next = DECK[Math.floor(Math.random()*DECK.length)]; }
     while (DECK.length > 1 && state.current && next.ch === state.current.ch);
     state.current = next;
-    $("target-ch").textContent = next.ch;
     $("target-meta").textContent = `${next.py} — ${next.mean}`;
     $("chips").innerHTML = "";
     setFeedback("", "");
+  }
+
+  function shuffle(arr){
+    if(!Array.isArray(arr)) return [];
+    const a = arr.slice();
+
+    for (let i = a.length - 1; i > 0; i--){
+      const j = Math.floor(Math.random() * (i + 1));
+      //[a[i], a[j]] = a[j], a[i];
+      const temp = a[i];
+      a[i] = a[j];
+      a[j] = temp;
+    }
+    return a;
+  }
+
+  function startGame(){
+    state.queue = shuffle(DECK);
+    state.score = 0;
+    state.player_hp = PLAYER_MAX_HP;
+    state.gameOver = false;
+    $("score").textContent = 0;
+    $("btn-restart").style.display = "none";
+    nextCard();
+    updateEnemyHp();
+    updatePlayerHp();
+  }
+
+  function nextCard(){
+    if(state.queue.length === 0){
+      winGame();
+      return;
+    }
+    state.current = state.queue[0];
+    $("target-meta").textContent = `${state.current.py} — ${state.current.mean}`;
+    setFeedback("", "");
+    $("chips").innerHTML = "";
+  }
+
+  function winGame(){
+    state.gameOver = true;
+    setFeedback(`Victory! You defeated the monster!`, "good");
+    $("btn-restart").style.display = "";
   }
 
   function setFeedback(msg, cls){
@@ -166,38 +224,85 @@
     });
   }
 
-  function updateHp(){
-    $("hp-text").textContent = `${state.hp} / ${HITS_TO_KILL}`;
-    $("hp-fill").style.width = (state.hp / HITS_TO_KILL * 100) + "%";
+  function updateEnemyHp(){
+    $("hp-text").textContent = `${state.queue.length} / ${TOTAL_CARDS}`;
+    $("hp-fill").style.width = (state.queue.length / TOTAL_CARDS * 100) + "%";
+  }
+  function updatePlayerHp(){
+    $("player-hp-text").textContent = `${state.player_hp} / ${PLAYER_MAX_HP}`;
+    $("player-hp-fill").style.width = (state.player_hp / PLAYER_MAX_HP * 100) + "%";
   }
 
   function onHit(){
-    state.hp--; state.score++;
+    state.enemy_hp--; state.score++;
     $("score").textContent = state.score;
-    updateHp();
+    updateEnemyHp();
     setFeedback(`✅ Correct! ${state.current.ch} = ${state.current.py} (${state.current.mean})`, "good");
     if (state.pad) state.pad.clear();
-
-    if (state.hp <= 0){
-      state.wave++;
-      $("wave").textContent = state.wave;
-      state.hp = HITS_TO_KILL;
-      $("enemy").textContent = "💥";
-      setTimeout(() => { $("enemy").textContent = "👾"; updateHp(); pickChar(); }, 700);
-    } else {
-      setTimeout(pickChar, 700);
-    }
+    nextCard();
+    // if (state.enemy_hp <= 0){
+    //   state.wave++;
+    //   //$("wave").textContent = state.wave;
+    //   state.hp = HITS_TO_KILL;
+    //   $("enemy").textContent = "💥";
+    //   setTimeout(() => { $("enemy").textContent = "👾"; updateEnemyHp(); pickChar(); }, 700);
+    // } else {
+    //   setTimeout(pickChar, 700);
+    // }
   }
 
   function handleResults(results){
     if (!results || !results.length) return;
-    renderChips(results);
+
     const guesses = results.map(r => r.char);
     if (guesses.includes(state.current.ch)){
+      //Correct remove card from queue and hit enemy
+      state.queue.shift();
       onHit();
     } else {
+      state.queue.push(state.queue.shift());
+      state.player_hp--;
+      updatePlayerHp();
+
+      if(state.player_hp <= 0){
+        state.gameOver = true;
+        setFeedback(`GAME OVER!`, "bad");
+        $("btn-restart").style.display = "";
+        return;
+      }
       setFeedback(`Not quite — closest: ${results[0].char}`, "bad");
     }
+  }
+
+  function restartGame(){
+    startGame();
+//     state.player_hp = PLAYER_MAX_HP;
+//     state.hp = HITS_TO_KILL;
+//     state.wave = 1;
+//     state.score = 0;
+//     state.gameOver = false;
+//
+//     $("wave").textContent = 1;
+//     $("score").textContent = 0;
+//     $("btn-restart").style.display = "none";
+//
+//     updateHp(); updatePlayerHp();
+//     if(state.pad) state.pad.clear();
+//     pickChar();
+  }
+
+  function submitGuess() {
+    if(!state.pad || state.submitting || state.gameOver)
+      return;
+
+    const strokes = state.pad.getStrokes();
+    if(strokes.length === 0) {
+      setFeedback(`Draw a character`, "bad");
+      return;
+    }
+    state.pad.recognize().then((results) => {
+      handleResults(results);
+    });
   }
 
   async function initRecognizer(){
@@ -208,19 +313,21 @@
     try {
       state.pad = await HanScribe.create({
         element: document.getElementById("pad"),
-        onRecognize: handleResults,
         topK: 8,
         strokeColor: "#1f232c",
         strokeWidth: 4,
       });
       $("status").textContent = "Ready — draw the target character.";
-      pickChar(); updateHp();
+      $("btn-restart").style.display = "none";
+      startGame();
     } catch (err){
       console.error(err);
       $("status").textContent = "Model could not start: " + err.message;
     }
   }
 
+  $("btn-restart").onclick = () => restartGame();
+  $("btn-submit").onclick = () => submitGuess();
   $("btn-clear").onclick = () => state.pad && state.pad.clear();
   $("btn-undo").onclick = () => state.pad && state.pad.undo();
   $("btn-skip").onclick = () => { if (state.pad) state.pad.clear(); pickChar(); };
