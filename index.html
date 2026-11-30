@@ -342,9 +342,15 @@
   }
 
   function onHit(){
-    state.enemy_hp--; state.score++;
-    $("score").textContent = state.score;
-    updateEnemyHp();
+    if(!state.revealed){
+      state.queue.shift();
+      state.enemy_hp--; state.score++;
+      $("score").textContent = state.score;
+      updateEnemyHp();
+    }
+    else{
+      state.queue.push(state.queue.shift());
+    } 
     setFeedback(`✅ Correct! ${state.current.word} = ${state.current.py} (${state.current.mean}) now next word!`, "good");
     if (state.pad) state.pad.clear();
     nextCard();
@@ -375,8 +381,6 @@
       state.revealed = true;
       if(state.pad) state.pad.clear();
       showTarget();
-      //state.queue.push(state.queue.shift());
-      //nextCard()
       setFeedback(`Not quite — closest: ${results[0].char} draw: ${state.current.word} to move on`, "bad");
   }
 
@@ -396,8 +400,6 @@
         setFeedback(`Good! Now the next one aswell`, "good");
       } else {
         //Whole word completed
-        
-        state.queue.shift();
         onHit();
       }
     } else {
