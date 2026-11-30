@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>Chinse Trainer</title>
+<style>
+  :root{
+    --bg:#14161c; --panel:#1f232c; --ink:#f2f4f8; --muted:#9aa3b2;
+    --accent:#4fc38a; --danger:#e06c6c; --line:#2e3440;
+  }
+  *{box-sizing:border-box; -webkit-tap-highlight-color:transparent;}
+  body{
+    margin:0; min-height:100vh; background:var(--bg); color:var(--ink);
+    font-family:"Noto Sans SC", system-ui, -apple-system, "PingFang SC", sans-serif;
+    display:flex; flex-direction:column; align-items:center; padding:16px;
+  }
+  h1{font-size:20px; margin:4px 0 2px; letter-spacing:1px;}
+  .sub{color:var(--muted); font-size:13px; margin-bottom:14px;}
+
+  .battle{
+    width:100%; max-width:420px; background:var(--panel); border:1px solid var(--line);
+    border-radius:16px; padding:14px; margin-bottom:14px;
+  }
+  .enemy-row{display:flex; align-items:center; gap:14px;}
+  .enemy{font-size:44px; line-height:1;}
+  .hp-wrap{flex:1;}
+  .hp-label{font-size:12px; color:var(--muted); margin-bottom:4px; display:flex; justify-content:space-between;}
+  .hp-bar{height:10px; background:var(--line); border-radius:6px; overflow:hidden;}
+  .hp-fill{height:100%; background:var(--danger); width:100%; transition:width .25s;}
+
+  .target{
+    margin-top:12px; text-align:center; background:#171a21; border:1px dashed var(--line);
+    border-radius:12px; padding:12px;
+  }
+  .target .ch{font-size:56px; line-height:1.1;}
+  .target .meta{color:var(--muted); font-size:15px; margin-top:4px;}
+
+  .pad-wrap{
+    width:100%; max-width:420px; background:var(--panel); border:1px solid var(--line);
+    border-radius:16px; padding:12px; margin-bottom:12px;
+  }
+  #pad{
+    width:100%; aspect-ratio:1/1; background:#fff; border-radius:12px; position:relative;
+    touch-action:none;
+    background-image:
+      linear-gradient(#eef0f3 1px, transparent 1px),
+      linear-gradient(90deg, #eef0f3 1px, transparent 1px);
+    background-size:25% 25%;
+  }
+  #pad canvas{display:block; width:100% !important; height:100% !important;}
+
+  .chips{display:flex; flex-wrap:wrap; gap:8px; min-height:34px; margin:10px 0;}
+  .chip{
+    background:#262c37; border:1px solid var(--line); border-radius:10px;
+    padding:6px 12px; font-size:18px;
+  }
+  .chip.top{border-color:var(--accent); color:var(--accent);}
+
+  .feedback{min-height:22px; font-size:15px; text-align:center; margin:6px 0;}
+  .feedback.good{color:var(--accent);}
+  .feedback.bad{color:var(--muted);}
+
+  .controls{display:flex; gap:10px; margin-top:6px;}
+  button{
+    background:#2a313d; color:var(--ink); border:1px solid var(--line); border-radius:10px;
+    padding:10px 16px; font-size:15px; cursor:pointer;
+  }
+  button:active{background:#353d4b;}
+  .status{font-size:13px; color:var(--muted); margin-top:10px;}
+  .stats{display:flex; gap:18px; font-size:13px; color:var(--muted); margin-top:6px;}
+  .stats b{color:var(--ink);}
+</style>
+</head>
+<body>
+
+  <h1>Chinese Trainer</h1>
+  <div class="sub">Draw the character</div>
+
+  <div class="battle">
+    <div class="enemy-row">
+      <div class="enemy" id="enemy">👾</div>
+      <div class="hp-wrap">
+        <div class="hp-label"><span>Enemy HP</span><span id="hp-text">3 / 3</span></div>
+        <div class="hp-bar"><div class="hp-fill" id="hp-fill"></div></div>
+      </div>
+    </div>
+    <div class="target">
+      <div class="ch" id="target-ch">—</div>
+      <div class="meta" id="target-meta">loading…</div>
+    </div>
+  </div>
+
+  <div class="pad-wrap">
+    <div id="pad"></div>
+    <div class="chips" id="chips"></div>
+    <div class="feedback" id="feedback"></div>
+    <div class="controls">
+      <button id="btn-clear">Clear</button>
+      <button id="btn-undo">Undo</button>
+      <button id="btn-skip">Skip ⏭</button>
+    </div>
+    <div class="stats">
+      <div>Wave <b id="wave">1</b></div>
+      <div>Hits <b id="score">0</b></div>
+    </div>
+    <div class="status" id="status">Loading handwriting model…</div>
+  </div>
+
+  <!-- HanScribe: offline CJK handwriting recognizer (MIT). Model fetched from jsDelivr on first load. -->
+  <script src="https://fastly.jsdelivr.net/npm/hanscribe@0.4.0/dist/hanscribe.umd.js"></script>
+  <script>
+  // ===== Character deck (swap this for your own HSK list later) =====
+  const DECK = [
+    {ch:"你", py:"nǐ",  mean:"you"},
+    {ch:"好", py:"hǎo", mean:"good"},
+    {ch:"我", py:"wǒ",  mean:"I / me"},
+    {ch:"他", py:"tā",  mean:"he"},
+    {ch:"大", py:"dà",  mean:"big"},
+    {ch:"小", py:"xiǎo",mean:"small"},
+    {ch:"水", py:"shuǐ",mean:"water"},
+    {ch:"火", py:"huǒ", mean:"fire"},
+    {ch:"山", py:"shān",mean:"mountain"},
+    {ch:"人", py:"rén", mean:"person"},
+    {ch:"日", py:"rì",  mean:"sun / day"},
+    {ch:"月", py:"yuè", mean:"moon / month"},
+    {ch:"口", py:"kǒu", mean:"mouth"},
+    {ch:"手", py:"shǒu",mean:"hand"},
+    {ch:"心", py:"xīn", mean:"heart"},
+    {ch:"中", py:"zhōng",mean:"middle / China"},
+    {ch:"学", py:"xué", mean:"study"},
+    {ch:"生", py:"shēng",mean:"student"},
+    {ch:"马", py:"mǎ",  mean:"horse"},
+    {ch:"书", py:"shū",  mean:"book"},
+  ];
+
+  const HITS_TO_KILL = 3;
+  const state = { wave:1, score:0, hp:HITS_TO_KILL, current:null, pad:null, locked:false };
+
+  const $ = id => document.getElementById(id);
+
+  function pickChar(){
+    let next;
+    do { next = DECK[Math.floor(Math.random()*DECK.length)]; }
+    while (DECK.length > 1 && state.current && next.ch === state.current.ch);
+    state.current = next;
+    $("target-ch").textContent = next.ch;
+    $("target-meta").textContent = `${next.py} — ${next.mean}`;
+    $("chips").innerHTML = "";
+    setFeedback("", "");
+  }
+
+  function setFeedback(msg, cls){
+    const f = $("feedback");
+    f.textContent = msg;
+    f.className = "feedback" + (cls ? " " + cls : "");
+  }
+
+  function renderChips(results){
+    $("chips").innerHTML = "";
+    results.forEach((r, i) => {
+      const el = document.createElement("div");
+      el.className = "chip" + (i === 0 ? " top" : "");
+      el.textContent = r.char;
+      $("chips").appendChild(el);
+    });
+  }
+
+  function updateHp(){
+    $("hp-text").textContent = `${state.hp} / ${HITS_TO_KILL}`;
+    $("hp-fill").style.width = (state.hp / HITS_TO_KILL * 100) + "%";
+  }
+
+  function onHit(){
+    state.hp--; state.score++;
+    $("score").textContent = state.score;
+    updateHp();
+    setFeedback(`✅ Correct! ${state.current.ch} = ${state.current.py} (${state.current.mean})`, "good");
+    if (state.pad) state.pad.clear();
+
+    if (state.hp <= 0){
+      state.wave++;
+      $("wave").textContent = state.wave;
+      state.hp = HITS_TO_KILL;
+      $("enemy").textContent = "💥";
+      setTimeout(() => { $("enemy").textContent = "👾"; updateHp(); pickChar(); }, 700);
+    } else {
+      setTimeout(pickChar, 700);
+    }
+  }
+
+  function handleResults(results){
+    if (!results || !results.length) return;
+    renderChips(results);
+    const guesses = results.map(r => r.char);
+    if (guesses.includes(state.current.ch)){
+      onHit();
+    } else {
+      setFeedback(`Not quite — closest: ${results[0].char}`, "bad");
+    }
+  }
+
+  async function initRecognizer(){
+    if (typeof HanScribe === "undefined"){
+      $("status").textContent = "Recognizer failed to load (check internet on first load).";
+      return;
+    }
+    try {
+      state.pad = await HanScribe.create({
+        element: document.getElementById("pad"),
+        onRecognize: handleResults,
+        topK: 8,
+        strokeColor: "#1f232c",
+        strokeWidth: 4,
+      });
+      $("status").textContent = "Ready — draw the target character.";
+      pickChar(); updateHp();
+    } catch (err){
+      console.error(err);
+      $("status").textContent = "Model could not start: " + err.message;
+    }
+  }
+
+  $("btn-clear").onclick = () => state.pad && state.pad.clear();
+  $("btn-undo").onclick = () => state.pad && state.pad.undo();
+  $("btn-skip").onclick = () => { if (state.pad) state.pad.clear(); pickChar(); };
+
+  initRecognizer();
+  </script>
+</body>
+</html>
