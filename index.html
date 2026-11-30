@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
-<title>Chinse Trainer</title>
+<title>Hanzi Battler</title>
 <style>
   :root{
     --bg:#14161c; --panel:#1f232c; --ink:#f2f4f8; --muted:#9aa3b2;
@@ -54,13 +54,6 @@
     background-size:25% 25%;
   }
   #pad canvas{display:block; width:100% !important; height:100% !important;}
-
-  .chips{display:flex; flex-wrap:wrap; gap:8px; min-height:34px; margin:10px 0;}
-  .chip{
-    background:#262c37; border:1px solid var(--line); border-radius:10px;
-    padding:6px 12px; font-size:18px;
-  }
-  .chip.top{border-color:var(--accent); color:var(--accent);}
 
   .slots{display:flex; gap:10px; justify-content:center; margin-top:10px;}
   .slot{font-size:30px; width:44px; height:44px; display:flex; align-items:center;
@@ -114,6 +107,15 @@
           <input type="checkbox" id="deck-inclusive" checked>
           Include characters from lower levels
         </label>
+        <label for="card-count">Number of characters</label>
+        <select id="card-count">
+          <option value="10">10</option>
+          <option value="20" selected>20</option>
+          <option value="30">30</option>
+          <option value="50">50</option>
+          <option value="100">100</option>
+          <option value="all">All</option>
+        </select>
       </div>
       <div id="start-error" class="feedback bad"></div>
     <button id="btn-start" class="primary">Start Battle ⚔️</button>
@@ -138,6 +140,7 @@
         </div>
     </div>
     <div class="target">
+      <div class="ch" id="target-ch" style="display: none;"></div>
       <div class="meta" id="target-meta">loading…</div>
       <div class="slots" id="slots"></div>
     </div>
@@ -145,7 +148,6 @@
 
     <div class="pad-wrap">
     <div id="pad"></div>
-    <div class="chips" id="chips"></div>
     <div class="feedback" id="feedback"></div>
     <div class="controls">
         <button id="btn-submit">Submit ✅</button>
@@ -195,14 +197,16 @@
 
   let DECK = [];
   const HITS_TO_KILL = 3;
-  const PLAYER_MAX_HP = 3;
+  const PLAYER_MAX_HP = 10;
   const state = {
     queue: [], //Word queue
+    totalCards: 0, //Total number of cards in the queue
     current: null, //Current word
     pos: 0, // Wich character we are on in the word
     wave:1,
     score:0,
     enemy_hp:0,
+    revealed:false, // To make you redraw the character if you are wrong
     player_hp:PLAYER_MAX_HP,
     gameOver: false,
     current:null,
@@ -228,10 +232,30 @@
         };
       }); 
   }
+
+  function practiceCount(){
+    const v = $("card-count").value;
+    if(v === "all") return DECK.length;
+    return parseInt(v);
+  }
+
   function selectedDeckPath(){
     const level = $("deck-level").value;
     const folder = $("deck-inclusive").checked ? "inclusive" : "exclusive";
     return `wordlists/${folder}/${level}.json`;
+  }
+
+  function showTarget(){
+    const chars = currentChars();
+    const box = $("target-ch");
+
+    if(state.revealed){
+      box.textContent = chars[state.pos] || state.current.word;
+      box.style.display = "";
+    } else {
+      box.textContent = "-";
+      box.style.display = "none";
+    }
   }
 
   function showScreen(name){
@@ -257,7 +281,9 @@
   }
 
   function startGame(){
-    state.queue = shuffle(DECK);
+    const count = practiceCount();
+    state.queue = shuffle(DECK).slice(0, count);
+    state.totalCards = state.queue.length;
     state.score = 0;
     state.player_hp = PLAYER_MAX_HP;
     state.gameOver = false;
@@ -287,11 +313,11 @@
 
     state.current = state.queue[0];
     state.pos = 0;
+    state.revealed = false;
 
     const chars = currentChars();
     $("target-meta").textContent = `${state.current.py} — ${state.current.mean}`;
     renderSlots(chars);
-    $("chips").innerHTML = "";
   }
 
   function winGame(){
@@ -306,19 +332,9 @@
     f.className = "feedback" + (cls ? " " + cls : "");
   }
 
-  function renderChips(results){
-    $("chips").innerHTML = "";
-    results.forEach((r, i) => {
-      const el = document.createElement("div");
-      el.className = "chip" + (i === 0 ? " top" : "");
-      el.textContent = r.char;
-      $("chips").appendChild(el);
-    });
-  }
-
   function updateEnemyHp(){
-    $("hp-text").textContent = `${state.queue.length} / ${DECK.length}`;
-    $("hp-fill").style.width = (state.queue.length / DECK.length * 100) + "%";
+    $("hp-text").textContent = `${state.queue.length} / ${state.totalCards}`;
+    $("hp-fill").style.width = (state.queue.length / state.totalCards * 100) + "%";
   }
   function updatePlayerHp(){
     $("player-hp-text").textContent = `${state.player_hp} / ${PLAYER_MAX_HP}`;
@@ -329,9 +345,10 @@
     state.enemy_hp--; state.score++;
     $("score").textContent = state.score;
     updateEnemyHp();
-    setFeedback(`✅ Correct! ${state.current.word} = ${state.current.py} (${state.current.mean})`, "good");
+    setFeedback(`✅ Correct! ${state.current.word} = ${state.current.py} (${state.current.mean}) now next word!`, "good");
     if (state.pad) state.pad.clear();
     nextCard();
+    showTarget();
     // if (state.enemy_hp <= 0){
     //   state.wave++;
     //   //$("wave").textContent = state.wave;
@@ -343,6 +360,26 @@
     // }
   }
 
+  function onGetHit(){
+    if(!state.revealed){
+        state.player_hp--;
+        updatePlayerHp();
+        
+        if(state.player_hp <= 0){
+          state.gameOver = true;
+          setFeedback(`GAME OVER!`, "bad");
+          $("btn-restart").style.display = "";
+          return;
+        }
+      }
+      state.revealed = true;
+      if(state.pad) state.pad.clear();
+      showTarget();
+      //state.queue.push(state.queue.shift());
+      //nextCard()
+      setFeedback(`Not quite — closest: ${results[0].char} draw: ${state.current.word} to move on`, "bad");
+  }
+
   function handleResults(results){
     if (!results || !results.length) return;
 
@@ -350,31 +387,21 @@
     const target = chars[state.pos];
     const guesses = results.map(r => r.char);
     if (guesses.includes(target)){
-      //Correct remove card from queue and hit enemy
       state.pos++;
       if(state.pad) state.pad.clear();
       if(state.pos < chars.length){
         //Still more characters in this word stay on same card
         renderSlots(chars);
-        setFeedback(`Good! Now character ${state.position + 1} of ${chars.length}.`, "good");
+        showTarget();
+        setFeedback(`Good! Now the next one aswell`, "good");
       } else {
         //Whole word completed
+        
         state.queue.shift();
         onHit();
       }
     } else {
-      setFeedback(`Not quite — closest: ${results[0].char} real character: ${state.current.word}`, "bad");
-      state.queue.push(state.queue.shift());
-      state.player_hp--;
-      updatePlayerHp();
-      nextCard()
-
-      if(state.player_hp <= 0){
-        state.gameOver = true;
-        setFeedback(`GAME OVER!`, "bad");
-        $("btn-restart").style.display = "";
-        return;
-      }
+      onGetHit();
     }
   }
 
@@ -400,10 +427,11 @@
       return;
 
     const strokes = state.pad.getStrokes();
-    if(strokes.length === 0) {
-      setFeedback(`Draw a character`, "bad");
+    if(strokes.length === 0){
+      onGetHit();
       return;
     }
+
     state.pad.recognize().then((results) => {
       handleResults(results);
     });
@@ -421,13 +449,22 @@
         strokeColor: "#1f232c",
         strokeWidth: 4,
       });
-      $("status").textContent = "Ready — draw the target character.";
+      $("status").textContent = "";
       $("btn-restart").style.display = "none";
     } catch (err){
       console.error(err);
       $("status").textContent = "Model could not start: " + err.message;
     }
   }
+
+  document.addEventListener("keydown", (e) => {
+    if(e.key === "Space" || e.key === " "){
+      const tag = e.target.tagName;
+      if(tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
+      e.preventDefault();
+      submitGuess();
+    }
+  });
 
   $("btn-start").onclick = async () => {
     const path = selectedDeckPath();
@@ -444,7 +481,6 @@
       $("btn-start").disabled = false;
     }
   };
-
   $("btn-restart").onclick = () => restartGame();
   $("btn-submit").onclick = () => submitGuess();
   $("btn-clear").onclick = () => state.pad && state.pad.clear();
