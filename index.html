@@ -81,14 +81,48 @@
   .status{font-size:13px; color:var(--muted); margin-top:10px;}
   .stats{display:flex; gap:18px; font-size:13px; color:var(--muted); margin-top:6px;}
   .stats b{color:var(--ink);}
+
+  .screen{display:none; width:100%; max-width:420px;}
+  .screen.active{display:block;}
+
+  .options{ display:flex; flex-direction:column; gap:10px; margin:16px 0; text-align:left;}
+  .options label{font-size:14px; color:var(--muted);}
+  .options select{background: #262c37; color:var(--ink);
+  border: 1px solid var(--line); border-radius:10px; padding:10px; font-size:15px;}
+  .check{display:flex; align-items:center; gap:8px; color:var(--ink) !important;}
+  .check input{width:18px; height:18px;}
+
 </style>
 </head>
 <body>
+  <!-- ===== START SCREEN ===== -->
+  <section id="screen-start" class="screen active">
+    <h1>Chinese Trainer</h1>
+    <div class="sub">Draw character to defeat the monsters</div>
+      <div class="options">
+        <label for="deck-level">HSK level</label>
+        <select id="deck-level">
+          <option value="1">HSK 1</option>
+          <option value="2">HSK 2</option>
+          <option value="3" selected>HSK 3</option>
+          <option value="4">HSK 4</option>
+          <option value="5">HSK 5</option>
+          <option value="6">HSK 6</option>
+          <option value="7">HSK 7</option>
+        </select>
+        <label class="check">
+          <input type="checkbox" id="deck-inclusive" checked>
+          Include characters from lower levels
+        </label>
+      </div>
+      <div id="start-error" class="feedback bad"></div>
+    <button id="btn-start" class="primary">Start Battle ⚔️</button>
+  </section>
 
-  <h1>Chinese Trainer</h1>
-  <div class="sub">Draw character to attack the monster</div>
+   <!-- ===== BATTLE SCREEN ===== -->
+  <section id="screen-battle" class="screen">
 
-  <div class="battle">
+    <div class="battle">
     <div class="enemy-row">
       <div class="enemy" id="enemy">👾</div>
       <div class="hp-wrap">
@@ -107,17 +141,17 @@
       <div class="meta" id="target-meta">loading…</div>
       <div class="slots" id="slots"></div>
     </div>
-  </div>
+    </div>
 
-  <div class="pad-wrap">
+    <div class="pad-wrap">
     <div id="pad"></div>
     <div class="chips" id="chips"></div>
     <div class="feedback" id="feedback"></div>
     <div class="controls">
-        <button id="btn-submit">Submit</button>
-        <button id="btn-clear">Clear</button>
-        <button id="btn-undo">Undo</button>
-
+        <button id="btn-submit">Submit ✅</button>
+        <button id="btn-clear">Clear ❌</button>
+        <button id="btn-undo">Undo ↩️</button>
+        <button id="btn-back">Leave 🔚</button>
         <button id="btn-restart">Restart 🔁</button>
     </div>
     <div class="stats">
@@ -125,12 +159,14 @@
       <div>Hits <b id="score">0</b></div>
     </div>
     <div class="status" id="status">Loading handwriting model…</div>
-  </div>
-
+    </div>
+  </section>
   <!-- HanScribe: offline CJK handwriting recognizer (MIT). Model fetched from jsDelivr on first load. -->
   <script src="https://fastly.jsdelivr.net/npm/hanscribe@0.4.0/dist/hanscribe.umd.js"></script>
   <script>
-  // ===== Character deck (swap this for your own HSK list later) =====
+  
+  
+  // ===== GAME LOGIC =====
   const TESTDECK = [
      {word:"你", py:"nǐ",  mean:"you"},
      {word:"好", py:"hǎo", mean:"good"},
@@ -177,7 +213,8 @@
   const $ = id => document.getElementById(id);
 
   async function loadDeck(filePath) {
-    try {
+    const res = await fetch(filePath);
+    if(!res.ok) throw new Error("Could not load deck: " + filePath);  
       const response = await fetch(filePath);
       if(!response.ok) throw new Error("JSON file could not be fetched");
       const rawData = await response.json();
@@ -189,12 +226,17 @@
           py: form.transcriptions.pinyin,
           mean: form.meanings.join(" / ")
         };
-      });
-    startGame();
-    } catch(err) {
-      console.error("Load error:", err);
-      setFeedback("Failed to load vocabulary", "bad");
-    }
+      }); 
+  }
+  function selectedDeckPath(){
+    const level = $("deck-level").value;
+    const folder = $("deck-inclusive").checked ? "inclusive" : "exclusive";
+    return `wordlists/${folder}/${level}.json`;
+  }
+
+  function showScreen(name){
+    document.querySelectorAll(".screen").forEach(s => s.classList.remove("active"));
+    $("screen-" + name).classList.add("active");
   }
 
   function currentChars(){
@@ -381,17 +423,37 @@
       });
       $("status").textContent = "Ready — draw the target character.";
       $("btn-restart").style.display = "none";
-      loadDeck("1.json");
     } catch (err){
       console.error(err);
       $("status").textContent = "Model could not start: " + err.message;
     }
   }
 
+  $("btn-start").onclick = async () => {
+    const path = selectedDeckPath();
+    $("start-error").textContent = "";
+    $("btn-start").disabled = true;
+    try {
+      await loadDeck(path);
+      showScreen("battle");
+      startGame();
+    } catch (err){
+      console.error(err);
+      $("start-error").textContent = "Failed to load deck: " + err.message;
+    } finally {
+      $("btn-start").disabled = false;
+    }
+  };
+
   $("btn-restart").onclick = () => restartGame();
   $("btn-submit").onclick = () => submitGuess();
   $("btn-clear").onclick = () => state.pad && state.pad.clear();
-  //$("btn-undo").onclick = () => state.pad && state.pad.undo();
+  $("btn-undo").onclick = () => state.pad && state.pad.undo();
+  $("btn-back").onclick = () => {
+    if(confirm("Are you sure you want to leave the battle?")){
+      showScreen("start");
+    }
+  };
   initRecognizer();
   </script>
 </body>
