@@ -62,6 +62,12 @@
   }
   .chip.top{border-color:var(--accent); color:var(--accent);}
 
+  .slots{display:flex; gap:10px; justify-content:center; margin-top:10px;}
+  .slot{font-size:30px; width:44px; height:44px; display:flex; align-items:center;
+      justify-content:center; border:1px solid var(--line) border-radius:10px; color:var(--muted);}
+  .slot.current{border-color:var(--accent);}
+  .slot.done{color:var(--accent); border-color:var(--accent);}
+
   .feedback{min-height:22px; font-size:15px; text-align:center; margin:6px 0;}
   .feedback.good{color:var(--accent);}
   .feedback.bad{color:var(--muted);}
@@ -98,8 +104,8 @@
         </div>
     </div>
     <div class="target">
-
       <div class="meta" id="target-meta">loading…</div>
+      <div class="slots" id="slots"></div>
     </div>
   </div>
 
@@ -111,7 +117,7 @@
         <button id="btn-submit">Submit</button>
         <button id="btn-clear">Clear</button>
         <button id="btn-undo">Undo</button>
-        <button id="btn-skip">Skip ⏭</button>
+
         <button id="btn-restart">Restart 🔁</button>
     </div>
     <div class="stats">
@@ -125,44 +131,74 @@
   <script src="https://fastly.jsdelivr.net/npm/hanscribe@0.4.0/dist/hanscribe.umd.js"></script>
   <script>
   // ===== Character deck (swap this for your own HSK list later) =====
-  const DECK = [
-    {ch:"你", py:"nǐ",  mean:"you"},
-    {ch:"好", py:"hǎo", mean:"good"},
-    {ch:"我", py:"wǒ",  mean:"I / me"},
-    {ch:"他", py:"tā",  mean:"he"},
-    {ch:"大", py:"dà",  mean:"big"},
-    {ch:"小", py:"xiǎo",mean:"small"},
-    {ch:"水", py:"shuǐ",mean:"water"},
-    {ch:"火", py:"huǒ", mean:"fire"},
-    {ch:"山", py:"shān",mean:"mountain"},
-    {ch:"人", py:"rén", mean:"person"},
-    {ch:"日", py:"rì",  mean:"sun / day"},
-    {ch:"月", py:"yuè", mean:"moon / month"},
-    {ch:"口", py:"kǒu", mean:"mouth"},
-    {ch:"手", py:"shǒu",mean:"hand"},
-    {ch:"心", py:"xīn", mean:"heart"},
-    {ch:"中", py:"zhōng",mean:"middle / China"},
-    {ch:"学", py:"xué", mean:"study"},
-    {ch:"生", py:"shēng",mean:"student"},
-    {ch:"马", py:"mǎ",  mean:"horse"},
-    {ch:"书", py:"shū",  mean:"book"},
+  const TESTDECK = [
+     {word:"你", py:"nǐ",  mean:"you"},
+     {word:"好", py:"hǎo", mean:"good"},
+     {word:"我", py:"wǒ",  mean:"I / me"},
+     {word:"他", py:"tā",  mean:"he"},
+     {word:"大", py:"dà",  mean:"big"},
+     {word:"小", py:"xiǎo",mean:"small"},
+     {word:"水", py:"shuǐ",mean:"water"},
+     {word:"火", py:"huǒ", mean:"fire"},
+     {word:"山", py:"shān",mean:"mountain"},
+     {word:"人", py:"rén", mean:"person"},
+     {word:"日", py:"rì",  mean:"sun / day"},
+     {word:"月", py:"yuè", mean:"moon / month"},
+     {word:"口", py:"kǒu", mean:"mouth"},
+     {word:"手", py:"shǒu",mean:"hand"},
+     {word:"心", py:"xīn", mean:"heart"},
+     {word:"中", py:"zhōng",mean:"middle / China"},
+     {word:"学", py:"xué", mean:"study"},
+     {word:"生", py:"shēng",mean:"student"},
+     {word:"马", py:"mǎ",  mean:"horse"},
+     {word:"书", py:"shū",  mean:"book"},
+     {word:"火", py:"huo3", mean:"fire"},
+     {word:"你好", py:"ni3hao3", mean:"hello"},
+     {word:"开玩笑", py:"kaiwanxiao", mean:"to joke"}
   ];
 
+  let DECK = [];
   const HITS_TO_KILL = 3;
   const PLAYER_MAX_HP = 3;
-  const TOTAL_CARDS = DECK.length;
-  const state = { queue: [], current: null, wave:1, score:0, enemy_hp:TOTAL_CARDS, player_hp:PLAYER_MAX_HP, gameOver: false, current:null, pad:null, locked:false };
+  const state = {
+    queue: [], //Word queue
+    current: null, //Current word
+    pos: 0, // Wich character we are on in the word
+    wave:1,
+    score:0,
+    enemy_hp:0,
+    player_hp:PLAYER_MAX_HP,
+    gameOver: false,
+    current:null,
+    pad:null,
+    locked:false
+  };
 
   const $ = id => document.getElementById(id);
 
-  function pickChar(){
-    let next;
-    do { next = DECK[Math.floor(Math.random()*DECK.length)]; }
-    while (DECK.length > 1 && state.current && next.ch === state.current.ch);
-    state.current = next;
-    $("target-meta").textContent = `${next.py} — ${next.mean}`;
-    $("chips").innerHTML = "";
-    setFeedback("", "");
+  async function loadDeck(filePath) {
+    try {
+      const response = await fetch(filePath);
+      if(!response.ok) throw new Error("JSON file could not be fetched");
+      const rawData = await response.json();
+      DECK = rawData.map(item => {
+        const form = item.forms[0];
+        if(!form) throw new Error(`No forms found for word: ${item.simplified}`);
+        return {
+          word: item.simplified,
+          py: form.transcriptions.pinyin,
+          mean: form.meanings.join(" / ")
+        };
+      });
+    startGame();
+    } catch(err) {
+      console.error("Load error:", err);
+      setFeedback("Failed to load vocabulary", "bad");
+    }
+  }
+
+  function currentChars(){
+    return Array.from(state.current.word);
   }
 
   function shuffle(arr){
@@ -190,14 +226,29 @@
     updatePlayerHp();
   }
 
+  function renderSlots(chars){
+    const box = $("slots");
+    box.innerHTML = "";
+    chars.forEach((ch, i) => {
+      const slot = document.createElement("div");
+      slot.className = "slot" + (i < state.pos ? "done": i === state.pos ? "current": "");
+      slot.textContent = i < state.pos ? ch: "__";
+      box.appendChild(slot);
+    });
+  }
+
   function nextCard(){
     if(state.queue.length === 0){
       winGame();
       return;
     }
+
     state.current = state.queue[0];
+    state.pos = 0;
+
+    const chars = currentChars();
     $("target-meta").textContent = `${state.current.py} — ${state.current.mean}`;
-    //setFeedback("", "");
+    renderSlots(chars);
     $("chips").innerHTML = "";
   }
 
@@ -224,8 +275,8 @@
   }
 
   function updateEnemyHp(){
-    $("hp-text").textContent = `${state.queue.length} / ${TOTAL_CARDS}`;
-    $("hp-fill").style.width = (state.queue.length / TOTAL_CARDS * 100) + "%";
+    $("hp-text").textContent = `${state.queue.length} / ${DECK.length}`;
+    $("hp-fill").style.width = (state.queue.length / DECK.length * 100) + "%";
   }
   function updatePlayerHp(){
     $("player-hp-text").textContent = `${state.player_hp} / ${PLAYER_MAX_HP}`;
@@ -236,7 +287,7 @@
     state.enemy_hp--; state.score++;
     $("score").textContent = state.score;
     updateEnemyHp();
-    setFeedback(`✅ Correct! ${state.current.ch} = ${state.current.py} (${state.current.mean})`, "good");
+    setFeedback(`✅ Correct! ${state.current.word} = ${state.current.py} (${state.current.mean})`, "good");
     if (state.pad) state.pad.clear();
     nextCard();
     // if (state.enemy_hp <= 0){
@@ -253,13 +304,24 @@
   function handleResults(results){
     if (!results || !results.length) return;
 
+    const chars = currentChars();
+    const target = chars[state.pos];
     const guesses = results.map(r => r.char);
-    if (guesses.includes(state.current.ch)){
+    if (guesses.includes(target)){
       //Correct remove card from queue and hit enemy
-      state.queue.shift();
-      onHit();
+      state.pos++;
+      if(state.pad) state.pad.clear();
+      if(state.pos < chars.length){
+        //Still more characters in this word stay on same card
+        renderSlots(chars);
+        setFeedback(`Good! Now character ${state.position + 1} of ${chars.length}.`, "good");
+      } else {
+        //Whole word completed
+        state.queue.shift();
+        onHit();
+      }
     } else {
-      setFeedback(`Not quite — closest: ${results[0].char} real character: ${state.current.ch}`, "bad");
+      setFeedback(`Not quite — closest: ${results[0].char} real character: ${state.current.word}`, "bad");
       state.queue.push(state.queue.shift());
       state.player_hp--;
       updatePlayerHp();
@@ -319,7 +381,7 @@
       });
       $("status").textContent = "Ready — draw the target character.";
       $("btn-restart").style.display = "none";
-      startGame();
+      loadDeck("1.json");
     } catch (err){
       console.error(err);
       $("status").textContent = "Model could not start: " + err.message;
@@ -329,9 +391,7 @@
   $("btn-restart").onclick = () => restartGame();
   $("btn-submit").onclick = () => submitGuess();
   $("btn-clear").onclick = () => state.pad && state.pad.clear();
-  $("btn-undo").onclick = () => state.pad && state.pad.undo();
-  $("btn-skip").onclick = () => { if (state.pad) state.pad.clear(); pickChar(); };
-
+  //$("btn-undo").onclick = () => state.pad && state.pad.undo();
   initRecognizer();
   </script>
 </body>
