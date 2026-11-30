@@ -171,7 +171,6 @@
 
     for (let i = a.length - 1; i > 0; i--){
       const j = Math.floor(Math.random() * (i + 1));
-      //[a[i], a[j]] = a[j], a[i];
       const temp = a[i];
       a[i] = a[j];
       a[j] = temp;
@@ -198,7 +197,7 @@
     }
     state.current = state.queue[0];
     $("target-meta").textContent = `${state.current.py} — ${state.current.mean}`;
-    setFeedback("", "");
+    //setFeedback("", "");
     $("chips").innerHTML = "";
   }
 
@@ -260,9 +259,11 @@
       state.queue.shift();
       onHit();
     } else {
+      setFeedback(`Not quite — closest: ${results[0].char} real character: ${state.current.ch}`, "bad");
       state.queue.push(state.queue.shift());
       state.player_hp--;
       updatePlayerHp();
+      nextCard()
 
       if(state.player_hp <= 0){
         state.gameOver = true;
@@ -270,7 +271,6 @@
         $("btn-restart").style.display = "";
         return;
       }
-      setFeedback(`Not quite — closest: ${results[0].char}`, "bad");
     }
   }
 
