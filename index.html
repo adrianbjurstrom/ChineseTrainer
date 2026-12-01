@@ -75,6 +75,30 @@
   .stats{display:flex; gap:18px; font-size:13px; color:var(--muted); margin-top:6px;}
   .stats b{color:var(--ink);}
 
+  .meta {
+    text-align:center;
+  }
+  .pinyin-row{
+    font-size: 1.3rem;
+    margin-bottom: 6px;
+  }
+  .meaning-row{
+    font-size: 1rem;
+    color: var(--muted);
+  }
+  .speak-btn{
+    background:transparent;
+    border:none;
+    font-size:1.2rem;
+    cursor:pointer;
+    padding:0 8px;
+    color:var(--accent);
+    vertical-align:middle;
+  } 
+  .speak-btn:active{
+    transform:scale(0.92);
+  }
+
   .screen{display:none; width:100%; max-width:420px;}
   .screen.active{display:block;}
 
@@ -90,7 +114,7 @@
 <body>
   <!-- ===== START SCREEN ===== -->
   <section id="screen-start" class="screen active">
-    <h1>Chinese Trainer</h1>
+    <h1>Hanzi Battler</h1>
     <div class="sub">Draw character to defeat the monsters</div>
       <div class="options">
         <label for="deck-level">HSK level</label>
@@ -116,6 +140,10 @@
           <option value="100">100</option>
           <option value="all">All</option>
         </select>
+         <label class="check-practice">
+          <input type="checkbox" id="practice-mode" checked>
+          Practice mode (infinite hp but does not count towards score)
+        </label>
       </div>
       <div id="start-error" class="feedback bad"></div>
     <button id="btn-start" class="primary">Start Battle ⚔️</button>
@@ -128,8 +156,11 @@
     <div class="enemy-row">
       <div class="enemy" id="enemy">👾</div>
       <div class="hp-wrap">
-        <div class="hp-label"><span>Enemy HP</span><span id="hp-text">3 / 3</span></div>
-        <div class="hp-bar"><div class="hp-fill" id="hp-fill"></div></div>
+        <div class="hp-label">
+          <span id="enemy-name">Enemy name</span>
+          <span id="hp-text">1 / 1</span>
+        </div>
+          <div class="hp-bar"><div class="hp-fill" id="hp-fill"></div></div>
       </div>
     </div>
     <div class="player-row">
@@ -139,11 +170,19 @@
             <div class="hp-bar"><div class="hp-fill" id="player-hp-fill"></div></div>
         </div>
     </div>
-    <div class="target">
-      <div class="ch" id="target-ch" style="display: none;"></div>
-      <div class="meta" id="target-meta">loading…</div>
-      <div class="slots" id="slots"></div>
-    </div>
+      <div class="target">
+        <div class="ch" id="target-ch" style="display: none;"></div>
+          <div class="meta" id="target-meta">
+            <div class="pinyin-row">
+              <span id="pinyin-text"></span>
+              <button class="speak-btn" id="speak-btn">🔊</button>
+            </div>
+            <div class="meaning-row">
+              <span id="meaning-text"></span>
+            </div>
+          </div>
+        <div class="slots" id="slots"></div>
+      </div>
     </div>
 
     <div class="pad-wrap">
@@ -170,29 +209,16 @@
   
   // ===== GAME LOGIC =====
   const TESTDECK = [
-     {word:"你", py:"nǐ",  mean:"you"},
-     {word:"好", py:"hǎo", mean:"good"},
-     {word:"我", py:"wǒ",  mean:"I / me"},
-     {word:"他", py:"tā",  mean:"he"},
-     {word:"大", py:"dà",  mean:"big"},
-     {word:"小", py:"xiǎo",mean:"small"},
-     {word:"水", py:"shuǐ",mean:"water"},
-     {word:"火", py:"huǒ", mean:"fire"},
-     {word:"山", py:"shān",mean:"mountain"},
-     {word:"人", py:"rén", mean:"person"},
-     {word:"日", py:"rì",  mean:"sun / day"},
-     {word:"月", py:"yuè", mean:"moon / month"},
-     {word:"口", py:"kǒu", mean:"mouth"},
-     {word:"手", py:"shǒu",mean:"hand"},
-     {word:"心", py:"xīn", mean:"heart"},
-     {word:"中", py:"zhōng",mean:"middle / China"},
-     {word:"学", py:"xué", mean:"study"},
-     {word:"生", py:"shēng",mean:"student"},
-     {word:"马", py:"mǎ",  mean:"horse"},
-     {word:"书", py:"shū",  mean:"book"},
      {word:"火", py:"huo3", mean:"fire"},
      {word:"你好", py:"ni3hao3", mean:"hello"},
      {word:"开玩笑", py:"kaiwanxiao", mean:"to joke"}
+  ];
+
+  const ENEMY_TYPES = [
+    {key: "bat", name: "Bat", emoji:"🦇", hp:5, reward: 10, minTier:0},
+    {key: "goblin", name: "Goblin", emoji:"👺", hp:10, reward: 20, minTier:1},
+    {key: "oni", name: "Oni", emoji:"👹", hp:20, reward: 40, minTier:2},
+    {key: "dragon", name: "Dragon", emoji:"🐉", hp:50, reward: 100, minTier:3},
   ];
 
   let DECK = [];
@@ -204,8 +230,13 @@
     current: null, //Current word
     pos: 0, // Wich character we are on in the word
     wave:1,
+
+    enemies: [], //Enemy queue
+    enemy: null, //Current enemy
+    enemy_index: -1,
+    enemy_hp:0, //Current enemy hp
+
     score:0,
-    enemy_hp:0,
     revealed:false, // To make you redraw the character if you are wrong
     player_hp:PLAYER_MAX_HP,
     gameOver: false,
@@ -215,6 +246,68 @@
   };
 
   const $ = id => document.getElementById(id);
+
+  function getMandarinVoice(){
+    const voices = speechSynthesis.getVoices();
+    return voices.find(v => v.lang.startsWith("zh-CN")) || null;
+  }
+
+  function speakChinese(text){
+    speechSynthesis.cancel();
+    const utter = new SpeechSynthesisUtterance(text);
+    utter.lang = "zh-CN";
+    const voice = getMandarinVoice();
+    if(voice) utter.voice = voice;
+    speechSynthesis.speak(utter);
+  }
+
+  function advanceEnemy(){
+    state.enemy_index++;
+    if(state.enemy_index >= state.enemies.length){
+      state.enemy = null;
+      return;
+    }
+
+    state.enemy = state.enemies[state.enemy_index];
+    state.enemy_hp = state.enemy.hp;
+    updateEnemyHp();
+  }
+
+  function pickWeightedEnemy(list){
+    const total = list.reduce((s,x) => s + x.weight, 0);
+    let random = Math.random() * total;
+    for(const enemy of list){
+      random -= enemy.weight;
+      if(random <= 0) return enemy;
+    }
+  }
+
+  function buildSchedule(totalWords, allMode){
+    const enemies = [];
+    let remaining = totalWords;
+    while(remaining > 0){
+      const progress = 1 - remaining / totalWords;
+
+      let maxTier = 0;
+      if(progress > 0.25) maxTier = 1;
+      else if(progress > 0.5) maxTier = 2;
+      let pool = ENEMY_TYPES.filter(e => e.minTier <= maxTier);
+
+      if(allMode && remaining <= ENEMY_TYPES[3].hp){
+        pool = [ENEMY_TYPES[3]]; //Always spawn dragon if we are at the end and in all mode
+      }
+
+      const weighted = pool.map(t => ({type: t, weight: t.minTier === 0 ? 3 - progress * 2:
+        t.minTier === 1 ? 1 + progress * 2:
+        1 + progress * 2
+      }));
+      const pick = pickWeightedEnemy(weighted).type;
+      const hp = Math.min(pick.hp, remaining);
+      enemies.push({ ...pick, hp, enemyHp:hp });
+      remaining -= hp;
+    }
+    return enemies;
+  }
 
   async function loadDeck(filePath) {
     const res = await fetch(filePath);
@@ -284,13 +377,16 @@
     const count = practiceCount();
     state.queue = shuffle(DECK).slice(0, count);
     state.totalCards = state.queue.length;
+    const allMode = $("card-count").value === "all";
+    state.enemies = buildSchedule(state.totalCards, allMode);
+    state.enemy_index = -1;
     state.score = 0;
     state.player_hp = PLAYER_MAX_HP;
     state.gameOver = false;
     $("score").textContent = 0;
     $("btn-restart").style.display = "none";
+    advanceEnemy();
     nextCard();
-    updateEnemyHp();
     updatePlayerHp();
   }
 
@@ -316,13 +412,17 @@
     state.revealed = false;
 
     const chars = currentChars();
-    $("target-meta").textContent = `${state.current.py} — ${state.current.mean}`;
+
+    $("pinyin-text").textContent = state.current.py;
+    $("meaning-text").textContent = state.current.mean;
     renderSlots(chars);
   }
 
   function winGame(){
     state.gameOver = true;
-    setFeedback(`Victory! You defeated the monster!`, "good");
+    const clearedBoss = state.enemies.some(e => e.key === "dragon");
+    const msg = clearedBoss ? `Victory! You defeated the dragon and cleared the deck!` : `Victory! You defeated all the monsters!`;
+    setFeedback(msg, "good");
     $("btn-restart").style.display = "";
   }
 
@@ -333,8 +433,11 @@
   }
 
   function updateEnemyHp(){
-    $("hp-text").textContent = `${state.queue.length} / ${state.totalCards}`;
-    $("hp-fill").style.width = (state.queue.length / state.totalCards * 100) + "%";
+    if(!state.enemy) return;
+    $("enemy-name").textContent = state.enemy.name;
+    $("enemy").textContent = state.enemy.emoji;
+    $("hp-text").textContent = `${state.enemy_hp} / ${state.enemy.hp}`;
+    $("hp-fill").style.width = (state.enemy_hp / state.enemy.hp * 100) + "%";
   }
   function updatePlayerHp(){
     $("player-hp-text").textContent = `${state.player_hp} / ${PLAYER_MAX_HP}`;
@@ -344,26 +447,32 @@
   function onHit(){
     if(!state.revealed){
       state.queue.shift();
-      state.enemy_hp--; state.score++;
-      $("score").textContent = state.score;
-      updateEnemyHp();
+      state.enemy_hp--;
+      if (state.enemy_hp <= 0){
+        state.score += state.enemy.reward;
+        $("score").textContent = state.score;
+        state.player_hp = Math.min(state.player_hp + 1, PLAYER_MAX_HP);
+        updatePlayerHp();
+
+        if(state.queue.length > 0){
+          advanceEnemy();
+          setTimeout(nextCard, 700);
+        } else {
+          winGame();
+        }
+      } else {
+         updateEnemyHp();   
+      }  
     }
     else{
+      //Beat the word but it was revealed, so we move it to the back of the queue
       state.queue.push(state.queue.shift());
-    } 
+      
+    }
     setFeedback(`✅ Correct! ${state.current.word} = ${state.current.py} (${state.current.mean}) now next word!`, "good");
     if (state.pad) state.pad.clear();
-    nextCard();
+    nextCard(); 
     showTarget();
-    // if (state.enemy_hp <= 0){
-    //   state.wave++;
-    //   //$("wave").textContent = state.wave;
-    //   state.hp = HITS_TO_KILL;
-    //   $("enemy").textContent = "💥";
-    //   setTimeout(() => { $("enemy").textContent = "👾"; updateEnemyHp(); pickChar(); }, 700);
-    // } else {
-    //   setTimeout(pickChar, 700);
-    // }
   }
 
   function onGetHit(){
@@ -467,6 +576,12 @@
       submitGuess();
     }
   });
+
+  $("speak-btn").onclick = () => {
+    if(state.current) speakChinese(state.current.word);
+  };
+
+  speechSynthesis.onvoiceschanged = () => getMandarinVoice(); //Refresh voice list when it changes
 
   $("btn-start").onclick = async () => {
     const path = selectedDeckPath();
