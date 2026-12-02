@@ -22,28 +22,64 @@
     width:100%; max-width:420px; background:var(--panel); border:1px solid var(--line);
     border-radius:16px; padding:14px; margin-bottom:14px;
   }
-  .enemy-row{display:flex; align-items:center; gap:14px;}
-  .enemy{font-size:44px; line-height:1;}
-  .hp-wrap{flex:1;}
-  .hp-label{font-size:12px; color:var(--muted); margin-bottom:4px; display:flex; justify-content:space-between;}
-  .hp-bar{height:10px; background:var(--line); border-radius:6px; overflow:hidden;}
-  .hp-fill{height:100%; background:var(--danger); width:100%; transition:width .25s;}
 
-  .player-row{display:flex; align-items:center; gap:14px; margin-top:10px;}
-  .player{font-size:32px;}
+  .battle-row {
+    display:grid;
+    grid-template-columns: 48px 1fr;
+    align-items:center;
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+  .battle-emoji {
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size: 48px;
+    line-height: 1;
+    height: 48px;
+    width: 48px;
+  }
+  .battle-info {
+    display:flex;
+    flex-direction:column;
+    font-size: 6px;
+  }
+  .battle-name {
+    display:flex;
+    align-items: space-between;
+    font-size: 14px;
+    line-height: 1.2;
+  }
+  .hp-bar{
+    width: 100%;
+    height: 14px;
+    background:var(--line);
+    border-radius: 7px;
+    overflow: hidden;
+  }
+  .hp-fill{
+    height:100%;
+    transition:width .2s ease;
+  }
+  .hp-fill.enemy{background:var(--danger);}
   .hp-fill.player{background:var(--accent);}
-  #btn-restart{flex:1; background:var(--danger); font-weight:700;}
+  .hp-fill.player.practice{background:#4f9fc3;}
 
   .target{
-    margin-top:12px; text-align:center; background:#171a21; border:1px dashed var(--line);
-    border-radius:12px; padding:12px;
+    margin-top:10px;
+    margin-bottom:5px; 
+    text-align:center;
+    background:#171a21;
+    border:1px dashed var(--line);
+    border-radius:12px;
+    padding:12px;
   }
   .target .ch{font-size:56px; line-height:1.1;}
   .target .meta{color:var(--muted); font-size:15px; margin-top:4px;}
 
   .pad-wrap{
     width:100%; max-width:420px; background:var(--panel); border:1px solid var(--line);
-    border-radius:16px; padding:12px; margin-bottom:12px;
+    border-radius:16px; padding:12px;
   }
   #pad{
     width:100%; aspect-ratio:1/1; background:#fff; border-radius:12px; position:relative;
@@ -106,8 +142,11 @@
   .options label{font-size:14px; color:var(--muted);}
   .options select{background: #262c37; color:var(--ink);
   border: 1px solid var(--line); border-radius:10px; padding:10px; font-size:15px;}
+
   .check{display:flex; align-items:center; gap:8px; color:var(--ink) !important;}
   .check input{width:18px; height:18px;}
+
+  #btn-restart{flex:1; background:var(--danger); font-weight:700;}
 
 </style>
 </head>
@@ -116,90 +155,88 @@
   <section id="screen-start" class="screen active">
     <h1>Hanzi Battler</h1>
     <div class="sub">Draw character to defeat the monsters</div>
-      <div class="options">
-        <label for="deck-level">HSK level</label>
-        <select id="deck-level">
-          <option value="1">HSK 1</option>
-          <option value="2">HSK 2</option>
-          <option value="3" selected>HSK 3</option>
-          <option value="4">HSK 4</option>
-          <option value="5">HSK 5</option>
-          <option value="6">HSK 6</option>
-          <option value="7">HSK 7</option>
-        </select>
-        <label class="check">
-          <input type="checkbox" id="deck-inclusive" checked>
-          Include characters from lower levels
-        </label>
-        <label for="card-count">Number of characters</label>
-        <select id="card-count">
-          <option value="10">10</option>
-          <option value="20" selected>20</option>
-          <option value="30">30</option>
-          <option value="50">50</option>
-          <option value="100">100</option>
-          <option value="all">All</option>
-        </select>
-         <label class="check-practice">
-          <input type="checkbox" id="practice-mode" checked>
-          Practice mode (infinite hp but does not count towards score)
-        </label>
-      </div>
-      <div id="start-error" class="feedback bad"></div>
+    <div class="options">
+      <label for="deck-level">HSK level</label>
+      <select id="deck-level">
+        <option value="1">HSK 1</option>
+        <option value="2">HSK 2</option>
+        <option value="3" selected>HSK 3</option>
+        <option value="4">HSK 4</option>
+        <option value="5">HSK 5</option>
+        <option value="6">HSK 6</option>
+        <option value="7">HSK 7</option>
+      </select>
+      <label class="check">
+        <input type="checkbox" id="deck-inclusive" checked>
+        Include characters from lower levels
+      </label>
+      <label for="card-count">Number of characters</label>
+      <select id="card-count">
+        <option value="10">10</option>
+        <option value="20" selected>20</option>
+        <option value="30">30</option>
+        <option value="50">50</option>
+        <option value="100">100</option>
+        <option value="all">All</option>
+      </select>
+       <label class="check-practice">
+        <input type="checkbox" id="practice-mode">
+        Practice mode (no damage)
+      </label>
+    </div>
+    <div id="start-error" class="feedback bad"></div>
     <button id="btn-start" class="primary">Start Battle ⚔️</button>
   </section>
 
    <!-- ===== BATTLE SCREEN ===== -->
   <section id="screen-battle" class="screen">
-
     <div class="battle">
-    <div class="enemy-row">
-      <div class="enemy" id="enemy">👾</div>
-      <div class="hp-wrap">
-        <div class="hp-label">
-          <span id="enemy-name">Enemy name</span>
-          <span id="hp-text">1 / 1</span>
+      <div class="battle-row">
+        <div class="battle-emoji" id="enemy">👾</div>
+        <div class="battle-info">
+          <div class="battle-name">
+            <span id="hp-text">1 / 1</span>
+          </div>
+          <div class="hp-bar">
+            <div class="hp-fill enemy" id="enemy-hp-fill"></div>              
+          </div>
         </div>
-          <div class="hp-bar"><div class="hp-fill" id="hp-fill"></div></div>
       </div>
-    </div>
-    <div class="player-row">
-        <div class="player">❤️</div>
-        <div class="hp-wrap">
-            <div class="hp-label"><span>Your HP</span><span id="player-hp-text">3 / 3</span></div>
-            <div class="hp-bar"><div class="hp-fill" id="player-hp-fill"></div></div>
+      <div class="battle-row">
+        <div class="battle-emoji" id="player-icon">❤️</div>
+        <div class="battle-info">
+          <div class="battle-name">
+            <span id="player-hp-text">3 / 3</span>
+          </div>
+          <div class="hp-bar">
+            <div class="hp-fill player" id="player-hp-fill"></div>
+          </div>
         </div>
-    </div>
+      </div>
       <div class="target">
         <div class="ch" id="target-ch" style="display: none;"></div>
-          <div class="meta" id="target-meta">
-            <div class="pinyin-row">
-              <span id="pinyin-text"></span>
-              <button class="speak-btn" id="speak-btn">🔊</button>
-            </div>
-            <div class="meaning-row">
-              <span id="meaning-text"></span>
-            </div>
+        <div class="meta" id="target-meta">
+          <div class="pinyin-row">
+            <span id="pinyin-text"></span>
+            <button class="speak-btn" id="speak-btn">🔊</button>
           </div>
-        <div class="slots" id="slots"></div>
+          <div class="meaning-row">
+            <span id="meaning-text"></span>
+          </div>
+          <div class="slots" id="slots"></div>
+        </div>
       </div>
-    </div>
-
-    <div class="pad-wrap">
-    <div id="pad"></div>
-    <div class="feedback" id="feedback"></div>
-    <div class="controls">
-        <button id="btn-submit">Submit ✅</button>
-        <button id="btn-clear">Clear ❌</button>
-        <button id="btn-undo">Undo ↩️</button>
-        <button id="btn-back">Leave 🔚</button>
-        <button id="btn-restart">Restart 🔁</button>
-    </div>
-    <div class="stats">
-      <div>Wave <b id="wave">1</b></div>
-      <div>Hits <b id="score">0</b></div>
-    </div>
-    <div class="status" id="status">Loading handwriting model…</div>
+    
+      <div class="pad-wrap">
+        <div id="pad"></div>
+        <div class="feedback" id="feedback"></div>
+        <div class="controls">
+          <button id="btn-submit">Submit ✅</button>
+          <button id="btn-clear">Clear ❌</button>
+          <button id="btn-undo">Undo ↩️</button>
+          <button id="btn-back">Leave 🔚</button>
+          <button id="btn-restart">Restart 🔁</button>
+      </div>
     </div>
   </section>
   <!-- HanScribe: offline CJK handwriting recognizer (MIT). Model fetched from jsDelivr on first load. -->
@@ -259,6 +296,17 @@
     const voice = getMandarinVoice();
     if(voice) utter.voice = voice;
     speechSynthesis.speak(utter);
+  }
+
+  function applyPracticeVisuals(){
+    const practice = practiceMode();
+    $("player-icon").textContent = practice ? "🛡" : "❤️";
+    $("player-hp-text").textContent = practice ? "∞" : `${state.player_hp} / ${PLAYER_MAX_HP}`;
+    $("player-hp-fill").classList.toggle("practice",practice);
+  }
+
+  function practiceMode(){
+    return $("practice-mode").checked;
   }
 
   function advanceEnemy(){
@@ -383,11 +431,11 @@
     state.score = 0;
     state.player_hp = PLAYER_MAX_HP;
     state.gameOver = false;
-    $("score").textContent = 0;
     $("btn-restart").style.display = "none";
+    updatePlayerHp();
+    applyPracticeVisuals();
     advanceEnemy();
     nextCard();
-    updatePlayerHp();
   }
 
   function renderSlots(chars){
@@ -434,12 +482,12 @@
 
   function updateEnemyHp(){
     if(!state.enemy) return;
-    $("enemy-name").textContent = state.enemy.name;
     $("enemy").textContent = state.enemy.emoji;
     $("hp-text").textContent = `${state.enemy_hp} / ${state.enemy.hp}`;
-    $("hp-fill").style.width = (state.enemy_hp / state.enemy.hp * 100) + "%";
+    $("enemy-hp-fill").style.width = (state.enemy_hp / state.enemy.hp * 100) + "%";
   }
   function updatePlayerHp(){
+    if(practiceMode()) return;
     $("player-hp-text").textContent = `${state.player_hp} / ${PLAYER_MAX_HP}`;
     $("player-hp-fill").style.width = (state.player_hp / PLAYER_MAX_HP * 100) + "%";
   }
@@ -450,7 +498,6 @@
       state.enemy_hp--;
       if (state.enemy_hp <= 0){
         state.score += state.enemy.reward;
-        $("score").textContent = state.score;
         state.player_hp = Math.min(state.player_hp + 1, PLAYER_MAX_HP);
         updatePlayerHp();
 
@@ -477,8 +524,10 @@
 
   function onGetHit(){
     if(!state.revealed){
-        state.player_hp--;
-        updatePlayerHp();
+        if(!practiceMode()){
+          state.player_hp--;
+          updatePlayerHp();
+        }
         
         if(state.player_hp <= 0){
           state.gameOver = true;
@@ -490,7 +539,7 @@
       state.revealed = true;
       if(state.pad) state.pad.clear();
       showTarget();
-      setFeedback(`Not quite — closest: ${results[0].char} draw: ${state.current.word} to move on`, "bad");
+      //setFeedback(`Not quite — closest: ${results[0].char} draw: ${state.current.word} to move on`, "bad");
   }
 
   function handleResults(results){
@@ -516,23 +565,6 @@
     }
   }
 
-  function restartGame(){
-    startGame();
-//     state.player_hp = PLAYER_MAX_HP;
-//     state.hp = HITS_TO_KILL;
-//     state.wave = 1;
-//     state.score = 0;
-//     state.gameOver = false;
-//
-//     $("wave").textContent = 1;
-//     $("score").textContent = 0;
-//     $("btn-restart").style.display = "none";
-//
-//     updateHp(); updatePlayerHp();
-//     if(state.pad) state.pad.clear();
-//     pickChar();
-  }
-
   function submitGuess() {
     if(!state.pad || state.submitting || state.gameOver)
       return;
@@ -550,7 +582,7 @@
 
   async function initRecognizer(){
     if (typeof HanScribe === "undefined"){
-      $("status").textContent = "Recognizer failed to load (check internet on first load).";
+      //$("status").textContent = "Recognizer failed to load (check internet on first load).";
       return;
     }
     try {
@@ -560,11 +592,11 @@
         strokeColor: "#1f232c",
         strokeWidth: 4,
       });
-      $("status").textContent = "";
+      //$("status").textContent = "";
       $("btn-restart").style.display = "none";
     } catch (err){
       console.error(err);
-      $("status").textContent = "Model could not start: " + err.message;
+      //$("status").textContent = "Model could not start: " + err.message;
     }
   }
 
@@ -598,7 +630,7 @@
       $("btn-start").disabled = false;
     }
   };
-  $("btn-restart").onclick = () => restartGame();
+  $("btn-restart").onclick = () => startGame();
   $("btn-submit").onclick = () => submitGuess();
   $("btn-clear").onclick = () => state.pad && state.pad.clear();
   $("btn-undo").onclick = () => state.pad && state.pad.undo();
