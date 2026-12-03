@@ -226,7 +226,6 @@
           <div class="slots" id="slots"></div>
         </div>
       </div>
-    
       <div class="pad-wrap">
         <div id="pad"></div>
         <div class="feedback" id="feedback"></div>
@@ -259,6 +258,8 @@
   ];
 
   let DECK = [];
+  let maxTouches = 0;
+  let hasMovedFinger = false;
   const HITS_TO_KILL = 3;
   const PLAYER_MAX_HP = 10;
   const state = {
@@ -599,6 +600,28 @@
       //$("status").textContent = "Model could not start: " + err.message;
     }
   }
+
+  document.addEventListener("touchstart", (e) => {
+    maxTouches = e.touches.length;
+    hasMovedFinger = false;
+  });
+  document.addEventListener("touchmove", (e) => {
+    hasMovedFinger = true;
+  });
+  document.addEventListener("touchend", (e) => {
+    if(hasMovedFinger) return;
+    if(maxTouches === 2){
+      submitGuess();
+    } else if(maxTouches === 3){
+      if(state.pad) state.pad.clear();
+    }
+    maxTouches = 0;
+    hasMovedFinger = false;
+  });
+  document.addEventListener("touchcancel", (e) => {
+    maxTouches = 0;
+    hasMovedFinger = true;
+  });
 
   document.addEventListener("keydown", (e) => {
     if(e.key === "Space" || e.key === " "){
