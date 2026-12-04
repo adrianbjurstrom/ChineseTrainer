@@ -156,6 +156,12 @@
     <h1>Hanzi Battler</h1>
     <div class="sub">Draw character to defeat the monsters</div>
     <div class="options">
+      <label for="game-mode">Input</label>
+      <select id="game-mode">
+        <option value="paint" selected>Paint</option>
+        <option value="type-pinyin">Type Pinyin</option>
+        <option value="recognize">Recognize</option>
+      </select>
       <label for="deck-level">HSK level</label>
       <select id="deck-level">
         <option value="1">HSK 1</option>
@@ -166,10 +172,6 @@
         <option value="6">HSK 6</option>
         <option value="7">HSK 7</option>
       </select>
-      <label class="check">
-        <input type="checkbox" id="deck-inclusive" checked>
-        Include characters from lower levels
-      </label>
       <label for="card-count">Number of characters</label>
       <select id="card-count">
         <option value="10">10</option>
@@ -223,12 +225,11 @@
           <div class="meaning-row">
             <span id="meaning-text"></span>
           </div>
-          <div class="slots" id="slots"></div>
         </div>
       </div>
+      <div class="feedback" id="feedback"></div>
       <div class="pad-wrap">
         <div id="pad"></div>
-        <div class="feedback" id="feedback"></div>
         <div class="controls">
           <button id="btn-submit">Submit ✅</button>
           <button id="btn-clear">Clear ❌</button>
@@ -265,24 +266,22 @@
   const state = {
     queue: [], //Word queue
     totalCards: 0, //Total number of cards in the queue
-    current: null, //Current word
+    currentCard: null, //Current word
     pos: 0, // Wich character we are on in the word
-    wave:1,
+    
+    score:0,
 
     enemies: [], //Enemy queue
     enemy: null, //Current enemy
     enemy_index: -1,
     enemy_hp:0, //Current enemy hp
 
-    score:0,
     revealed:false, // To make you redraw the character if you are wrong
     player_hp:PLAYER_MAX_HP,
     gameOver: false,
-    current:null,
     pad:null,
     locked:false
   };
-
   const $ = id => document.getElementById(id);
 
   function getMandarinVoice(){
@@ -365,12 +364,14 @@
       if(!response.ok) throw new Error("JSON file could not be fetched");
       const rawData = await response.json();
       DECK = rawData.map(item => {
-        const form = item.forms[0];
-        if(!form) throw new Error(`No forms found for word: ${item.simplified}`);
         return {
-          word: item.simplified,
-          py: form.transcriptions.pinyin,
-          mean: form.meanings.join(" / ")
+          hanzi: item.hanzi,
+          pinyin: item.pinyin,
+          tones: item.tones,
+          meaning: item.meaning,
+          exampleChinese: item.exampleChinese,
+          examplePinyin: item.examplePinyin,
+          exampleEnglish: item.exampleEnglish,
         };
       }); 
   }
@@ -383,8 +384,7 @@
 
   function selectedDeckPath(){
     const level = $("deck-level").value;
-    const folder = $("deck-inclusive").checked ? "inclusive" : "exclusive";
-    return `wordlists/${folder}/${level}.json`;
+    return `wordlists/${level}.json`;
   }
 
   function showTarget(){
@@ -392,7 +392,7 @@
     const box = $("target-ch");
 
     if(state.revealed){
-      box.textContent = chars[state.pos] || state.current.word;
+      box.textContent = chars[state.pos] || state.currentCard.hanzi;
       box.style.display = "";
     } else {
       box.textContent = "-";
@@ -406,7 +406,7 @@
   }
 
   function currentChars(){
-    return Array.from(state.current.word);
+    return Array.from(state.currentCard.hanzi);
   }
 
   function shuffle(arr){
@@ -456,14 +456,14 @@
       return;
     }
 
-    state.current = state.queue[0];
+    state.currentCard = state.queue[0];
     state.pos = 0;
     state.revealed = false;
 
     const chars = currentChars();
 
-    $("pinyin-text").textContent = state.current.py;
-    $("meaning-text").textContent = state.current.mean;
+    $("pinyin-text").textContent = state.currentCard.pinyin;
+    $("meaning-text").textContent = state.currentCard.meaning;
     renderSlots(chars);
   }
 
@@ -517,7 +517,7 @@
       state.queue.push(state.queue.shift());
       
     }
-    setFeedback(`✅ Correct! ${state.current.word} = ${state.current.py} (${state.current.mean}) now next word!`, "good");
+    setFeedback(`✅ Correct! ${state.currentCard.hanzi} = ${state.currentCard.pinyin} (${state.currentCard.meaning}) now next word!`, "good");
     if (state.pad) state.pad.clear();
     nextCard(); 
     showTarget();
@@ -633,7 +633,7 @@
   });
 
   $("speak-btn").onclick = () => {
-    if(state.current) speakChinese(state.current.word);
+    if(state.currentCard) speakChinese(state.currentCard.hanzi);
   };
 
   speechSynthesis.onvoiceschanged = () => getMandarinVoice(); //Refresh voice list when it changes
