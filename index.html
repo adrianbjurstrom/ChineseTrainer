@@ -168,11 +168,12 @@
     <div class="options">
       <label for="game-mode">Input</label>
       <select id="game-mode">
-        <option value="paint" selected>Paint</option>
+        <option value="paint" selected>Draw character</option>
         <option value="type-pinyin">Type Pinyin</option>
       </select>
-      <label class="check">
-        <input type="checkbox" id="no-tone-mode"> Write tones (ni3hao3 vs nihao)
+      <label class="check" id="write-tone-checkbox-row">
+        <input type="checkbox" id="no-tone-mode"> 
+        Write tones (ni3hao3 vs nihao)
       </label>
       <label for="deck-level">HSK level</label>
       <select id="deck-level">
@@ -195,7 +196,7 @@
         <option value="100">100</option>
         <option value="all">All</option>
       </select>
-       <label class="check">
+      <label class="check">
         <input type="checkbox" id="practice-mode">
         Practice mode (no damage, but no score)
       </label>
@@ -249,7 +250,19 @@
       </div>
       <div class="feedback" id="feedback"></div>
       <div id="pinyin-input-wrap" style="margin-top:10px; display:none;">
-        <input id="pinyin-guess" placeholder="Type pinyin e.g. ni3hao3" style="width:100%; padding:8px; border-radius:8px; background:#262c37; color:white; border:1px solid var(--line);">
+        <input id="pinyin-guess" placeholder="Type pinyin e.g. ni3hao3" 
+          enterkeyhint="go"
+          autocapitalize="off"
+          autocorrect="off"
+          spellcheck="false"
+          autocomplete="off"
+
+          style="width:100%;
+          padding:8px;
+          border-radius:8px;
+          background:#262c37;
+          color:white;
+          border:1px solid var(--line);">
       </div>
       <div class="pad-wrap">
         <div id="pad"></div>
@@ -310,6 +323,16 @@
   function getMandarinVoice(){
     const voices = speechSynthesis.getVoices();
     return voices.find(v => v.lang.startsWith("zh-CN")) || null;
+  }
+
+  function updateToneCheckboxVisibility() {
+    const modeSelect = document.getElementById("game-mode");
+    const toneRow = document.getElementById("write-tone-checkbox-row");
+    if (modeSelect.value === "type-pinyin") {
+      toneRow.style.display = "block";
+    } else {
+      toneRow.style.display = "none";
+    }
   }
 
   function getGameMode(){
@@ -704,7 +727,7 @@
     const noToneCheckbox = document.getElementById("no-tone-mode").checked;
 
     let correct = false;
-    if (noToneCheckbox) {
+    if (!noToneCheckbox) {
       correct = userNoTone === noToneExpected;
     } else {
       correct = user === strictExpected || user === looseExpected;
@@ -720,6 +743,24 @@
       const spacedExpected = syllableInfo.map(s => s.loose).join(" ");
       setFeedback(`❌ Wrong! Expected: ${spacedExpected}`, "bad");
     }
+  }
+
+  function setupPinyinEnter() {
+    const input = $("pinyin-guess");
+    if (!input || input.dataset.enterBound === "1") return;
+    input.dataset.enterBound = "1";
+
+    let justSubmitted = false;
+
+    input.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.keyCode === 13) {
+        e.preventDefault();          // stops form submit / newline
+        if (justSubmitted) return;   // stops double fire on some mobile IMEs
+        justSubmitted = true;
+        checkPinyinGuess();
+        setTimeout(() => { justSubmitted = false; }, 250);
+      }
+    });
   }
 
   document.addEventListener("touchstart", (e) => {
@@ -794,7 +835,10 @@
     if(confirm("Are you sure you want to leave the battle?")){
       showScreen("start");
     }
-  };
+  }
+  updateToneCheckboxVisibility();
+  document.getElementById("game-mode").addEventListener("change", updateToneCheckboxVisibility);
+  setupPinyinEnter();
   initRecognizer();
   </script>
 </body>
