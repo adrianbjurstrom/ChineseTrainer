@@ -13,7 +13,7 @@
     "examples": "The example sentences: largely from the Tatoeba Project (https://tatoeba.org), CC BY 2.0 FR, plus sentences written for Gushi.",
     "compilation": "The selection, the pinyin, the tone numbers, the sense ordering and the checking: Gushi."
   },
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "kind": "words",
   "level": 1,
   "count": 300,
@@ -61,8 +61,8 @@
     {
       "level": 1,
       "hanzi": "爸爸",
-      "pinyin": "bàba",
-      "tones": "4 5",
+      "pinyin": "bà bà",
+      "tones": "4 4",
       "meaning": "father, dad",
       "exampleChinese": "我爸爸很忙。",
       "examplePinyin": "Wǒ bàba hěn máng.",
@@ -81,7 +81,7 @@
     {
       "level": 1,
       "hanzi": "白天",
-      "pinyin": "báitiān",
+      "pinyin": "bái tiān",
       "tones": "2 1",
       "meaning": "daytime; during the day; day",
       "exampleChinese": "他白天睡觉，晚上工作。",
@@ -101,7 +101,7 @@
     {
       "level": 1,
       "hanzi": "包子",
-      "pinyin": "bāozi",
+      "pinyin": "bāo zi",
       "tones": "1 5",
       "meaning": "steamed stuffed bun",
       "exampleChinese": "我一天只吃两个包子。",
@@ -111,7 +111,7 @@
     {
       "level": 1,
       "hanzi": "杯子",
-      "pinyin": "bēizi",
+      "pinyin": "bēi zi",
       "tones": "1 5",
       "meaning": "cup, glass",
       "exampleChinese": "杯子在桌上。",
@@ -161,8 +161,8 @@
     {
       "level": 1,
       "hanzi": "不客气",
-      "pinyin": "bú kèqi",
-      "tones": "2 4 5",
+      "pinyin": "bú kè qì",
+      "tones": "2 4 4",
       "meaning": "you are welcome, don't mention it",
       "exampleChinese": "“谢谢你！”“不客气。”",
       "examplePinyin": "\"Xièxie nǐ!\" \"Bú kèqi.\"",
@@ -171,7 +171,7 @@
     {
       "level": 1,
       "hanzi": "不要",
-      "pinyin": "búyào",
+      "pinyin": "bú yào",
       "tones": "2 4",
       "meaning": "don't!; must not",
       "exampleChinese": "不要说话了。",
@@ -211,7 +211,7 @@
     {
       "level": 1,
       "hanzi": "超市",
-      "pinyin": "chāoshì",
+      "pinyin": "chāo shì",
       "tones": "1 4",
       "meaning": "supermarket",
       "exampleChinese": "去了超市。",
@@ -251,7 +251,7 @@
     {
       "level": 1,
       "hanzi": "出租车",
-      "pinyin": "chūzūchē",
+      "pinyin": "chū zū chē",
       "tones": "1 1 1",
       "meaning": "taxi, cab",
       "exampleChinese": "出租车到了。",
@@ -271,7 +271,7 @@
     {
       "level": 1,
       "hanzi": "打电话",
-      "pinyin": "dǎdiànhuà",
+      "pinyin": "dǎ diàn huà",
       "tones": "3 4 4",
       "meaning": "make a phone call",
       "exampleChinese": "打电话回家！",
@@ -281,7 +281,7 @@
     {
       "level": 1,
       "hanzi": "大家",
-      "pinyin": "dàjiā",
+      "pinyin": "dà jiā",
       "tones": "4 1",
       "meaning": "everyone",
       "exampleChinese": "请大家合上书。",
@@ -301,7 +301,7 @@
     {
       "level": 1,
       "hanzi": "大学",
-      "pinyin": "dàxué",
+      "pinyin": "dà xué",
       "tones": "4 2",
       "meaning": "university; college; the Great Learning, one of the Four Books 四书 in Confucianism",
       "exampleChinese": "我是个大学生。",
@@ -311,7 +311,7 @@
     {
       "level": 1,
       "hanzi": "大学生",
-      "pinyin": "dàxuéshēng",
+      "pinyin": "dà xué shēng",
       "tones": "4 2 1",
       "meaning": "university student; college student",
       "exampleChinese": "我是个大学生。",
@@ -361,7 +361,7 @@
     {
       "level": 1,
       "hanzi": "电话",
-      "pinyin": "diànhuà",
+      "pinyin": "diàn huà",
       "tones": "4 4",
       "meaning": "telephone; phone call; phone number",
       "exampleChinese": "匪警电话是多少？",
@@ -371,7 +371,7 @@
     {
       "level": 1,
       "hanzi": "电脑",
-      "pinyin": "diànnǎo",
+      "pinyin": "diàn nǎo",
       "tones": "4 3",
       "meaning": "computer",
       "exampleChinese": "我的电脑很新。",
@@ -381,7 +381,7 @@
     {
       "level": 1,
       "hanzi": "电视",
-      "pinyin": "diànshì",
+      "pinyin": "diàn shì",
       "tones": "4 4",
       "meaning": "television",
       "exampleChinese": "我不常看电视。",
@@ -391,7 +391,7 @@
     {
       "level": 1,
       "hanzi": "电影",
-      "pinyin": "diànyǐng",
+      "pinyin": "diàn yǐng",
       "tones": "4 3",
       "meaning": "film, movie",
       "exampleChinese": "我们去看电影吧！",
@@ -401,7 +401,7 @@
     {
       "level": 1,
       "hanzi": "电影院",
-      "pinyin": "diànyǐngyuàn",
+      "pinyin": "diàn yǐng yuàn",
       "tones": "4 3 4",
       "meaning": "cinema; movie theater",
       "exampleChinese": "我们去电影院怎么样？",
@@ -411,7 +411,7 @@
     {
       "level": 1,
       "hanzi": "弟弟",
-      "pinyin": "dìdi",
+      "pinyin": "dì di",
       "tones": "4 5",
       "meaning": "younger brother",
       "exampleChinese": "他是我弟弟。",
@@ -421,8 +421,8 @@
     {
       "level": 1,
       "hanzi": "东西",
-      "pinyin": "dōngxi",
-      "tones": "1 5",
+      "pinyin": "dōng xī",
+      "tones": "1 1",
       "meaning": "thing, anything",
       "exampleChinese": "我正在吃东西。",
       "examplePinyin": "Wǒ zhèngzài chī dōngxi.",
@@ -441,7 +441,7 @@
     {
       "level": 1,
       "hanzi": "都",
-      "pinyin": "dū, dōu",
+      "pinyin": "dōu",
       "tones": "1",
       "meaning": "all; both; even",
       "exampleChinese": "那些狗都很大。",
@@ -461,8 +461,8 @@
     {
       "level": 1,
       "hanzi": "对不起",
-      "pinyin": "duìbuqǐ",
-      "tones": "4 5 3",
+      "pinyin": "duì bù qǐ",
+      "tones": "4 4 3",
       "meaning": "sorry; excuse me",
       "exampleChinese": "对不起。",
       "examplePinyin": "Duìbuqǐ.",
@@ -481,7 +481,7 @@
     {
       "level": 1,
       "hanzi": "多少",
-      "pinyin": "duōshǎo",
+      "pinyin": "duō shǎo",
       "tones": "1 3",
       "meaning": "how many; how much",
       "exampleChinese": "汉字有多少个？",
@@ -491,7 +491,7 @@
     {
       "level": 1,
       "hanzi": "读书",
-      "pinyin": "dúshū",
+      "pinyin": "dú shū",
       "tones": "2 1",
       "meaning": "to read a book; to study; to attend school",
       "exampleChinese": "我在读书。",
@@ -511,7 +511,7 @@
     {
       "level": 1,
       "hanzi": "儿子",
-      "pinyin": "érzi",
+      "pinyin": "ér zi",
       "tones": "2 5",
       "meaning": "son",
       "exampleChinese": "我儿子上小学。",
@@ -531,7 +531,7 @@
     {
       "level": 1,
       "hanzi": "饭店",
-      "pinyin": "fàndiàn",
+      "pinyin": "fàn diàn",
       "tones": "4 4",
       "meaning": "restaurant; hotel",
       "exampleChinese": "我们的饭店是最好的。",
@@ -541,7 +541,7 @@
     {
       "level": 1,
       "hanzi": "房间",
-      "pinyin": "fángjiān",
+      "pinyin": "fáng jiān",
       "tones": "2 1",
       "meaning": "room",
       "exampleChinese": "房间里有火。",
@@ -551,7 +551,7 @@
     {
       "level": 1,
       "hanzi": "非常",
-      "pinyin": "fēicháng",
+      "pinyin": "fēi cháng",
       "tones": "1 2",
       "meaning": "extremely; extraordinary; very",
       "exampleChinese": "非常冷。",
@@ -561,7 +561,7 @@
     {
       "level": 1,
       "hanzi": "飞机",
-      "pinyin": "fēijī",
+      "pinyin": "fēi jī",
       "tones": "1 1",
       "meaning": "airplane",
       "exampleChinese": "飞机九点起飞。",
@@ -581,7 +581,7 @@
     {
       "level": 1,
       "hanzi": "分钟",
-      "pinyin": "fēnzhōng",
+      "pinyin": "fēn zhōng",
       "tones": "1 1",
       "meaning": "minute",
       "exampleChinese": "再给我五分钟。",
@@ -591,7 +591,7 @@
     {
       "level": 1,
       "hanzi": "高兴",
-      "pinyin": "gāoxìng",
+      "pinyin": "gāo xìng",
       "tones": "1 4",
       "meaning": "happy",
       "exampleChinese": "我不高兴。",
@@ -621,8 +621,8 @@
     {
       "level": 1,
       "hanzi": "哥哥",
-      "pinyin": "gēge",
-      "tones": "1 5",
+      "pinyin": "gē gē",
+      "tones": "1 1",
       "meaning": "older brother",
       "exampleChinese": "他有三个哥哥。",
       "examplePinyin": "Tā yǒu sān gè gēge.",
@@ -641,7 +641,7 @@
     {
       "level": 1,
       "hanzi": "公司",
-      "pinyin": "gōngsī",
+      "pinyin": "gōng sī",
       "tones": "1 1",
       "meaning": "company; corporation",
       "exampleChinese": "他一个人在公司。",
@@ -651,7 +651,7 @@
     {
       "level": 1,
       "hanzi": "工作",
-      "pinyin": "gōngzuò",
+      "pinyin": "gōng zuò",
       "tones": "1 4",
       "meaning": "work; job; to work",
       "exampleChinese": "回去工作。",
@@ -701,7 +701,7 @@
     {
       "level": 1,
       "hanzi": "孩子",
-      "pinyin": "háizi",
+      "pinyin": "hái zi",
       "tones": "2 5",
       "meaning": "child; children; son or daughter",
       "exampleChinese": "孩子发高烧了。",
@@ -711,7 +711,7 @@
     {
       "level": 1,
       "hanzi": "汉语",
-      "pinyin": "hànyǔ",
+      "pinyin": "hàn yǔ",
       "tones": "4 3",
       "meaning": "Chinese Mandarin",
       "exampleChinese": "他也学习汉语。",
@@ -721,7 +721,7 @@
     {
       "level": 1,
       "hanzi": "汉字",
-      "pinyin": "Hànzì",
+      "pinyin": "hàn zì",
       "tones": "4 4",
       "meaning": "Chinese character(s)",
       "exampleChinese": "汉字有多少个？",
@@ -751,7 +751,7 @@
     {
       "level": 1,
       "hanzi": "好吃",
-      "pinyin": "hǎochī",
+      "pinyin": "hǎo chī",
       "tones": "3 1",
       "meaning": "tasty",
       "exampleChinese": "我想吃点好吃的。",
@@ -761,7 +761,7 @@
     {
       "level": 1,
       "hanzi": "好看",
-      "pinyin": "hǎokàn",
+      "pinyin": "hǎo kàn",
       "tones": "3 4",
       "meaning": "good-looking; nice-looking; (of a movie, book, TV show etc) good",
       "exampleChinese": "好好看这张照片。",
@@ -771,7 +771,7 @@
     {
       "level": 1,
       "hanzi": "好听",
-      "pinyin": "hǎotīng",
+      "pinyin": "hǎo tīng",
       "tones": "3 1",
       "meaning": "pleasant to hear",
       "exampleChinese": "我唱歌很好听。",
@@ -781,8 +781,8 @@
     {
       "level": 1,
       "hanzi": "好玩儿",
-      "pinyin": "hǎowánr",
-      "tones": "3 2 5",
+      "pinyin": "hǎo wán ér",
+      "tones": "3 2 2",
       "meaning": "erhua variant of 好玩",
       "exampleChinese": "这个游戏很好玩儿。",
       "examplePinyin": "Zhège yóuxì hěn hǎowánr.",
@@ -851,7 +851,7 @@
     {
       "level": 1,
       "hanzi": "火车",
-      "pinyin": "huǒchē",
+      "pinyin": "huǒ chē",
       "tones": "3 1",
       "meaning": "train",
       "exampleChinese": "你坐火车去吗？",
@@ -911,7 +911,7 @@
     {
       "level": 1,
       "hanzi": "饺子",
-      "pinyin": "jiǎozi",
+      "pinyin": "jiǎo zi",
       "tones": "3 5",
       "meaning": "dumpling; potsticker",
       "exampleChinese": "对不起，饺子卖完了。",
@@ -921,7 +921,7 @@
     {
       "level": 1,
       "hanzi": "家人",
-      "pinyin": "jiārén",
+      "pinyin": "jiā rén",
       "tones": "1 2",
       "meaning": "family member; (old) servant",
       "exampleChinese": "你的家人好么？",
@@ -931,7 +931,7 @@
     {
       "level": 1,
       "hanzi": "鸡蛋",
-      "pinyin": "jīdàn",
+      "pinyin": "jī dàn",
       "tones": "1 4",
       "meaning": "(chicken) egg",
       "exampleChinese": "我不喜欢鸡蛋。",
@@ -941,8 +941,8 @@
     {
       "level": 1,
       "hanzi": "姐姐",
-      "pinyin": "jiějie",
-      "tones": "3 5",
+      "pinyin": "jiě jiě",
+      "tones": "3 3",
       "meaning": "older sister",
       "exampleChinese": "他有三个姐姐。",
       "examplePinyin": "Tā yǒu sān gè jiějie.",
@@ -951,7 +951,7 @@
     {
       "level": 1,
       "hanzi": "今年",
-      "pinyin": "jīnnián",
+      "pinyin": "jīn nián",
       "tones": "1 2",
       "meaning": "this year",
       "exampleChinese": "她今年升职了。",
@@ -961,7 +961,7 @@
     {
       "level": 1,
       "hanzi": "今天",
-      "pinyin": "jīntiān",
+      "pinyin": "jīn tiān",
       "tones": "1 1",
       "meaning": "today",
       "exampleChinese": "今天下雨。",
@@ -981,7 +981,7 @@
     {
       "level": 1,
       "hanzi": "觉得",
-      "pinyin": "juéde",
+      "pinyin": "jué de",
       "tones": "2 5",
       "meaning": "feel; think",
       "exampleChinese": "这个你觉得怎样？",
@@ -1001,7 +1001,7 @@
     {
       "level": 1,
       "hanzi": "开车",
-      "pinyin": "kāichē",
+      "pinyin": "kāi chē",
       "tones": "1 1",
       "meaning": "to drive a car (or train etc); (slang) to post sexual content online; to make a sexual joke",
       "exampleChinese": "开车不能闯红灯。",
@@ -1021,7 +1021,7 @@
     {
       "level": 1,
       "hanzi": "看病",
-      "pinyin": "kànbìng",
+      "pinyin": "kàn bìng",
       "tones": "4 4",
       "meaning": "to visit a doctor; to see a patient",
       "exampleChinese": "我要看病。",
@@ -1031,7 +1031,7 @@
     {
       "level": 1,
       "hanzi": "看见",
-      "pinyin": "kànjiàn",
+      "pinyin": "kàn jiàn",
       "tones": "4 4",
       "meaning": "to see; to catch sight of",
       "exampleChinese": "您看见它了吗？",
@@ -1051,7 +1051,7 @@
     {
       "level": 1,
       "hanzi": "可以",
-      "pinyin": "kěyǐ",
+      "pinyin": "kě yǐ",
       "tones": "3 3",
       "meaning": "can; may; possible",
       "exampleChinese": "我可以试穿吗？",
@@ -1091,7 +1091,7 @@
     {
       "level": 1,
       "hanzi": "老师",
-      "pinyin": "lǎoshī",
+      "pinyin": "lǎo shī",
       "tones": "3 1",
       "meaning": "teacher",
       "exampleChinese": "他是老师。",
@@ -1191,8 +1191,8 @@
     {
       "level": 1,
       "hanzi": "妈妈",
-      "pinyin": "māma",
-      "tones": "1 5",
+      "pinyin": "mā mā",
+      "tones": "1 1",
       "meaning": "mother",
       "exampleChinese": "妈妈很忙。",
       "examplePinyin": "Māma hěn máng.",
@@ -1221,8 +1221,8 @@
     {
       "level": 1,
       "hanzi": "没关系",
-      "pinyin": "méiguānxi",
-      "tones": "2 1 5",
+      "pinyin": "méi guān xì",
+      "tones": "2 1 4",
       "meaning": "it doesn't matter, that's all right",
       "exampleChinese": "没关系。",
       "examplePinyin": "Méiguānxi.",
@@ -1231,8 +1231,8 @@
     {
       "level": 1,
       "hanzi": "妹妹",
-      "pinyin": "mèimei",
-      "tones": "4 5",
+      "pinyin": "mèi mèi",
+      "tones": "4 4",
       "meaning": "younger sister",
       "exampleChinese": "我是你的妹妹。",
       "examplePinyin": "Wǒ shì nǐ de mèimei.",
@@ -1241,7 +1241,7 @@
     {
       "level": 1,
       "hanzi": "没事",
-      "pinyin": "méishì",
+      "pinyin": "méi shì",
       "tones": "2 4",
       "meaning": "it's not important; it's nothing; never mind",
       "exampleChinese": "你没事吧？",
@@ -1251,7 +1251,7 @@
     {
       "level": 1,
       "hanzi": "没有",
-      "pinyin": "méiyǒu",
+      "pinyin": "méi yǒu",
       "tones": "2 3",
       "meaning": "to not have; to not be",
       "exampleChinese": "我没有姐妹。",
@@ -1271,7 +1271,7 @@
     {
       "level": 1,
       "hanzi": "面包",
-      "pinyin": "miànbāo",
+      "pinyin": "miàn bāo",
       "tones": "4 1",
       "meaning": "bread",
       "exampleChinese": "我吃面包。",
@@ -1281,8 +1281,8 @@
     {
       "level": 1,
       "hanzi": "面条儿",
-      "pinyin": "miàntiáor",
-      "tones": "4 2 5",
+      "pinyin": "miàn tiáo ér",
+      "tones": "4 2 2",
       "meaning": "erhua variant of 面条",
       "exampleChinese": "中午我吃了一碗面条儿。",
       "examplePinyin": "Zhōngwǔ wǒ chī le yì wǎn miàntiáor.",
@@ -1291,7 +1291,7 @@
     {
       "level": 1,
       "hanzi": "米饭",
-      "pinyin": "mǐfàn",
+      "pinyin": "mǐ fàn",
       "tones": "3 4",
       "meaning": "cooked rice",
       "exampleChinese": "我在吃米饭。",
@@ -1301,7 +1301,7 @@
     {
       "level": 1,
       "hanzi": "明年",
-      "pinyin": "míngnián",
+      "pinyin": "míng nián",
       "tones": "2 2",
       "meaning": "next year",
       "exampleChinese": "我明年17岁。",
@@ -1311,7 +1311,7 @@
     {
       "level": 1,
       "hanzi": "明天",
-      "pinyin": "míngtiān",
+      "pinyin": "míng tiān",
       "tones": "2 1",
       "meaning": "tomorrow",
       "exampleChinese": "明天是星期天。",
@@ -1321,8 +1321,8 @@
     {
       "level": 1,
       "hanzi": "名字",
-      "pinyin": "míngzi",
-      "tones": "2 5",
+      "pinyin": "míng zì",
+      "tones": "2 4",
       "meaning": "name",
       "exampleChinese": "你叫什么名字？",
       "examplePinyin": "Nǐ jiào shénme míngzi?",
@@ -1351,8 +1351,8 @@
     {
       "level": 1,
       "hanzi": "哪儿",
-      "pinyin": "nǎ'er",
-      "tones": "3 5",
+      "pinyin": "nǎ ér",
+      "tones": "3 2",
       "meaning": "where",
       "exampleChinese": "你去哪儿？",
       "examplePinyin": "Nǐ qù nǎ'er?",
@@ -1361,8 +1361,8 @@
     {
       "level": 1,
       "hanzi": "那边",
-      "pinyin": "nàbian",
-      "tones": "4 5",
+      "pinyin": "nà biān",
+      "tones": "4 1",
       "meaning": "over there; yonder",
       "exampleChinese": "那边有人吗？",
       "examplePinyin": "Nàbian yǒurén ma?",
@@ -1371,7 +1371,7 @@
     {
       "level": 1,
       "hanzi": "那个",
-      "pinyin": "nàge",
+      "pinyin": "nà ge",
       "tones": "4 5",
       "meaning": "that one; that thing; that (as opposed to this)",
       "exampleChinese": "那个男人是谁？",
@@ -1381,7 +1381,7 @@
     {
       "level": 1,
       "hanzi": "哪个",
-      "pinyin": "nǎge",
+      "pinyin": "nǎ ge",
       "tones": "3 5",
       "meaning": "which; who",
       "exampleChinese": "哪个包是你的？",
@@ -1391,8 +1391,8 @@
     {
       "level": 1,
       "hanzi": "那里",
-      "pinyin": "nàli",
-      "tones": "4 5",
+      "pinyin": "nà lǐ",
+      "tones": "4 3",
       "meaning": "there; that place",
       "exampleChinese": "看那里。",
       "examplePinyin": "Kàn nàli.",
@@ -1401,7 +1401,7 @@
     {
       "level": 1,
       "hanzi": "哪里",
-      "pinyin": "nǎlǐ",
+      "pinyin": "nǎ lǐ",
       "tones": "3 3",
       "meaning": "where?; somewhere; anywhere",
       "exampleChinese": "您住在哪里？",
@@ -1421,8 +1421,8 @@
     {
       "level": 1,
       "hanzi": "男朋友",
-      "pinyin": "nánpéngyou",
-      "tones": "2 2 5",
+      "pinyin": "nán péng yǒu",
+      "tones": "2 2 3",
       "meaning": "boyfriend",
       "exampleChinese": "她有男朋友了。",
       "examplePinyin": "Tā yǒu nánpéngyou le.",
@@ -1431,8 +1431,8 @@
     {
       "level": 1,
       "hanzi": "那儿",
-      "pinyin": "nàr",
-      "tones": "4 5",
+      "pinyin": "nà ér",
+      "tones": "4 2",
       "meaning": "there",
       "exampleChinese": "你的在那儿呢。",
       "examplePinyin": "Nǐ de zài nàr ne.",
@@ -1441,7 +1441,7 @@
     {
       "level": 1,
       "hanzi": "那些",
-      "pinyin": "nàxiē",
+      "pinyin": "nà xiē",
       "tones": "4 1",
       "meaning": "those",
       "exampleChinese": "那些狗都很大。",
@@ -1451,7 +1451,7 @@
     {
       "level": 1,
       "hanzi": "哪些",
-      "pinyin": "nǎxiē",
+      "pinyin": "nǎ xiē",
       "tones": "3 1",
       "meaning": "which ones?; who?; what?",
       "exampleChinese": "哪些是最好的？",
@@ -1501,7 +1501,7 @@
     {
       "level": 1,
       "hanzi": "你好",
-      "pinyin": "nǐhǎo",
+      "pinyin": "nǐ hǎo",
       "tones": "3 3",
       "meaning": "hello; hi",
       "exampleChinese": "我会给点你好东西。",
@@ -1511,7 +1511,7 @@
     {
       "level": 1,
       "hanzi": "你们",
-      "pinyin": "nǐmen",
+      "pinyin": "nǐ men",
       "tones": "3 5",
       "meaning": "you (plural)",
       "exampleChinese": "你们是朋友？",
@@ -1531,7 +1531,7 @@
     {
       "level": 1,
       "hanzi": "牛奶",
-      "pinyin": "niúnǎi",
+      "pinyin": "niú nǎi",
       "tones": "2 3",
       "meaning": "cow's milk",
       "exampleChinese": "我在喝牛奶。",
@@ -1551,7 +1551,7 @@
     {
       "level": 1,
       "hanzi": "女儿",
-      "pinyin": "nǚ'ér",
+      "pinyin": "nǚ ér",
       "tones": "3 2",
       "meaning": "daughter",
       "exampleChinese": "她是我女儿。",
@@ -1561,8 +1561,8 @@
     {
       "level": 1,
       "hanzi": "女朋友",
-      "pinyin": "nǚpéngyou",
-      "tones": "3 2 5",
+      "pinyin": "nǚ péng yǒu",
+      "tones": "3 2 3",
       "meaning": "girlfriend",
       "exampleChinese": "我想找女朋友。",
       "examplePinyin": "Wǒ xiǎng zhǎo nǚpéngyou.",
@@ -1571,7 +1571,7 @@
     {
       "level": 1,
       "hanzi": "女士",
-      "pinyin": "nǚshì",
+      "pinyin": "nǚ shì",
       "tones": "3 4",
       "meaning": "lady; madam; Miss",
       "exampleChinese": "我是位女士。",
@@ -1581,8 +1581,8 @@
     {
       "level": 1,
       "hanzi": "朋友",
-      "pinyin": "péngyou",
-      "tones": "2 5",
+      "pinyin": "péng yǒu",
+      "tones": "2 3",
       "meaning": "friend",
       "exampleChinese": "你们是朋友？",
       "examplePinyin": "Nǐmen shì péngyou?",
@@ -1591,7 +1591,7 @@
     {
       "level": 1,
       "hanzi": "便宜",
-      "pinyin": "piányi",
+      "pinyin": "pián yi",
       "tones": "2 5",
       "meaning": "cheap",
       "exampleChinese": "它真的很便宜。",
@@ -1601,8 +1601,8 @@
     {
       "level": 1,
       "hanzi": "漂亮",
-      "pinyin": "piàoliang",
-      "tones": "4 5",
+      "pinyin": "piào liàng",
+      "tones": "4 4",
       "meaning": "beautiful, pretty (things and girls)",
       "exampleChinese": "这条丝巾很漂亮。",
       "examplePinyin": "Zhè tiáo sījīn hěn piàoliang.",
@@ -1611,7 +1611,7 @@
     {
       "level": 1,
       "hanzi": "苹果",
-      "pinyin": "píngguǒ",
+      "pinyin": "píng guǒ",
       "tones": "2 3",
       "meaning": "apple",
       "exampleChinese": "我吃苹果了。",
@@ -1681,7 +1681,7 @@
     {
       "level": 1,
       "hanzi": "请问",
-      "pinyin": "qǐngwèn",
+      "pinyin": "qǐng wèn",
       "tones": "3 4",
       "meaning": "Excuse me, may I ask...?",
       "exampleChinese": "请问你的名字是？",
@@ -1701,7 +1701,7 @@
     {
       "level": 1,
       "hanzi": "去年",
-      "pinyin": "qùnián",
+      "pinyin": "qù nián",
       "tones": "4 2",
       "meaning": "last year",
       "exampleChinese": "她去年出生。",
@@ -1731,8 +1731,8 @@
     {
       "level": 1,
       "hanzi": "认识",
-      "pinyin": "rènshi",
-      "tones": "4 5",
+      "pinyin": "rèn shí",
+      "tones": "4 2",
       "meaning": "to know; to recognize; to be acquainted with",
       "exampleChinese": "她认识我。",
       "examplePinyin": "Tā rènshi wǒ.",
@@ -1781,7 +1781,7 @@
     {
       "level": 1,
       "hanzi": "商店",
-      "pinyin": "shāngdiàn",
+      "pinyin": "shāng diàn",
       "tones": "1 4",
       "meaning": "shop, store",
       "exampleChinese": "他去了商店。",
@@ -1791,7 +1791,7 @@
     {
       "level": 1,
       "hanzi": "上课",
-      "pinyin": "shàngkè",
+      "pinyin": "shàng kè",
       "tones": "4 4",
       "meaning": "to go to class; to attend class; to go to teach a class",
       "exampleChinese": "学校8点半开始上课。",
@@ -1801,7 +1801,7 @@
     {
       "level": 1,
       "hanzi": "上午",
-      "pinyin": "shàngwǔ",
+      "pinyin": "shàng wǔ",
       "tones": "4 3",
       "meaning": "morning",
       "exampleChinese": "昨天上午下大雨。",
@@ -1811,7 +1811,7 @@
     {
       "level": 1,
       "hanzi": "上学",
-      "pinyin": "shàngxué",
+      "pinyin": "shàng xué",
       "tones": "4 2",
       "meaning": "to go to school; to attend school",
       "exampleChinese": "你还在上学吗？",
@@ -1831,7 +1831,7 @@
     {
       "level": 1,
       "hanzi": "谁",
-      "pinyin": "shéi",
+      "pinyin": "shuí",
       "tones": "2",
       "meaning": "who; whom",
       "exampleChinese": "他是谁？",
@@ -1851,7 +1851,7 @@
     {
       "level": 1,
       "hanzi": "什么",
-      "pinyin": "shénme",
+      "pinyin": "shén me",
       "tones": "2 5",
       "meaning": "what",
       "exampleChinese": "早饭吃什么？",
@@ -1891,8 +1891,8 @@
     {
       "level": 1,
       "hanzi": "时候",
-      "pinyin": "shíhou",
-      "tones": "2 5",
+      "pinyin": "shí hòu",
+      "tones": "2 4",
       "meaning": "time; moment; when",
       "exampleChinese": "它什么时候到？",
       "examplePinyin": "Tā shénme shíhou dào?",
@@ -1901,7 +1901,7 @@
     {
       "level": 1,
       "hanzi": "时间",
-      "pinyin": "shíjiān",
+      "pinyin": "shí jiān",
       "tones": "2 1",
       "meaning": "time; period",
       "exampleChinese": "睡觉时间到了。",
@@ -1911,7 +1911,7 @@
     {
       "level": 1,
       "hanzi": "手机",
-      "pinyin": "shǒujī",
+      "pinyin": "shǒu jī",
       "tones": "3 1",
       "meaning": "mobile (cell) phone",
       "exampleChinese": "给我你的手机。",
@@ -1931,7 +1931,7 @@
     {
       "level": 1,
       "hanzi": "书店",
-      "pinyin": "shūdiàn",
+      "pinyin": "shū diàn",
       "tones": "1 4",
       "meaning": "bookstore",
       "exampleChinese": "百货商店前有个书店。",
@@ -1961,7 +1961,7 @@
     {
       "level": 1,
       "hanzi": "水果",
-      "pinyin": "shuǐguǒ",
+      "pinyin": "shuǐ guǒ",
       "tones": "3 3",
       "meaning": "fruit",
       "exampleChinese": "你最喜欢什么水果？",
@@ -1971,7 +1971,7 @@
     {
       "level": 1,
       "hanzi": "睡觉",
-      "pinyin": "shuìjiào",
+      "pinyin": "shuì jiào",
       "tones": "4 4",
       "meaning": "to sleep",
       "exampleChinese": "他喜欢睡觉。",
@@ -1991,7 +1991,7 @@
     {
       "level": 1,
       "hanzi": "说话",
-      "pinyin": "shuōhuà",
+      "pinyin": "shuō huà",
       "tones": "1 4",
       "meaning": "to talk; speak",
       "exampleChinese": "不要说话了。",
@@ -2061,7 +2061,7 @@
     {
       "level": 1,
       "hanzi": "他们",
-      "pinyin": "tāmen",
+      "pinyin": "tā men",
       "tones": "1 5",
       "meaning": "they; them",
       "exampleChinese": "他们在吃午饭。",
@@ -2071,7 +2071,7 @@
     {
       "level": 1,
       "hanzi": "她们",
-      "pinyin": "tāmen",
+      "pinyin": "tā men",
       "tones": "1 5",
       "meaning": "they; them (females)",
       "exampleChinese": "她们的关系很好。",
@@ -2081,7 +2081,7 @@
     {
       "level": 1,
       "hanzi": "它们",
-      "pinyin": "tāmen",
+      "pinyin": "tā men",
       "tones": "1 5",
       "meaning": "they; them",
       "exampleChinese": "它们中没有我要的。",
@@ -2101,7 +2101,7 @@
     {
       "level": 1,
       "hanzi": "天气",
-      "pinyin": "tiānqì",
+      "pinyin": "tiān qì",
       "tones": "1 4",
       "meaning": "weather",
       "exampleChinese": "加州的天气很好。",
@@ -2121,7 +2121,7 @@
     {
       "level": 1,
       "hanzi": "听见",
-      "pinyin": "tīngjiàn",
+      "pinyin": "tīng jiàn",
       "tones": "1 4",
       "meaning": "to hear",
       "exampleChinese": "我没听见。",
@@ -2131,7 +2131,7 @@
     {
       "level": 1,
       "hanzi": "同学",
-      "pinyin": "tóngxué",
+      "pinyin": "tóng xué",
       "tones": "2 2",
       "meaning": "classmate; schoolmate",
       "exampleChinese": "我们是同学。",
@@ -2151,8 +2151,8 @@
     {
       "level": 1,
       "hanzi": "外边",
-      "pinyin": "wàibian",
-      "tones": "4 5",
+      "pinyin": "wài biān",
+      "tones": "4 1",
       "meaning": "outside; outer surface; abroad",
       "exampleChinese": "外边在下雨。",
       "examplePinyin": "Wàibian zài xià yǔ.",
@@ -2181,7 +2181,7 @@
     {
       "level": 1,
       "hanzi": "晚饭",
-      "pinyin": "wǎnfàn",
+      "pinyin": "wǎn fàn",
       "tones": "3 4",
       "meaning": "evening meal; dinner; supper",
       "exampleChinese": "晚饭我请客。",
@@ -2191,8 +2191,8 @@
     {
       "level": 1,
       "hanzi": "晚上",
-      "pinyin": "wǎnshang",
-      "tones": "3 5",
+      "pinyin": "wǎn shàng",
+      "tones": "3 4",
       "meaning": "evening; night",
       "exampleChinese": "晚上好。",
       "examplePinyin": "Wǎnshang hǎo.",
@@ -2221,7 +2221,7 @@
     {
       "level": 1,
       "hanzi": "问题",
-      "pinyin": "wèntí",
+      "pinyin": "wèn tí",
       "tones": "4 2",
       "meaning": "question; problem",
       "exampleChinese": "你的问题和我没有关系。",
@@ -2241,7 +2241,7 @@
     {
       "level": 1,
       "hanzi": "我们",
-      "pinyin": "wǒmen",
+      "pinyin": "wǒ men",
       "tones": "3 5",
       "meaning": "we, us",
       "exampleChinese": "我们去哪儿？",
@@ -2261,7 +2261,7 @@
     {
       "level": 1,
       "hanzi": "午饭",
-      "pinyin": "wǔfàn",
+      "pinyin": "wǔ fàn",
       "tones": "3 4",
       "meaning": "lunch",
       "exampleChinese": "他们在吃午饭。",
@@ -2281,7 +2281,7 @@
     {
       "level": 1,
       "hanzi": "下班",
-      "pinyin": "xiàbān",
+      "pinyin": "xià bān",
       "tones": "4 1",
       "meaning": "to finish work; to get off work; next service (train, bus etc)",
       "exampleChinese": "你一般几点下班？",
@@ -2291,7 +2291,7 @@
     {
       "level": 1,
       "hanzi": "下课",
-      "pinyin": "xiàkè",
+      "pinyin": "xià kè",
       "tones": "4 4",
       "meaning": "to finish class; to get out of class; (fig.) (esp. of a sports coach) to be dismissed",
       "exampleChinese": "您几点下课？",
@@ -2311,8 +2311,8 @@
     {
       "level": 1,
       "hanzi": "先生",
-      "pinyin": "xiānsheng",
-      "tones": "1 5",
+      "pinyin": "xiān shēng",
+      "tones": "1 1",
       "meaning": "sir Mr",
       "exampleChinese": "欢迎王先生及其家人。",
       "examplePinyin": "Huānyíng Wáng xiānsheng jíqí jiārén.",
@@ -2321,7 +2321,7 @@
     {
       "level": 1,
       "hanzi": "现在",
-      "pinyin": "xiànzài",
+      "pinyin": "xiàn zài",
       "tones": "4 4",
       "meaning": "now",
       "exampleChinese": "你现在是名人了。",
@@ -2341,7 +2341,7 @@
     {
       "level": 1,
       "hanzi": "小朋友",
-      "pinyin": "xiǎopéngyǒu",
+      "pinyin": "xiǎo péng yǒu",
       "tones": "3 2 3",
       "meaning": "child; kid (used to refer to a child, or by an adult to address a child, or, in Taiwan, to refer to sb's ow…",
       "exampleChinese": "小朋友，你今年几岁了？",
@@ -2351,7 +2351,7 @@
     {
       "level": 1,
       "hanzi": "小时",
-      "pinyin": "xiǎoshí",
+      "pinyin": "xiǎo shí",
       "tones": "3 2",
       "meaning": "hour",
       "exampleChinese": "她睡了几小时。",
@@ -2361,7 +2361,7 @@
     {
       "level": 1,
       "hanzi": "小学",
-      "pinyin": "xiǎoxué",
+      "pinyin": "xiǎo xué",
       "tones": "3 2",
       "meaning": "elementary school; primary school",
       "exampleChinese": "我儿子上小学。",
@@ -2371,7 +2371,7 @@
     {
       "level": 1,
       "hanzi": "小学生",
-      "pinyin": "xiǎoxuéshēng",
+      "pinyin": "xiǎo xué shēng",
       "tones": "3 2 1",
       "meaning": "primary school student; schoolchild; (fig.) beginner",
       "exampleChinese": "我弟弟是小学生。",
@@ -2381,7 +2381,7 @@
     {
       "level": 1,
       "hanzi": "下午",
-      "pinyin": "xiàwǔ",
+      "pinyin": "xià wǔ",
       "tones": "4 3",
       "meaning": "afternoon",
       "exampleChinese": "下午好。",
@@ -2391,7 +2391,7 @@
     {
       "level": 1,
       "hanzi": "下雨",
-      "pinyin": "xiàyǔ",
+      "pinyin": "xià yǔ",
       "tones": "4 3",
       "meaning": "raining",
       "exampleChinese": "今天下雨。",
@@ -2421,8 +2421,8 @@
     {
       "level": 1,
       "hanzi": "谢谢",
-      "pinyin": "xièxie",
-      "tones": "4 5",
+      "pinyin": "xiè xiè",
+      "tones": "4 4",
       "meaning": "thank you",
       "exampleChinese": "还是要说谢谢的。",
       "examplePinyin": "Háishi yàoshuō xièxie de.",
@@ -2431,8 +2431,8 @@
     {
       "level": 1,
       "hanzi": "喜欢",
-      "pinyin": "xǐhuan",
-      "tones": "3 5",
+      "pinyin": "xǐ huān",
+      "tones": "3 1",
       "meaning": "to like",
       "exampleChinese": "他喜欢睡觉。",
       "examplePinyin": "Tā xǐhuan shuìjiào.",
@@ -2451,7 +2451,7 @@
     {
       "level": 1,
       "hanzi": "星期",
-      "pinyin": "xīngqī",
+      "pinyin": "xīng qī",
       "tones": "1 1",
       "meaning": "week",
       "exampleChinese": "今天是星期四。",
@@ -2461,7 +2461,7 @@
     {
       "level": 1,
       "hanzi": "星期日",
-      "pinyin": "xīngqīrì",
+      "pinyin": "xīng qī rì",
       "tones": "1 1 4",
       "meaning": "Sunday",
       "exampleChinese": "我在星期日不工作。",
@@ -2471,7 +2471,7 @@
     {
       "level": 1,
       "hanzi": "星期天",
-      "pinyin": "xīngqītiān",
+      "pinyin": "xīng qī tiān",
       "tones": "1 1 1",
       "meaning": "Sunday",
       "exampleChinese": "明天是星期天。",
@@ -2481,8 +2481,8 @@
     {
       "level": 1,
       "hanzi": "休息",
-      "pinyin": "xiūxi",
-      "tones": "1 5",
+      "pinyin": "xiū xī",
+      "tones": "1 1",
       "meaning": "to rest; take a break",
       "exampleChinese": "我今天休息。",
       "examplePinyin": "Wǒ jīntiān xiūxi.",
@@ -2511,8 +2511,8 @@
     {
       "level": 1,
       "hanzi": "学生",
-      "pinyin": "xuésheng",
-      "tones": "2 5",
+      "pinyin": "xué shēng",
+      "tones": "2 1",
       "meaning": "student",
       "exampleChinese": "我是学生。",
       "examplePinyin": "Wǒ shì xuésheng.",
@@ -2521,7 +2521,7 @@
     {
       "level": 1,
       "hanzi": "学习",
-      "pinyin": "xuéxí",
+      "pinyin": "xué xí",
       "tones": "2 2",
       "meaning": "learn, study",
       "exampleChinese": "好好学习。",
@@ -2531,7 +2531,7 @@
     {
       "level": 1,
       "hanzi": "学校",
-      "pinyin": "xuéxiào",
+      "pinyin": "xué xiào",
       "tones": "2 4",
       "meaning": "school",
       "exampleChinese": "我在学校读书。",
@@ -2571,7 +2571,7 @@
     {
       "level": 1,
       "hanzi": "一半",
-      "pinyin": "yíbàn",
+      "pinyin": "yí bàn",
       "tones": "2 4",
       "meaning": "half",
       "exampleChinese": "我吃一半，你吃一半。",
@@ -2581,8 +2581,8 @@
     {
       "level": 1,
       "hanzi": "一点儿",
-      "pinyin": "yīdiǎner",
-      "tones": "1 3 5",
+      "pinyin": "yì diǎn ér",
+      "tones": "4 3 2",
       "meaning": "a little; a bit",
       "exampleChinese": "我会说一点儿汉语。",
       "examplePinyin": "Wǒ huì shuō yìdiǎnr Hànyǔ.",
@@ -2591,8 +2591,8 @@
     {
       "level": 1,
       "hanzi": "衣服",
-      "pinyin": "yīfu",
-      "tones": "1 5",
+      "pinyin": "yī fú",
+      "tones": "1 2",
       "meaning": "clothes; clothing",
       "exampleChinese": "这件衣服两百块。",
       "examplePinyin": "Zhè jiàn yīfu liǎngbǎi kuài.",
@@ -2601,7 +2601,7 @@
     {
       "level": 1,
       "hanzi": "医生",
-      "pinyin": "yīshēng",
+      "pinyin": "yī shēng",
       "tones": "1 1",
       "meaning": "doctor",
       "exampleChinese": "我姐夫是医生。",
@@ -2611,7 +2611,7 @@
     {
       "level": 1,
       "hanzi": "一下",
-      "pinyin": "yīxià",
+      "pinyin": "yī xià",
       "tones": "1 4",
       "meaning": "a little bit/while; one time; once",
       "exampleChinese": "我出去一下。",
@@ -2621,8 +2621,8 @@
     {
       "level": 1,
       "hanzi": "一些",
-      "pinyin": "yìxiē",
-      "tones": "4 1",
+      "pinyin": "yī xiē",
+      "tones": "1 1",
       "meaning": "some; a few; a little",
       "exampleChinese": "我有一些朋友。",
       "examplePinyin": "Wǒ yǒu yīxiē péngyou.",
@@ -2631,7 +2631,7 @@
     {
       "level": 1,
       "hanzi": "医院",
-      "pinyin": "yīyuàn",
+      "pinyin": "yī yuàn",
       "tones": "1 4",
       "meaning": "hospital",
       "exampleChinese": "这是医院。",
@@ -2641,7 +2641,7 @@
     {
       "level": 1,
       "hanzi": "椅子",
-      "pinyin": "yǐzi",
+      "pinyin": "yǐ zi",
       "tones": "3 5",
       "meaning": "chair",
       "exampleChinese": "猫在椅子上睡觉。",
@@ -2661,7 +2661,7 @@
     {
       "level": 1,
       "hanzi": "有的",
-      "pinyin": "yǒude",
+      "pinyin": "yǒu de",
       "tones": "3 5",
       "meaning": "(there are) some (who are...); some (exist)",
       "exampleChinese": "有的喝茶，有的喝水。",
@@ -2671,8 +2671,8 @@
     {
       "level": 1,
       "hanzi": "有点儿",
-      "pinyin": "yǒudiǎnr",
-      "tones": "3 3 5",
+      "pinyin": "yǒu diǎn ér",
+      "tones": "3 3 2",
       "meaning": "slightly; a little; somewhat",
       "exampleChinese": "她有点儿面包。",
       "examplePinyin": "Tā yǒu diǎnr miànbāo.",
@@ -2681,7 +2681,7 @@
     {
       "level": 1,
       "hanzi": "有些",
-      "pinyin": "yǒuxiē",
+      "pinyin": "yǒu xiē",
       "tones": "3 1",
       "meaning": "some; somewhat",
       "exampleChinese": "我有些事。",
@@ -2741,7 +2741,7 @@
     {
       "level": 1,
       "hanzi": "再见",
-      "pinyin": "zàijiàn",
+      "pinyin": "zài jiàn",
       "tones": "4 4",
       "meaning": "good-bye",
       "exampleChinese": "我不会再见他了。",
@@ -2761,7 +2761,7 @@
     {
       "level": 1,
       "hanzi": "早饭",
-      "pinyin": "zǎofàn",
+      "pinyin": "zǎo fàn",
       "tones": "3 4",
       "meaning": "breakfast",
       "exampleChinese": "早饭吃什么？",
@@ -2771,8 +2771,8 @@
     {
       "level": 1,
       "hanzi": "早上",
-      "pinyin": "zǎoshang",
-      "tones": "3 5",
+      "pinyin": "zǎo shàng",
+      "tones": "3 4",
       "meaning": "(early) morning",
       "exampleChinese": "早上好！",
       "examplePinyin": "Zǎoshanghǎo!",
@@ -2781,7 +2781,7 @@
     {
       "level": 1,
       "hanzi": "怎么",
-      "pinyin": "zěnme",
+      "pinyin": "zěn me",
       "tones": "3 5",
       "meaning": "how; why",
       "exampleChinese": "以下是我们怎么做的。",
@@ -2791,7 +2791,7 @@
     {
       "level": 1,
       "hanzi": "怎么样",
-      "pinyin": "zěnmeyàng",
+      "pinyin": "zěn me yàng",
       "tones": "3 5 4",
       "meaning": "how about; how is it",
       "exampleChinese": "工作怎么样？",
@@ -2821,7 +2821,7 @@
     {
       "level": 1,
       "hanzi": "这边",
-      "pinyin": "zhèbiān",
+      "pinyin": "zhè biān",
       "tones": "4 1",
       "meaning": "this side; here",
       "exampleChinese": "我站在你这边。",
@@ -2831,7 +2831,7 @@
     {
       "level": 1,
       "hanzi": "这个",
-      "pinyin": "zhège",
+      "pinyin": "zhè ge",
       "tones": "4 5",
       "meaning": "(pronoun) this; (adjective) this",
       "exampleChinese": "这个锅子很大。",
@@ -2841,7 +2841,7 @@
     {
       "level": 1,
       "hanzi": "这里",
-      "pinyin": "zhèlǐ",
+      "pinyin": "zhè lǐ",
       "tones": "4 3",
       "meaning": "here",
       "exampleChinese": "这里卖水果吗？",
@@ -2861,7 +2861,7 @@
     {
       "level": 1,
       "hanzi": "正在",
-      "pinyin": "zhèngzài",
+      "pinyin": "zhèng zài",
       "tones": "4 4",
       "meaning": "in the process of (doing something); currently",
       "exampleChinese": "我正在吃东西。",
@@ -2871,8 +2871,8 @@
     {
       "level": 1,
       "hanzi": "这儿",
-      "pinyin": "zhèr",
-      "tones": "4 5",
+      "pinyin": "zhè ér",
+      "tones": "4 2",
       "meaning": "here",
       "exampleChinese": "谁住在这儿？",
       "examplePinyin": "Shuí zhù zài zhèr?",
@@ -2881,7 +2881,7 @@
     {
       "level": 1,
       "hanzi": "这些",
-      "pinyin": "zhèxiē",
+      "pinyin": "zhè xiē",
       "tones": "4 1",
       "meaning": "these",
       "exampleChinese": "这些舞者跳得很好。",
@@ -2891,8 +2891,8 @@
     {
       "level": 1,
       "hanzi": "只",
-      "pinyin": "zhī",
-      "tones": "1",
+      "pinyin": "zhǐ",
+      "tones": "3",
       "meaning": "classifier for birds and certain animals, one of a pair, some utensils, vessels etc",
       "exampleChinese": "只要十元！",
       "examplePinyin": "Zhǐyào shí yuán!",
@@ -2901,8 +2901,8 @@
     {
       "level": 1,
       "hanzi": "知道",
-      "pinyin": "zhīdao",
-      "tones": "1 5",
+      "pinyin": "zhī dào",
+      "tones": "1 4",
       "meaning": "know; be aware of",
       "exampleChinese": "我知道。",
       "examplePinyin": "Wǒ zhīdao.",
@@ -2911,7 +2911,7 @@
     {
       "level": 1,
       "hanzi": "中国",
-      "pinyin": "zhōngguó",
+      "pinyin": "zhōng guó",
       "tones": "1 2",
       "meaning": "China",
       "exampleChinese": "我八月去中国。",
@@ -2921,7 +2921,7 @@
     {
       "level": 1,
       "hanzi": "中文",
-      "pinyin": "Zhōngwén",
+      "pinyin": "zhōng wén",
       "tones": "1 2",
       "meaning": "Chinese (written) language",
       "exampleChinese": "学中文的学生只有他们几个。",
@@ -2931,7 +2931,7 @@
     {
       "level": 1,
       "hanzi": "中午",
-      "pinyin": "zhōngwǔ",
+      "pinyin": "zhōng wǔ",
       "tones": "1 3",
       "meaning": "noon, midday, noonday",
       "exampleChinese": "我们中午十二点半要一起吃午饭。",
@@ -2941,7 +2941,7 @@
     {
       "level": 1,
       "hanzi": "中学",
-      "pinyin": "zhōngxué",
+      "pinyin": "zhōng xué",
       "tones": "1 2",
       "meaning": "middle school",
       "exampleChinese": "他在中学工作。",
@@ -2951,7 +2951,7 @@
     {
       "level": 1,
       "hanzi": "中学生",
-      "pinyin": "zhōngxuéshēng",
+      "pinyin": "zhōng xué shēng",
       "tones": "1 2 1",
       "meaning": "middle-school student; high school student",
       "exampleChinese": "我哥哥是中学生。",
@@ -2971,7 +2971,7 @@
     {
       "level": 1,
       "hanzi": "桌子",
-      "pinyin": "zhuōzi",
+      "pinyin": "zhuō zi",
       "tones": "1 5",
       "meaning": "desk, table",
       "exampleChinese": "桌子上只有一本书。",
@@ -3011,7 +3011,7 @@
     {
       "level": 1,
       "hanzi": "做饭",
-      "pinyin": "zuòfàn",
+      "pinyin": "zuò fàn",
       "tones": "4 4",
       "meaning": "to prepare a meal; to cook",
       "exampleChinese": "我会做饭。",
@@ -3021,7 +3021,7 @@
     {
       "level": 1,
       "hanzi": "昨天",
-      "pinyin": "zuótiān",
+      "pinyin": "zuó tiān",
       "tones": "2 1",
       "meaning": "yesterday",
       "exampleChinese": "昨天下雨了。",

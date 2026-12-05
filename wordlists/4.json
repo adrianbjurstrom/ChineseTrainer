@@ -31,8 +31,8 @@
     {
       "level": 4,
       "hanzi": "啊",
-      "pinyin": "ā",
-      "tones": "1",
+      "pinyin": "a",
+      "tones": "5",
       "meaning": "interjection of surprise; Ah!; Oh!",
       "exampleChinese": "是啊，今天真热！",
       "examplePinyin": "Shì a, jīntiān zhēn rè!",
@@ -41,7 +41,7 @@
     {
       "level": 4,
       "hanzi": "爱情",
-      "pinyin": "àiqíng",
+      "pinyin": "ài qíng",
       "tones": "4 2",
       "meaning": "(romantic) love",
       "exampleChinese": "我相信爱情。",
@@ -51,7 +51,7 @@
     {
       "level": 4,
       "hanzi": "爱心",
-      "pinyin": "àixīn",
+      "pinyin": "ài xīn",
       "tones": "4 1",
       "meaning": "compassion; kindness; care for others",
       "exampleChinese": "老师用爱心感化了这个坏孩子。",
@@ -71,7 +71,7 @@
     {
       "level": 4,
       "hanzi": "安检",
-      "pinyin": "ānjiǎn",
+      "pinyin": "ān jiǎn",
       "tones": "1 3",
       "meaning": "security check (abbr. for 安全检查); to do a security check",
       "exampleChinese": "",
@@ -81,7 +81,7 @@
     {
       "level": 4,
       "hanzi": "安排",
-      "pinyin": "ānpái",
+      "pinyin": "ān pái",
       "tones": "1 2",
       "meaning": "arrange; to plan",
       "exampleChinese": "明天你有什么安排没有？",
@@ -91,7 +91,7 @@
     {
       "level": 4,
       "hanzi": "按时",
-      "pinyin": "ànshí",
+      "pinyin": "àn shí",
       "tones": "4 2",
       "meaning": "on time; on schedule",
       "exampleChinese": "我按时到了学校。",
@@ -101,7 +101,7 @@
     {
       "level": 4,
       "hanzi": "按照",
-      "pinyin": "ànzhào",
+      "pinyin": "àn zhào",
       "tones": "4 4",
       "meaning": "according to; in accordance with; in light of",
       "exampleChinese": "他按照字面上的意思。",
@@ -111,7 +111,7 @@
     {
       "level": 4,
       "hanzi": "白酒",
-      "pinyin": "báijiǔ",
+      "pinyin": "bái jiǔ",
       "tones": "2 3",
       "meaning": "(Tw) white wine (abbr. for 白葡萄酒); baijiu, a spirit usually distilled from sorghum",
       "exampleChinese": "",
@@ -131,7 +131,7 @@
     {
       "level": 4,
       "hanzi": "办公",
-      "pinyin": "bàngōng",
+      "pinyin": "bàn gōng",
       "tones": "4 1",
       "meaning": "to do (office) work; to handle official business (usu. in an office)",
       "exampleChinese": "他在他的办公桌前。",
@@ -141,7 +141,7 @@
     {
       "level": 4,
       "hanzi": "办理",
-      "pinyin": "bànlǐ",
+      "pinyin": "bàn lǐ",
       "tones": "4 3",
       "meaning": "to handle; to transact; to conduct",
       "exampleChinese": "",
@@ -151,7 +151,7 @@
     {
       "level": 4,
       "hanzi": "办事",
-      "pinyin": "bànshì",
+      "pinyin": "bàn shì",
       "tones": "4 4",
       "meaning": "to handle (affairs); to work",
       "exampleChinese": "这个人办事很牢靠。",
@@ -181,7 +181,7 @@
     {
       "level": 4,
       "hanzi": "保护",
-      "pinyin": "bǎohù",
+      "pinyin": "bǎo hù",
       "tones": "3 4",
       "meaning": "to protect; to defend",
       "exampleChinese": "这里是熊猫保护区。",
@@ -191,7 +191,7 @@
     {
       "level": 4,
       "hanzi": "报考",
-      "pinyin": "bàokǎo",
+      "pinyin": "bào kǎo",
       "tones": "4 3",
       "meaning": "to enter oneself for an examination",
       "exampleChinese": "",
@@ -201,7 +201,7 @@
     {
       "level": 4,
       "hanzi": "抱歉",
-      "pinyin": "bàoqiàn",
+      "pinyin": "bào qiàn",
       "tones": "4 4",
       "meaning": "be sorry; feel apologetic; to regret",
       "exampleChinese": "我很抱歉。",
@@ -211,7 +211,7 @@
     {
       "level": 4,
       "hanzi": "保证",
-      "pinyin": "bǎozhèng",
+      "pinyin": "bǎo zhèng",
       "tones": "3 4",
       "meaning": "to guarantee; ensure",
       "exampleChinese": "我向你保证。",
@@ -231,8 +231,8 @@
     {
       "level": 4,
       "hanzi": "背",
-      "pinyin": "bēi",
-      "tones": "1",
+      "pinyin": "bèi",
+      "tones": "4",
       "meaning": "to be burdened; to carry on the back or shoulder",
       "exampleChinese": "爸爸背我回家。",
       "examplePinyin": "Bàba bēi wǒ huí jiā.",
@@ -241,7 +241,7 @@
     {
       "level": 4,
       "hanzi": "背包",
-      "pinyin": "bēibāo",
+      "pinyin": "bēi bāo",
       "tones": "1 1",
       "meaning": "knapsack; rucksack; infantry pack",
       "exampleChinese": "",
@@ -251,7 +251,7 @@
     {
       "level": 4,
       "hanzi": "北部",
-      "pinyin": "běibù",
+      "pinyin": "běi bù",
       "tones": "3 4",
       "meaning": "northern part",
       "exampleChinese": "福海县在新疆北部。",
@@ -271,7 +271,7 @@
     {
       "level": 4,
       "hanzi": "本科",
-      "pinyin": "běnkē",
+      "pinyin": "běn kē",
       "tones": "3 1",
       "meaning": "undergraduate course; undergraduate (attributive)",
       "exampleChinese": "",
@@ -281,7 +281,7 @@
     {
       "level": 4,
       "hanzi": "本来",
-      "pinyin": "běnlái",
+      "pinyin": "běn lái",
       "tones": "3 2",
       "meaning": "originally; at first",
       "exampleChinese": "我本来想走的，但后来忘了。",
@@ -301,7 +301,7 @@
     {
       "level": 4,
       "hanzi": "便于",
-      "pinyin": "biànyú",
+      "pinyin": "biàn yú",
       "tones": "4 2",
       "meaning": "easy to; convenient for",
       "exampleChinese": "这电子辞典的好处就是便于携带。",
@@ -321,7 +321,7 @@
     {
       "level": 4,
       "hanzi": "表格",
-      "pinyin": "biǎogé",
+      "pinyin": "biǎo gé",
       "tones": "3 2",
       "meaning": "form (document)",
       "exampleChinese": "请填写这份表格。",
@@ -331,7 +331,7 @@
     {
       "level": 4,
       "hanzi": "表示",
-      "pinyin": "biǎoshì",
+      "pinyin": "biǎo shì",
       "tones": "3 4",
       "meaning": "express; show; indicate",
       "exampleChinese": "箭头表示行进方向。",
@@ -341,7 +341,7 @@
     {
       "level": 4,
       "hanzi": "表现",
-      "pinyin": "biǎoxiàn",
+      "pinyin": "biǎo xiàn",
       "tones": "3 4",
       "meaning": "to show; to show off; to display",
       "exampleChinese": "有时候成人表现得像儿童。",
@@ -351,7 +351,7 @@
     {
       "level": 4,
       "hanzi": "表扬",
-      "pinyin": "biǎoyáng",
+      "pinyin": "biǎo yáng",
       "tones": "3 2",
       "meaning": "to praise; commend",
       "exampleChinese": "这件事他处理得很好，得到了老板的表扬。",
@@ -361,7 +361,7 @@
     {
       "level": 4,
       "hanzi": "标准",
-      "pinyin": "biāozhǔn",
+      "pinyin": "biāo zhǔn",
       "tones": "1 3",
       "meaning": "(an official) standard; norm; criterion",
       "exampleChinese": "我想学标准的英语。",
@@ -381,7 +381,7 @@
     {
       "level": 4,
       "hanzi": "饼干",
-      "pinyin": "bǐnggān",
+      "pinyin": "bǐng gān",
       "tones": "3 1",
       "meaning": "biscuit; cracker; cookie",
       "exampleChinese": "想吃多少饼干就吃多少。",
@@ -391,7 +391,7 @@
     {
       "level": 4,
       "hanzi": "并且",
-      "pinyin": "bìngqiě",
+      "pinyin": "bìng qiě",
       "tones": "4 3",
       "meaning": "and; besides; moreover",
       "exampleChinese": "他履行了他的承诺，并且帮助了他的兄弟。",
@@ -401,7 +401,7 @@
     {
       "level": 4,
       "hanzi": "笔试",
-      "pinyin": "bǐshì",
+      "pinyin": "bǐ shì",
       "tones": "3 4",
       "meaning": "written examination; paper test (for an applicant)",
       "exampleChinese": "",
@@ -411,7 +411,7 @@
     {
       "level": 4,
       "hanzi": "毕业生",
-      "pinyin": "bìyèshēng",
+      "pinyin": "bì yè shēng",
       "tones": "4 4 1",
       "meaning": "graduate",
       "exampleChinese": "他是应届毕业生。",
@@ -421,7 +421,7 @@
     {
       "level": 4,
       "hanzi": "鼻子",
-      "pinyin": "bízi",
+      "pinyin": "bí zi",
       "tones": "2 5",
       "meaning": "nose",
       "exampleChinese": "用你的鼻子呼吸。",
@@ -431,7 +431,7 @@
     {
       "level": 4,
       "hanzi": "播放",
-      "pinyin": "bōfàng",
+      "pinyin": "bō fàng",
       "tones": "1 4",
       "meaning": "to broadcast; to transmit (by radio or TV)",
       "exampleChinese": "",
@@ -441,7 +441,7 @@
     {
       "level": 4,
       "hanzi": "博士",
-      "pinyin": "bóshì",
+      "pinyin": "bó shì",
       "tones": "2 4",
       "meaning": "doctor; PhD",
       "exampleChinese": "汤川博士在科学研究上起了很重要的作用。",
@@ -481,8 +481,8 @@
     {
       "level": 4,
       "hanzi": "不必",
-      "pinyin": "búbì",
-      "tones": "2 4",
+      "pinyin": "bù bì",
+      "tones": "4 4",
       "meaning": "need not; does not have to; not necessarily",
       "exampleChinese": "你不必吃。",
       "examplePinyin": "Nǐ búbì chī.",
@@ -491,8 +491,8 @@
     {
       "level": 4,
       "hanzi": "不便",
-      "pinyin": "búbiàn",
-      "tones": "2 4",
+      "pinyin": "bù biàn",
+      "tones": "4 4",
       "meaning": "inconvenient; inappropriate; unsuitable",
       "exampleChinese": "",
       "examplePinyin": "",
@@ -501,8 +501,8 @@
     {
       "level": 4,
       "hanzi": "不断",
-      "pinyin": "búduàn",
-      "tones": "2 4",
+      "pinyin": "bù duàn",
+      "tones": "4 4",
       "meaning": "unceasing; uninterrupted; continuous",
       "exampleChinese": "软件正在不断进化。",
       "examplePinyin": "Ruǎnjiàn zhèngzài búduàn jìnhuà.",
@@ -511,8 +511,8 @@
     {
       "level": 4,
       "hanzi": "部分",
-      "pinyin": "bùfen",
-      "tones": "4 5",
+      "pinyin": "bù fèn",
+      "tones": "4 4",
       "meaning": "part; share; section",
       "exampleChinese": "这部分是容易的",
       "examplePinyin": "Zhè bùfen shì róngyì de",
@@ -521,8 +521,8 @@
     {
       "level": 4,
       "hanzi": "不够",
-      "pinyin": "búgòu",
-      "tones": "2 4",
+      "pinyin": "bù gòu",
+      "tones": "4 4",
       "meaning": "not enough; insufficient; inadequate",
       "exampleChinese": "不够吗？",
       "examplePinyin": "Búgòu ma?",
@@ -531,7 +531,7 @@
     {
       "level": 4,
       "hanzi": "不管",
-      "pinyin": "bùguǎn",
+      "pinyin": "bù guǎn",
       "tones": "4 3",
       "meaning": "no matter (what, how, etc.); regardless of",
       "exampleChinese": "不管它。",
@@ -541,7 +541,7 @@
     {
       "level": 4,
       "hanzi": "不光",
-      "pinyin": "bùguāng",
+      "pinyin": "bù guāng",
       "tones": "4 1",
       "meaning": "not the only one; not only",
       "exampleChinese": "",
@@ -551,8 +551,8 @@
     {
       "level": 4,
       "hanzi": "不过",
-      "pinyin": "búguò",
-      "tones": "2 4",
+      "pinyin": "bù guò",
+      "tones": "4 4",
       "meaning": "but; however; only",
       "exampleChinese": "他不过是个孩子。",
       "examplePinyin": "Tā búguò shì gè háizi.",
@@ -561,7 +561,7 @@
     {
       "level": 4,
       "hanzi": "不仅",
-      "pinyin": "bùjǐn",
+      "pinyin": "bù jǐn",
       "tones": "4 3",
       "meaning": "not only; not just",
       "exampleChinese": "他不仅给了我们衣服，还有一点钱。",
@@ -571,8 +571,8 @@
     {
       "level": 4,
       "hanzi": "不论",
-      "pinyin": "búlùn",
-      "tones": "2 4",
+      "pinyin": "bù lùn",
+      "tones": "4 4",
       "meaning": "whatever; no matter what (who, how etc); regardless of",
       "exampleChinese": "不论去哪，我都会迷路。",
       "examplePinyin": "Búlùn qù nǎ, wǒ dōu huì mílù.",
@@ -581,7 +581,7 @@
     {
       "level": 4,
       "hanzi": "不满",
-      "pinyin": "bùmǎn",
+      "pinyin": "bù mǎn",
       "tones": "4 3",
       "meaning": "dissatisfied; discontented; resentful",
       "exampleChinese": "他对结果不满意。",
@@ -591,7 +591,7 @@
     {
       "level": 4,
       "hanzi": "部门",
-      "pinyin": "bùmén",
+      "pinyin": "bù mén",
       "tones": "4 2",
       "meaning": "department; branch; section",
       "exampleChinese": "谁负责这个部门？",
@@ -601,7 +601,7 @@
     {
       "level": 4,
       "hanzi": "不如",
-      "pinyin": "bùrú",
+      "pinyin": "bù rú",
       "tones": "4 2",
       "meaning": "not equal to; not as good as; inferior to",
       "exampleChinese": "百闻不如一见。",
@@ -631,7 +631,7 @@
     {
       "level": 4,
       "hanzi": "材料",
-      "pinyin": "cáiliào",
+      "pinyin": "cái liào",
       "tones": "2 4",
       "meaning": "material",
       "exampleChinese": "材料将被提供。",
@@ -641,7 +641,7 @@
     {
       "level": 4,
       "hanzi": "参观",
-      "pinyin": "cānguān",
+      "pinyin": "cān guān",
       "tones": "1 1",
       "meaning": "to visit (a place, such as a tourist spot); inspect",
       "exampleChinese": "我们去参观学校。",
@@ -651,7 +651,7 @@
     {
       "level": 4,
       "hanzi": "参赛",
-      "pinyin": "cānsài",
+      "pinyin": "cān sài",
       "tones": "1 4",
       "meaning": "to compete; to take part in a competition",
       "exampleChinese": "",
@@ -661,7 +661,7 @@
     {
       "level": 4,
       "hanzi": "餐厅",
-      "pinyin": "cāntīng",
+      "pinyin": "cān tīng",
       "tones": "1 1",
       "meaning": "dining hall; cafeteria; restaurant",
       "exampleChinese": "餐厅在哪里？",
@@ -671,7 +671,7 @@
     {
       "level": 4,
       "hanzi": "操场",
-      "pinyin": "cāochǎng",
+      "pinyin": "cāo chǎng",
       "tones": "1 3",
       "meaning": "playground; sports field; drill ground",
       "exampleChinese": "学生们在操场上跑步。",
@@ -681,7 +681,7 @@
     {
       "level": 4,
       "hanzi": "厕所",
-      "pinyin": "cèsuǒ",
+      "pinyin": "cè suǒ",
       "tones": "4 3",
       "meaning": "bathroom; toilet; lavatory",
       "exampleChinese": "我要上厕所。",
@@ -691,8 +691,8 @@
     {
       "level": 4,
       "hanzi": "差点儿",
-      "pinyin": "chàdiǎnr",
-      "tones": "4 3 5",
+      "pinyin": "chà diǎn ér",
+      "tones": "4 3 2",
       "meaning": "almost; nearly; (of something bad) very nearly happened",
       "exampleChinese": "大石头差点儿压死他。",
       "examplePinyin": "Dà shítou chàdiǎnr yāsǐ tā.",
@@ -701,7 +701,7 @@
     {
       "level": 4,
       "hanzi": "查看",
-      "pinyin": "chákàn",
+      "pinyin": "chá kàn",
       "tones": "2 4",
       "meaning": "to look over; to examine; to check up",
       "exampleChinese": "",
@@ -731,7 +731,7 @@
     {
       "level": 4,
       "hanzi": "产生",
-      "pinyin": "chǎnshēng",
+      "pinyin": "chǎn shēng",
       "tones": "3 1",
       "meaning": "to arise; to come into being; to come about",
       "exampleChinese": "本世纪初以来，产生了很多进步。",
@@ -741,7 +741,7 @@
     {
       "level": 4,
       "hanzi": "超过",
-      "pinyin": "chāoguò",
+      "pinyin": "chāo guò",
       "tones": "1 4",
       "meaning": "surpass; exceed; outstrip",
       "exampleChinese": "她不可能超过30岁了。",
@@ -751,7 +751,7 @@
     {
       "level": 4,
       "hanzi": "茶叶",
-      "pinyin": "cháyè",
+      "pinyin": "chá yè",
       "tones": "2 4",
       "meaning": "tea; tea leaves",
       "exampleChinese": "我想买茶叶。",
@@ -761,7 +761,7 @@
     {
       "level": 4,
       "hanzi": "查找",
-      "pinyin": "cházhǎo",
+      "pinyin": "chá zhǎo",
       "tones": "2 3",
       "meaning": "to search for; to look up",
       "exampleChinese": "我得查找一下我的笔。",
@@ -791,7 +791,7 @@
     {
       "level": 4,
       "hanzi": "成功",
-      "pinyin": "chénggōng",
+      "pinyin": "chéng gōng",
       "tones": "2 1",
       "meaning": "success; to succeed",
       "exampleChinese": "北京申奥成功了。",
@@ -801,7 +801,7 @@
     {
       "level": 4,
       "hanzi": "乘客",
-      "pinyin": "chéngkè",
+      "pinyin": "chéng kè",
       "tones": "2 4",
       "meaning": "passenger",
       "exampleChinese": "万幸，没乘客受伤。",
@@ -811,7 +811,7 @@
     {
       "level": 4,
       "hanzi": "诚实",
-      "pinyin": "chéngshí",
+      "pinyin": "chéng shí",
       "tones": "2 2",
       "meaning": "honest; honorable",
       "exampleChinese": "我不觉得他诚实。",
@@ -821,7 +821,7 @@
     {
       "level": 4,
       "hanzi": "成为",
-      "pinyin": "chéngwéi",
+      "pinyin": "chéng wéi",
       "tones": "2 2",
       "meaning": "become; turn into",
       "exampleChinese": "您想成为什么？",
@@ -831,7 +831,7 @@
     {
       "level": 4,
       "hanzi": "乘坐",
-      "pinyin": "chéngzuò",
+      "pinyin": "chéng zuò",
       "tones": "2 4",
       "meaning": "ride; get into (a vehicle)",
       "exampleChinese": "我的儿子每次乘坐公交车都会晕车。",
@@ -841,7 +841,7 @@
     {
       "level": 4,
       "hanzi": "车速",
-      "pinyin": "chēsù",
+      "pinyin": "chē sù",
       "tones": "1 4",
       "meaning": "vehicle speed",
       "exampleChinese": "这条路限制车速，不能开得太快。",
@@ -851,7 +851,7 @@
     {
       "level": 4,
       "hanzi": "车位",
-      "pinyin": "chēwèi",
+      "pinyin": "chē wèi",
       "tones": "1 4",
       "meaning": "parking spot; unloading point; garage place",
       "exampleChinese": "",
@@ -881,8 +881,8 @@
     {
       "level": 4,
       "hanzi": "重",
-      "pinyin": "chóng",
-      "tones": "2",
+      "pinyin": "zhòng",
+      "tones": "4",
       "meaning": "to repeat",
       "exampleChinese": "重庆的火锅很有名。",
       "examplePinyin": "Chóngqìng de huǒguō hěn yǒumíng.",
@@ -891,7 +891,7 @@
     {
       "level": 4,
       "hanzi": "重新",
-      "pinyin": "chóngxīn",
+      "pinyin": "chóng xīn",
       "tones": "2 1",
       "meaning": "again; anew; once more erneut, von vorne",
       "exampleChinese": "请重新考虑一下。",
@@ -921,8 +921,8 @@
     {
       "level": 4,
       "hanzi": "窗户",
-      "pinyin": "chuānghu",
-      "tones": "1 5",
+      "pinyin": "chuāng hù",
+      "tones": "1 4",
       "meaning": "window",
       "exampleChinese": "雨点打着窗户。",
       "examplePinyin": "Yǔdiǎn dǎzhe chuānghu.",
@@ -931,7 +931,7 @@
     {
       "level": 4,
       "hanzi": "厨房",
-      "pinyin": "chúfáng",
+      "pinyin": "chú fáng",
       "tones": "2 2",
       "meaning": "kitchen",
       "exampleChinese": "他在厨房。",
@@ -951,7 +951,7 @@
     {
       "level": 4,
       "hanzi": "出口",
-      "pinyin": "chūkǒu",
+      "pinyin": "chū kǒu",
       "tones": "1 3",
       "meaning": "an exit; to speak; to export",
       "exampleChinese": "出口在左边。",
@@ -961,7 +961,7 @@
     {
       "level": 4,
       "hanzi": "厨师",
-      "pinyin": "chúshī",
+      "pinyin": "chú shī",
       "tones": "2 1",
       "meaning": "cook; chef",
       "exampleChinese": "厨师在哪里？",
@@ -971,7 +971,7 @@
     {
       "level": 4,
       "hanzi": "出现",
-      "pinyin": "chūxiàn",
+      "pinyin": "chū xiàn",
       "tones": "1 4",
       "meaning": "appear; arise; emerge",
       "exampleChinese": "一个男的突然出现在门口。",
@@ -981,7 +981,7 @@
     {
       "level": 4,
       "hanzi": "出行",
-      "pinyin": "chūxíng",
+      "pinyin": "chū xíng",
       "tones": "1 2",
       "meaning": "to go out somewhere (relatively short trip); to set off on a journey (longer trip)",
       "exampleChinese": "他喜欢骑马出行。",
@@ -991,7 +991,7 @@
     {
       "level": 4,
       "hanzi": "出租",
-      "pinyin": "chūzū",
+      "pinyin": "chū zū",
       "tones": "1 1",
       "meaning": "to rent",
       "exampleChinese": "出租车到了。",
@@ -1011,7 +1011,7 @@
     {
       "level": 4,
       "hanzi": "此次",
-      "pinyin": "cǐcì",
+      "pinyin": "cǐ cì",
       "tones": "3 4",
       "meaning": "this time",
       "exampleChinese": "",
@@ -1021,7 +1021,7 @@
     {
       "level": 4,
       "hanzi": "此外",
-      "pinyin": "cǐwài",
+      "pinyin": "cǐ wài",
       "tones": "3 4",
       "meaning": "besides; in addition; moreover",
       "exampleChinese": "",
@@ -1031,7 +1031,7 @@
     {
       "level": 4,
       "hanzi": "词语",
-      "pinyin": "cíyǔ",
+      "pinyin": "cí yǔ",
       "tones": "2 3",
       "meaning": "words and expressions; terms",
       "exampleChinese": "汉语的词语很多。",
@@ -1041,7 +1041,7 @@
     {
       "level": 4,
       "hanzi": "从此",
-      "pinyin": "cóngcǐ",
+      "pinyin": "cóng cǐ",
       "tones": "2 3",
       "meaning": "from now on; since then; henceforth",
       "exampleChinese": "他考试没考好，从此发愤学习。",
@@ -1051,7 +1051,7 @@
     {
       "level": 4,
       "hanzi": "从来",
-      "pinyin": "cónglái",
+      "pinyin": "cóng lái",
       "tones": "2 2",
       "meaning": "have always (from the beginning); never (with negative)",
       "exampleChinese": "你从来没有快乐过。",
@@ -1061,7 +1061,7 @@
     {
       "level": 4,
       "hanzi": "从中",
-      "pinyin": "cóngzhōng",
+      "pinyin": "cóng zhōng",
       "tones": "2 1",
       "meaning": "from within; therefrom",
       "exampleChinese": "从中选一个。",
@@ -1101,7 +1101,7 @@
     {
       "level": 4,
       "hanzi": "错过",
-      "pinyin": "cuòguò",
+      "pinyin": "cuò guò",
       "tones": "4 4",
       "meaning": "to miss (train, opportunity etc)",
       "exampleChinese": "机会错过了。",
@@ -1111,7 +1111,7 @@
     {
       "level": 4,
       "hanzi": "错误",
-      "pinyin": "cuòwù",
+      "pinyin": "cuò wù",
       "tones": "4 4",
       "meaning": "error; mistake; mistaken",
       "exampleChinese": "没有错误。",
@@ -1121,7 +1121,7 @@
     {
       "level": 4,
       "hanzi": "粗心",
-      "pinyin": "cūxīn",
+      "pinyin": "cū xīn",
       "tones": "1 1",
       "meaning": "careless; inadvertent; negligent",
       "exampleChinese": "别这么粗心！",
@@ -1141,7 +1141,7 @@
     {
       "level": 4,
       "hanzi": "答案",
-      "pinyin": "dá'àn",
+      "pinyin": "dá àn",
       "tones": "2 4",
       "meaning": "answer; solution",
       "exampleChinese": "请把答案写在本子上。",
@@ -1151,7 +1151,7 @@
     {
       "level": 4,
       "hanzi": "大巴",
-      "pinyin": "dàbā",
+      "pinyin": "dà bā",
       "tones": "4 1",
       "meaning": "(coll.) large bus; coach; (abbr. for 大型巴士)",
       "exampleChinese": "机场大巴从哪里出发？",
@@ -1161,7 +1161,7 @@
     {
       "level": 4,
       "hanzi": "打败",
-      "pinyin": "dǎbài",
+      "pinyin": "dǎ bài",
       "tones": "3 4",
       "meaning": "to defeat; to overpower; to beat",
       "exampleChinese": "他永远不会打败我的。",
@@ -1171,7 +1171,7 @@
     {
       "level": 4,
       "hanzi": "大大",
-      "pinyin": "dàdà",
+      "pinyin": "dà dà",
       "tones": "4 4",
       "meaning": "greatly; enormously; (dialect) dad",
       "exampleChinese": "",
@@ -1181,7 +1181,7 @@
     {
       "level": 4,
       "hanzi": "达到",
-      "pinyin": "dádào",
+      "pinyin": "dá dào",
       "tones": "2 4",
       "meaning": "to reach; to achieve; to attain",
       "exampleChinese": "她达到了目标。",
@@ -1191,7 +1191,7 @@
     {
       "level": 4,
       "hanzi": "打工",
-      "pinyin": "dǎgōng",
+      "pinyin": "dǎ gōng",
       "tones": "3 1",
       "meaning": "to work a temporary or casual job; (of students) to have a job outside of class time, or during vacation",
       "exampleChinese": "他在店里打工。",
@@ -1211,8 +1211,8 @@
     {
       "level": 4,
       "hanzi": "待",
-      "pinyin": "dāi",
-      "tones": "1",
+      "pinyin": "dài",
+      "tones": "4",
       "meaning": "to stay; to remain",
       "exampleChinese": "我待会儿给你打电话。",
       "examplePinyin": "Wǒ dāihuìr gěi nǐ dǎ diànhuà.",
@@ -1221,8 +1221,8 @@
     {
       "level": 4,
       "hanzi": "大夫",
-      "pinyin": "dàifu",
-      "tones": "4 5",
+      "pinyin": "dà fū",
+      "tones": "4 1",
       "meaning": "doctor; physician",
       "exampleChinese": "她以为我是大夫。",
       "examplePinyin": "Tā yǐwéi wǒ shì dàifu.",
@@ -1231,7 +1231,7 @@
     {
       "level": 4,
       "hanzi": "袋子",
-      "pinyin": "dàizi",
+      "pinyin": "dài zi",
       "tones": "4 5",
       "meaning": "bag",
       "exampleChinese": "他拿着一个装满了苹果的袋子。",
@@ -1241,7 +1241,7 @@
     {
       "level": 4,
       "hanzi": "大量",
-      "pinyin": "dàliàng",
+      "pinyin": "dà liàng",
       "tones": "4 4",
       "meaning": "great amount; large quantity; bulk",
       "exampleChinese": "每年都有大量新书出版。",
@@ -1261,7 +1261,7 @@
     {
       "level": 4,
       "hanzi": "当时",
-      "pinyin": "dāngshí",
+      "pinyin": "dāng shí",
       "tones": "1 2",
       "meaning": "then; at that time; while",
       "exampleChinese": "您当时在忙吗？",
@@ -1271,7 +1271,7 @@
     {
       "level": 4,
       "hanzi": "单位",
-      "pinyin": "dānwèi",
+      "pinyin": "dān wèi",
       "tones": "1 4",
       "meaning": "unit (of measure); unit (group of people as a whole); work unit (place of employment, esp. in the PRC prior…",
       "exampleChinese": "",
@@ -1321,7 +1321,7 @@
     {
       "level": 4,
       "hanzi": "到来",
-      "pinyin": "dàolái",
+      "pinyin": "dào lái",
       "tones": "4 2",
       "meaning": "to arrive; arrival; advent",
       "exampleChinese": "这天会到来。",
@@ -1331,7 +1331,7 @@
     {
       "level": 4,
       "hanzi": "道路",
-      "pinyin": "dàolù",
+      "pinyin": "dào lù",
       "tones": "4 4",
       "meaning": "road; path; way",
       "exampleChinese": "要是不知道路的话去问警察吧。",
@@ -1341,7 +1341,7 @@
     {
       "level": 4,
       "hanzi": "道歉",
-      "pinyin": "dàoqiàn",
+      "pinyin": "dào qiàn",
       "tones": "4 4",
       "meaning": "apologize; make an apology",
       "exampleChinese": "我已经道歉了。",
@@ -1351,7 +1351,7 @@
     {
       "level": 4,
       "hanzi": "导游",
-      "pinyin": "dǎoyóu",
+      "pinyin": "dǎo yóu",
       "tones": "3 2",
       "meaning": "tour guide",
       "exampleChinese": "我为你充当导游。",
@@ -1361,7 +1361,7 @@
     {
       "level": 4,
       "hanzi": "打扰",
-      "pinyin": "dǎrǎo",
+      "pinyin": "dǎ rǎo",
       "tones": "3 3",
       "meaning": "disturb",
       "exampleChinese": "我希望没打扰到你吧？",
@@ -1371,7 +1371,7 @@
     {
       "level": 4,
       "hanzi": "大赛",
-      "pinyin": "dàsài",
+      "pinyin": "dà sài",
       "tones": "4 4",
       "meaning": "grand contest",
       "exampleChinese": "",
@@ -1381,7 +1381,7 @@
     {
       "level": 4,
       "hanzi": "大厅",
-      "pinyin": "dàtīng",
+      "pinyin": "dà tīng",
       "tones": "4 1",
       "meaning": "hall; concourse; public lounge",
       "exampleChinese": "这个大厅可以容纳5000个人。",
@@ -1391,7 +1391,7 @@
     {
       "level": 4,
       "hanzi": "打印",
-      "pinyin": "dǎyìn",
+      "pinyin": "dǎ yìn",
       "tones": "3 4",
       "meaning": "to print",
       "exampleChinese": "请把打印机里面的空的墨粉鼓换掉。",
@@ -1401,8 +1401,8 @@
     {
       "level": 4,
       "hanzi": "答应",
-      "pinyin": "dāying",
-      "tones": "1 5",
+      "pinyin": "dā yìng",
+      "tones": "1 4",
       "meaning": "to answer; to respond; to answer positively",
       "exampleChinese": "我答应了。",
       "examplePinyin": "Wǒ dāying le.",
@@ -1411,7 +1411,7 @@
     {
       "level": 4,
       "hanzi": "打印机",
-      "pinyin": "dǎyìnjī",
+      "pinyin": "dǎ yìn jī",
       "tones": "3 4 1",
       "meaning": "printer",
       "exampleChinese": "请把打印机里面的空的墨粉鼓换掉。",
@@ -1421,7 +1421,7 @@
     {
       "level": 4,
       "hanzi": "大约",
-      "pinyin": "dàyuē",
+      "pinyin": "dà yuē",
       "tones": "4 1",
       "meaning": "approximately; about",
       "exampleChinese": "你能以大约1000日元买下它。",
@@ -1431,8 +1431,8 @@
     {
       "level": 4,
       "hanzi": "打招呼",
-      "pinyin": "dǎzhāohu",
-      "tones": "3 1 5",
+      "pinyin": "dǎ zhāo hū",
+      "tones": "3 1 1",
       "meaning": "notify; greet; inform",
       "exampleChinese": "他笑着跟我打招呼。",
       "examplePinyin": "Tā xiàozhe gēn wǒ dǎ zhāohu.",
@@ -1441,7 +1441,7 @@
     {
       "level": 4,
       "hanzi": "打折",
-      "pinyin": "dǎzhé",
+      "pinyin": "dǎ zhé",
       "tones": "3 2",
       "meaning": "sell at a discount",
       "exampleChinese": "毛皮大衣在打折。",
@@ -1451,7 +1451,7 @@
     {
       "level": 4,
       "hanzi": "打针",
-      "pinyin": "dǎzhēn",
+      "pinyin": "dǎ zhēn",
       "tones": "3 1",
       "meaning": "inject; get a shot",
       "exampleChinese": "医生在给他打针。",
@@ -1461,7 +1461,7 @@
     {
       "level": 4,
       "hanzi": "大自然",
-      "pinyin": "dàzìrán",
+      "pinyin": "dà zì rán",
       "tones": "4 4 2",
       "meaning": "nature (the natural world)",
       "exampleChinese": "大自然在我们的生活中扮演着重要的角色。",
@@ -1481,7 +1481,7 @@
     {
       "level": 4,
       "hanzi": "等到",
-      "pinyin": "děngdào",
+      "pinyin": "děng dào",
       "tones": "3 4",
       "meaning": "to wait until; by the time when (sth is ready etc)",
       "exampleChinese": "我会等到她来。",
@@ -1491,7 +1491,7 @@
     {
       "level": 4,
       "hanzi": "登机",
-      "pinyin": "dēngjī",
+      "pinyin": "dēng jī",
       "tones": "1 1",
       "meaning": "to board a plane",
       "exampleChinese": "登机口在哪儿？",
@@ -1501,7 +1501,7 @@
     {
       "level": 4,
       "hanzi": "得意",
-      "pinyin": "déyì",
+      "pinyin": "dé yì",
       "tones": "2 4",
       "meaning": "proud of oneself; complacent",
       "exampleChinese": "凡人皆有得意时。",
@@ -1531,7 +1531,7 @@
     {
       "level": 4,
       "hanzi": "电动车",
-      "pinyin": "diàndòngchē",
+      "pinyin": "diàn dòng chē",
       "tones": "4 4 1",
       "meaning": "electric vehicle (commonly refers to e-bikes, scooters or electric cars)",
       "exampleChinese": "",
@@ -1541,7 +1541,7 @@
     {
       "level": 4,
       "hanzi": "点名",
-      "pinyin": "diǎnmíng",
+      "pinyin": "diǎn míng",
       "tones": "3 2",
       "meaning": "roll call; to mention sb by name; (to call or praise or criticize sb) by name",
       "exampleChinese": "他在点名时缺席。",
@@ -1551,7 +1551,7 @@
     {
       "level": 4,
       "hanzi": "电视剧",
-      "pinyin": "diànshìjù",
+      "pinyin": "diàn shì jù",
       "tones": "4 4 4",
       "meaning": "TV series; TV drama",
       "exampleChinese": "电视剧里，他偷情的事最后被妻子发现了。",
@@ -1561,7 +1561,7 @@
     {
       "level": 4,
       "hanzi": "点头",
-      "pinyin": "diǎntóu",
+      "pinyin": "diǎn tóu",
       "tones": "3 2",
       "meaning": "to nod",
       "exampleChinese": "他点头以示鼓励。",
@@ -1581,7 +1581,7 @@
     {
       "level": 4,
       "hanzi": "调查",
-      "pinyin": "diàochá",
+      "pinyin": "diào chá",
       "tones": "4 2",
       "meaning": "investigate; survey; inquiry",
       "exampleChinese": "调查下这个。",
@@ -1591,7 +1591,7 @@
     {
       "level": 4,
       "hanzi": "低价",
-      "pinyin": "dījià",
+      "pinyin": "dī jià",
       "tones": "1 4",
       "meaning": "low price",
       "exampleChinese": "这件毛衣的最低价是多少？",
@@ -1621,7 +1621,7 @@
     {
       "level": 4,
       "hanzi": "地球",
-      "pinyin": "dìqiú",
+      "pinyin": "dì qiú",
       "tones": "4 2",
       "meaning": "the Earth; planet",
       "exampleChinese": "地球上有七大洲。",
@@ -1631,7 +1631,7 @@
     {
       "level": 4,
       "hanzi": "低温",
-      "pinyin": "dīwēn",
+      "pinyin": "dī wēn",
       "tones": "1 1",
       "meaning": "low temperature",
       "exampleChinese": "",
@@ -1641,8 +1641,8 @@
     {
       "level": 4,
       "hanzi": "底下",
-      "pinyin": "dǐxia",
-      "tones": "3 5",
+      "pinyin": "dǐ xià",
+      "tones": "3 4",
       "meaning": "the location below sth; afterwards",
       "exampleChinese": "猫在桌子底下。",
       "examplePinyin": "Māo zài zhuōzi dǐxia.",
@@ -1651,7 +1651,7 @@
     {
       "level": 4,
       "hanzi": "低于",
-      "pinyin": "dīyú",
+      "pinyin": "dī yú",
       "tones": "1 2",
       "meaning": "to be lower than",
       "exampleChinese": "这个工作需要不低于300美金。",
@@ -1661,7 +1661,7 @@
     {
       "level": 4,
       "hanzi": "地址",
-      "pinyin": "dìzhǐ",
+      "pinyin": "dì zhǐ",
       "tones": "4 3",
       "meaning": "address",
       "exampleChinese": "这是谁的地址？",
@@ -1671,7 +1671,7 @@
     {
       "level": 4,
       "hanzi": "东部",
-      "pinyin": "dōngbù",
+      "pinyin": "dōng bù",
       "tones": "1 4",
       "meaning": "the east; eastern part",
       "exampleChinese": "乌克兰在欧洲东部。",
@@ -1681,7 +1681,7 @@
     {
       "level": 4,
       "hanzi": "动车",
-      "pinyin": "dòngchē",
+      "pinyin": "dòng chē",
       "tones": "4 1",
       "meaning": "(PRC) (D- or C-class) high-speed train; power car; multiple-unit train (abbr. for 动车组)",
       "exampleChinese": "",
@@ -1691,7 +1691,7 @@
     {
       "level": 4,
       "hanzi": "动作",
-      "pinyin": "dòngzuò",
+      "pinyin": "dòng zuò",
       "tones": "4 4",
       "meaning": "movement; motion; action",
       "exampleChinese": "这个动作是替身做的。",
@@ -1701,7 +1701,7 @@
     {
       "level": 4,
       "hanzi": "短信",
-      "pinyin": "duǎnxìn",
+      "pinyin": "duǎn xìn",
       "tones": "3 4",
       "meaning": "text message; SMS",
       "exampleChinese": "我给你发短信。",
@@ -1711,7 +1711,7 @@
     {
       "level": 4,
       "hanzi": "堵车",
-      "pinyin": "dǔchē",
+      "pinyin": "dǔ chē",
       "tones": "3 1",
       "meaning": "traffic jam",
       "exampleChinese": "因为堵车， 我开会迟到了。",
@@ -1731,7 +1731,7 @@
     {
       "level": 4,
       "hanzi": "对方",
-      "pinyin": "duìfāng",
+      "pinyin": "duì fāng",
       "tones": "4 1",
       "meaning": "the other person; the other side; the other party",
       "exampleChinese": "除了相信对方以外，你们没什么要做的了。",
@@ -1741,7 +1741,7 @@
     {
       "level": 4,
       "hanzi": "对面",
-      "pinyin": "duìmiàn",
+      "pinyin": "duì miàn",
       "tones": "4 4",
       "meaning": "opposite; across from; the other side",
       "exampleChinese": "桥对面有一间小屋。",
@@ -1751,7 +1751,7 @@
     {
       "level": 4,
       "hanzi": "对于",
-      "pinyin": "duìyú",
+      "pinyin": "duì yú",
       "tones": "4 2",
       "meaning": "regarding; as far as sth. is concerned; with regards to",
       "exampleChinese": "为什么你对于这个有这样的想法？",
@@ -1761,7 +1761,7 @@
     {
       "level": 4,
       "hanzi": "队员",
-      "pinyin": "duìyuán",
+      "pinyin": "duì yuán",
       "tones": "4 2",
       "meaning": "team member",
       "exampleChinese": "他是候补队员。",
@@ -1771,7 +1771,7 @@
     {
       "level": 4,
       "hanzi": "队长",
-      "pinyin": "duìzhǎng",
+      "pinyin": "duì zhǎng",
       "tones": "4 3",
       "meaning": "captain; team leader",
       "exampleChinese": "我们要你做队长。",
@@ -1781,7 +1781,7 @@
     {
       "level": 4,
       "hanzi": "度假",
-      "pinyin": "dùjià",
+      "pinyin": "dù jià",
       "tones": "4 4",
       "meaning": "to go on holidays; to spend one's vacation",
       "exampleChinese": "度假愉快！",
@@ -1801,7 +1801,7 @@
     {
       "level": 4,
       "hanzi": "多么",
-      "pinyin": "duōme",
+      "pinyin": "duō me",
       "tones": "1 5",
       "meaning": "how (wonderful, etc.); what (a great idea)",
       "exampleChinese": "多么有趣啊！",
@@ -1811,7 +1811,7 @@
     {
       "level": 4,
       "hanzi": "多数",
-      "pinyin": "duōshù",
+      "pinyin": "duō shù",
       "tones": "1 4",
       "meaning": "majority; most",
       "exampleChinese": "大多数学生步行去学校。",
@@ -1821,7 +1821,7 @@
     {
       "level": 4,
       "hanzi": "多样",
-      "pinyin": "duōyàng",
+      "pinyin": "duō yàng",
       "tones": "1 4",
       "meaning": "diverse; diversity; manifold",
       "exampleChinese": "现在的工作型态很多样。",
@@ -1831,7 +1831,7 @@
     {
       "level": 4,
       "hanzi": "读者",
-      "pinyin": "dúzhě",
+      "pinyin": "dú zhě",
       "tones": "2 3",
       "meaning": "reader",
       "exampleChinese": "",
@@ -1841,8 +1841,8 @@
     {
       "level": 4,
       "hanzi": "肚子",
-      "pinyin": "dùzi",
-      "tones": "4 5",
+      "pinyin": "dǔ zi",
+      "tones": "3 5",
       "meaning": "belly; abdomen; stomach",
       "exampleChinese": "我肚子疼。",
       "examplePinyin": "Wǒ dùzi téng.",
@@ -1851,8 +1851,8 @@
     {
       "level": 4,
       "hanzi": "嗯",
-      "pinyin": "en",
-      "tones": "5",
+      "pinyin": "ń",
+      "tones": "2",
       "meaning": "interjection indicating approval, appreciation or agreement",
       "exampleChinese": "",
       "examplePinyin": "",
@@ -1871,7 +1871,7 @@
     {
       "level": 4,
       "hanzi": "儿童",
-      "pinyin": "értóng",
+      "pinyin": "ér tóng",
       "tones": "2 2",
       "meaning": "child; children",
       "exampleChinese": "儿童免费入场。",
@@ -1891,7 +1891,7 @@
     {
       "level": 4,
       "hanzi": "发出",
-      "pinyin": "fāchū",
+      "pinyin": "fā chū",
       "tones": "1 1",
       "meaning": "to issue (an order, decree etc); to send out; to dispatch",
       "exampleChinese": "我们昨天发出了邀请。",
@@ -1901,7 +1901,7 @@
     {
       "level": 4,
       "hanzi": "法律",
-      "pinyin": "fǎlǜ",
+      "pinyin": "fǎ lǜ",
       "tones": "3 4",
       "meaning": "law; statute",
       "exampleChinese": "法律很清楚。",
@@ -1921,7 +1921,7 @@
     {
       "level": 4,
       "hanzi": "反对",
-      "pinyin": "fǎnduì",
+      "pinyin": "fǎn duì",
       "tones": "3 4",
       "meaning": "oppose; fight against",
       "exampleChinese": "我没有反对你。",
@@ -1931,7 +1931,7 @@
     {
       "level": 4,
       "hanzi": "房东",
-      "pinyin": "fángdōng",
+      "pinyin": "fáng dōng",
       "tones": "2 1",
       "meaning": "landlord",
       "exampleChinese": "我的房东很好。",
@@ -1941,7 +1941,7 @@
     {
       "level": 4,
       "hanzi": "方面",
-      "pinyin": "fāngmiàn",
+      "pinyin": "fāng miàn",
       "tones": "1 4",
       "meaning": "aspect; field; side",
       "exampleChinese": "我只想注意积极方面。",
@@ -1951,7 +1951,7 @@
     {
       "level": 4,
       "hanzi": "放弃",
-      "pinyin": "fàngqì",
+      "pinyin": "fàng qì",
       "tones": "4 4",
       "meaning": "abandon; renounce; give up",
       "exampleChinese": "我放弃。",
@@ -1961,7 +1961,7 @@
     {
       "level": 4,
       "hanzi": "方式",
-      "pinyin": "fāngshì",
+      "pinyin": "fāng shì",
       "tones": "1 4",
       "meaning": "way; method; manner",
       "exampleChinese": "换种方式说。",
@@ -1971,7 +1971,7 @@
     {
       "level": 4,
       "hanzi": "放松",
-      "pinyin": "fàngsōng",
+      "pinyin": "fàng sōng",
       "tones": "4 1",
       "meaning": "relax; loosen; slacken",
       "exampleChinese": "放松点吧。",
@@ -1981,7 +1981,7 @@
     {
       "level": 4,
       "hanzi": "房租",
-      "pinyin": "fángzū",
+      "pinyin": "fáng zū",
       "tones": "2 1",
       "meaning": "rent for a room or house",
       "exampleChinese": "房租很可能会上涨。",
@@ -1991,7 +1991,7 @@
     {
       "level": 4,
       "hanzi": "烦恼",
-      "pinyin": "fánnǎo",
+      "pinyin": "fán nǎo",
       "tones": "2 3",
       "meaning": "worried; vexed",
       "exampleChinese": "他想远离俗世的烦恼。",
@@ -2001,7 +2001,7 @@
     {
       "level": 4,
       "hanzi": "翻译",
-      "pinyin": "fānyì",
+      "pinyin": "fān yì",
       "tones": "1 4",
       "meaning": "translate; translation; interpret",
       "exampleChinese": "我是个翻译。",
@@ -2011,7 +2011,7 @@
     {
       "level": 4,
       "hanzi": "发送",
-      "pinyin": "fāsòng",
+      "pinyin": "fā sòng",
       "tones": "1 4",
       "meaning": "to transmit; to dispatch; to issue (an official document or credential)",
       "exampleChinese": "",
@@ -2031,8 +2031,8 @@
     {
       "level": 4,
       "hanzi": "费用",
-      "pinyin": "fèiyong",
-      "tones": "4 5",
+      "pinyin": "fèi yòng",
+      "tones": "4 4",
       "meaning": "cost; expenditure; expense",
       "exampleChinese": "他计算费用。",
       "examplePinyin": "Tā jìsuàn fèiyong.",
@@ -2051,7 +2051,7 @@
     {
       "level": 4,
       "hanzi": "丰富",
-      "pinyin": "fēngfù",
+      "pinyin": "fēng fù",
       "tones": "1 4",
       "meaning": "rich; enrich; abundant",
       "exampleChinese": "美国的自然资源很丰富。",
@@ -2061,7 +2061,7 @@
     {
       "level": 4,
       "hanzi": "风景",
-      "pinyin": "fēngjǐng",
+      "pinyin": "fēng jǐng",
       "tones": "1 3",
       "meaning": "scenery; landscape",
       "exampleChinese": "这里的风景很漂亮。",
@@ -2071,7 +2071,7 @@
     {
       "level": 4,
       "hanzi": "分数",
-      "pinyin": "fēnshù",
+      "pinyin": "fēn shù",
       "tones": "1 4",
       "meaning": "(exam) grade; mark; score",
       "exampleChinese": "他得到了比我们还高的分数。",
@@ -2081,7 +2081,7 @@
     {
       "level": 4,
       "hanzi": "分为",
-      "pinyin": "fēnwéi",
+      "pinyin": "fēn wéi",
       "tones": "1 2",
       "meaning": "to divide sth into (parts); to subdivide",
       "exampleChinese": "那本词典分为两卷。",
@@ -2091,7 +2091,7 @@
     {
       "level": 4,
       "hanzi": "否则",
-      "pinyin": "fǒuzé",
+      "pinyin": "fǒu zé",
       "tones": "3 2",
       "meaning": "if not; otherwise; or else",
       "exampleChinese": "除非你有什么值得说的话要说，否则就别吭声。",
@@ -2121,7 +2121,7 @@
     {
       "level": 4,
       "hanzi": "符合",
-      "pinyin": "fúhé",
+      "pinyin": "fú hé",
       "tones": "2 2",
       "meaning": "in keeping with; in accordance with; conform",
       "exampleChinese": "我不认识符合条件的人。",
@@ -2131,7 +2131,7 @@
     {
       "level": 4,
       "hanzi": "父母",
-      "pinyin": "fùmǔ",
+      "pinyin": "fù mǔ",
       "tones": "4 3",
       "meaning": "father and mother; parents",
       "exampleChinese": "我父母不在家。",
@@ -2141,7 +2141,7 @@
     {
       "level": 4,
       "hanzi": "父女",
-      "pinyin": "fùnǚ",
+      "pinyin": "fù nǚ",
       "tones": "4 3",
       "meaning": "father and daughter",
       "exampleChinese": "",
@@ -2151,8 +2151,8 @@
     {
       "level": 4,
       "hanzi": "父亲",
-      "pinyin": "fùqin",
-      "tones": "4 5",
+      "pinyin": "fù qīn",
+      "tones": "4 1",
       "meaning": "father",
       "exampleChinese": "父亲很健康。",
       "examplePinyin": "Fùqin hěn jiànkāng.",
@@ -2161,7 +2161,7 @@
     {
       "level": 4,
       "hanzi": "复印",
-      "pinyin": "fùyìn",
+      "pinyin": "fù yìn",
       "tones": "4 4",
       "meaning": "photocopy; duplicate",
       "exampleChinese": "请把每一页复印三份。",
@@ -2171,7 +2171,7 @@
     {
       "level": 4,
       "hanzi": "复杂",
-      "pinyin": "fùzá",
+      "pinyin": "fù zá",
       "tones": "4 2",
       "meaning": "complicated; complex",
       "exampleChinese": "语法是很复杂的。",
@@ -2181,7 +2181,7 @@
     {
       "level": 4,
       "hanzi": "负责",
-      "pinyin": "fùzé",
+      "pinyin": "fù zé",
       "tones": "4 2",
       "meaning": "responsible for (something); in charge of",
       "exampleChinese": "究竟谁要负责？",
@@ -2191,7 +2191,7 @@
     {
       "level": 4,
       "hanzi": "负责人",
-      "pinyin": "fùzérén",
+      "pinyin": "fù zé rén",
       "tones": "4 2 2",
       "meaning": "person in charge",
       "exampleChinese": "他是营销部的负责人。",
@@ -2201,7 +2201,7 @@
     {
       "level": 4,
       "hanzi": "父子",
-      "pinyin": "fùzǐ",
+      "pinyin": "fù zǐ",
       "tones": "4 3",
       "meaning": "father and son",
       "exampleChinese": "",
@@ -2221,7 +2221,7 @@
     {
       "level": 4,
       "hanzi": "改变",
-      "pinyin": "gǎibiàn",
+      "pinyin": "gǎi biàn",
       "tones": "3 4",
       "meaning": "to change; alter; to transform",
       "exampleChinese": "我没改变。",
@@ -2261,8 +2261,8 @@
     {
       "level": 4,
       "hanzi": "干",
-      "pinyin": "gān",
-      "tones": "1",
+      "pinyin": "gàn",
+      "tones": "4",
       "meaning": "dry; dried food; empty",
       "exampleChinese": "你明天干啥去？",
       "examplePinyin": "Nǐ míngtiān gàn shá qù?",
@@ -2281,7 +2281,7 @@
     {
       "level": 4,
       "hanzi": "感动",
-      "pinyin": "gǎndòng",
+      "pinyin": "gǎn dòng",
       "tones": "3 4",
       "meaning": "be moved; to touch emotionally",
       "exampleChinese": "我不想被他感动。",
@@ -2291,7 +2291,7 @@
     {
       "level": 4,
       "hanzi": "钢琴",
-      "pinyin": "gāngqín",
+      "pinyin": "gāng qín",
       "tones": "1 2",
       "meaning": "piano",
       "exampleChinese": "她会弹钢琴。",
@@ -2301,8 +2301,8 @@
     {
       "level": 4,
       "hanzi": "干活儿",
-      "pinyin": "gànhuór",
-      "tones": "4 2 5",
+      "pinyin": "gàn huó ér",
+      "tones": "4 2 2",
       "meaning": "erhua variant of 干活",
       "exampleChinese": "",
       "examplePinyin": "",
@@ -2311,7 +2311,7 @@
     {
       "level": 4,
       "hanzi": "赶紧",
-      "pinyin": "gǎnjǐn",
+      "pinyin": "gǎn jǐn",
       "tones": "3 3",
       "meaning": "hurriedly; without delay",
       "exampleChinese": "我觉得你应该赶紧走。",
@@ -2321,7 +2321,7 @@
     {
       "level": 4,
       "hanzi": "感觉",
-      "pinyin": "gǎnjué",
+      "pinyin": "gǎn jué",
       "tones": "3 2",
       "meaning": "to feel; become aware of; feeling",
       "exampleChinese": "我感觉很好。",
@@ -2331,7 +2331,7 @@
     {
       "level": 4,
       "hanzi": "赶快",
-      "pinyin": "gǎnkuài",
+      "pinyin": "gǎn kuài",
       "tones": "3 4",
       "meaning": "quickly; at once",
       "exampleChinese": "赶快回家。",
@@ -2341,7 +2341,7 @@
     {
       "level": 4,
       "hanzi": "感情",
-      "pinyin": "gǎnqíng",
+      "pinyin": "gǎn qíng",
       "tones": "3 2",
       "meaning": "feeling; emotion; sensation",
       "exampleChinese": "我很抱歉伤害了你的感情。",
@@ -2351,7 +2351,7 @@
     {
       "level": 4,
       "hanzi": "感人",
-      "pinyin": "gǎnrén",
+      "pinyin": "gǎn rén",
       "tones": "3 2",
       "meaning": "touching; moving",
       "exampleChinese": "这段独白很感人。",
@@ -2361,7 +2361,7 @@
     {
       "level": 4,
       "hanzi": "赶上",
-      "pinyin": "gǎnshàng",
+      "pinyin": "gǎn shàng",
       "tones": "3 4",
       "meaning": "to keep up with; to catch up with; to overtake",
       "exampleChinese": "她赶上了巴士。",
@@ -2371,7 +2371,7 @@
     {
       "level": 4,
       "hanzi": "感受",
-      "pinyin": "gǎnshòu",
+      "pinyin": "gǎn shòu",
       "tones": "3 4",
       "meaning": "to sense; perception; to feel (through the senses)",
       "exampleChinese": "来感受一下这个。",
@@ -2381,7 +2381,7 @@
     {
       "level": 4,
       "hanzi": "感谢",
-      "pinyin": "gǎnxiè",
+      "pinyin": "gǎn xiè",
       "tones": "3 4",
       "meaning": "thank; be grateful",
       "exampleChinese": "非常感谢！",
@@ -2391,7 +2391,7 @@
     {
       "level": 4,
       "hanzi": "高价",
-      "pinyin": "gāojià",
+      "pinyin": "gāo jià",
       "tones": "1 4",
       "meaning": "high price",
       "exampleChinese": "",
@@ -2401,7 +2401,7 @@
     {
       "level": 4,
       "hanzi": "高考",
-      "pinyin": "gāokǎo",
+      "pinyin": "gāo kǎo",
       "tones": "1 3",
       "meaning": "college entrance exam (especially as abbr. for 普通高等学校招生全国统一考试); (Tw) entrance exam for senior government se…",
       "exampleChinese": "他去年高考落榜了。",
@@ -2411,7 +2411,7 @@
     {
       "level": 4,
       "hanzi": "高速",
-      "pinyin": "gāosù",
+      "pinyin": "gāo sù",
       "tones": "1 4",
       "meaning": "high speed; expressway (abbr. for 高速公路)",
       "exampleChinese": "中国有很多高速铁路。",
@@ -2421,7 +2421,7 @@
     {
       "level": 4,
       "hanzi": "高温",
-      "pinyin": "gāowēn",
+      "pinyin": "gāo wēn",
       "tones": "1 1",
       "meaning": "high temperature",
       "exampleChinese": "铁在高温下会熔化。",
@@ -2431,7 +2431,7 @@
     {
       "level": 4,
       "hanzi": "高于",
-      "pinyin": "gāoyú",
+      "pinyin": "gāo yú",
       "tones": "1 2",
       "meaning": "greater than; to exceed",
       "exampleChinese": "",
@@ -2451,8 +2451,8 @@
     {
       "level": 4,
       "hanzi": "胳膊",
-      "pinyin": "gēbo",
-      "tones": "1 5",
+      "pinyin": "gē bó",
+      "tones": "1 2",
       "meaning": "arm",
       "exampleChinese": "他把身子靠在胳膊上。",
       "examplePinyin": "Tā bǎ shēnzi kào zài gēbo shàng.",
@@ -2461,7 +2461,7 @@
     {
       "level": 4,
       "hanzi": "各地",
-      "pinyin": "gèdì",
+      "pinyin": "gè dì",
       "tones": "4 4",
       "meaning": "in all parts of (a country); various regions",
       "exampleChinese": "当时各地军阀割据。",
@@ -2471,7 +2471,7 @@
     {
       "level": 4,
       "hanzi": "各个",
-      "pinyin": "gègè",
+      "pinyin": "gè gè",
       "tones": "4 4",
       "meaning": "every; various; separately, one by one",
       "exampleChinese": "想像力影响着我们生活的各个方面。",
@@ -2481,7 +2481,7 @@
     {
       "level": 4,
       "hanzi": "更加",
-      "pinyin": "gèngjiā",
+      "pinyin": "gèng jiā",
       "tones": "4 1",
       "meaning": "more (than sth else); even more",
       "exampleChinese": "我们本该更加努力学习。",
@@ -2491,7 +2491,7 @@
     {
       "level": 4,
       "hanzi": "歌声",
-      "pinyin": "gēshēng",
+      "pinyin": "gē shēng",
       "tones": "1 1",
       "meaning": "singing voice; fig. original voice of a poet",
       "exampleChinese": "她的歌声很哀怨。",
@@ -2501,7 +2501,7 @@
     {
       "level": 4,
       "hanzi": "歌手",
-      "pinyin": "gēshǒu",
+      "pinyin": "gē shǒu",
       "tones": "1 3",
       "meaning": "singer",
       "exampleChinese": "你不是歌手。",
@@ -2511,7 +2511,7 @@
     {
       "level": 4,
       "hanzi": "各位",
-      "pinyin": "gèwèi",
+      "pinyin": "gè wèi",
       "tones": "4 4",
       "meaning": "everybody; all (guests, colleagues etc); all of you",
       "exampleChinese": "请各位方家指正。",
@@ -2521,7 +2521,7 @@
     {
       "level": 4,
       "hanzi": "各种",
-      "pinyin": "gèzhǒng",
+      "pinyin": "gè zhǒng",
       "tones": "4 3",
       "meaning": "every kind of; all kinds of; various",
       "exampleChinese": "各种人住在东京。",
@@ -2541,7 +2541,7 @@
     {
       "level": 4,
       "hanzi": "工厂",
-      "pinyin": "gōngchǎng",
+      "pinyin": "gōng chǎng",
       "tones": "1 3",
       "meaning": "factory",
       "exampleChinese": "我爸在工厂工作。",
@@ -2551,7 +2551,7 @@
     {
       "level": 4,
       "hanzi": "功夫",
-      "pinyin": "gōngfu",
+      "pinyin": "gōng fu",
       "tones": "1 5",
       "meaning": "kung fu; skill; art",
       "exampleChinese": "他会中国功夫。",
@@ -2561,7 +2561,7 @@
     {
       "level": 4,
       "hanzi": "公共",
-      "pinyin": "gōnggòng",
+      "pinyin": "gōng gòng",
       "tones": "1 4",
       "meaning": "public; common; communal",
       "exampleChinese": "公共汽车上发生什么了？",
@@ -2571,7 +2571,7 @@
     {
       "level": 4,
       "hanzi": "功课",
-      "pinyin": "gōngkè",
+      "pinyin": "gōng kè",
       "tones": "1 4",
       "meaning": "homework; assignment; task",
       "exampleChinese": "我太累了，做不了功课。",
@@ -2581,7 +2581,7 @@
     {
       "level": 4,
       "hanzi": "公里",
-      "pinyin": "gōnglǐ",
+      "pinyin": "gōng lǐ",
       "tones": "1 3",
       "meaning": "kilometer",
       "exampleChinese": "我走了一公里路。",
@@ -2591,7 +2591,7 @@
     {
       "level": 4,
       "hanzi": "公路",
-      "pinyin": "gōnglù",
+      "pinyin": "gōng lù",
       "tones": "1 4",
       "meaning": "highway; road",
       "exampleChinese": "他穿过公路。",
@@ -2601,7 +2601,7 @@
     {
       "level": 4,
       "hanzi": "工人",
-      "pinyin": "gōngrén",
+      "pinyin": "gōng rén",
       "tones": "1 2",
       "meaning": "worker",
       "exampleChinese": "你真是个努力的工人。",
@@ -2611,7 +2611,7 @@
     {
       "level": 4,
       "hanzi": "共同",
-      "pinyin": "gòngtóng",
+      "pinyin": "gòng tóng",
       "tones": "4 2",
       "meaning": "together; common; joint",
       "exampleChinese": "你和我有一些共同点。",
@@ -2621,7 +2621,7 @@
     {
       "level": 4,
       "hanzi": "工资",
-      "pinyin": "gōngzī",
+      "pinyin": "gōng zī",
       "tones": "1 1",
       "meaning": "wages; pay; earnings",
       "exampleChinese": "您想要多少工资？",
@@ -2641,7 +2641,7 @@
     {
       "level": 4,
       "hanzi": "购买",
-      "pinyin": "gòumǎi",
+      "pinyin": "gòu mǎi",
       "tones": "4 3",
       "meaning": "to purchase; to buy",
       "exampleChinese": "您现在不必购买任何东西。",
@@ -2651,7 +2651,7 @@
     {
       "level": 4,
       "hanzi": "购物",
-      "pinyin": "gòuwù",
+      "pinyin": "gòu wù",
       "tones": "4 4",
       "meaning": "go shopping; buy goods",
       "exampleChinese": "她去购物了。",
@@ -2701,7 +2701,7 @@
     {
       "level": 4,
       "hanzi": "广播",
-      "pinyin": "guǎngbō",
+      "pinyin": "guǎng bō",
       "tones": "3 1",
       "meaning": "broadcast; on the air",
       "exampleChinese": "据广播里讲，明天会下雪。",
@@ -2711,7 +2711,7 @@
     {
       "level": 4,
       "hanzi": "广告",
-      "pinyin": "guǎnggào",
+      "pinyin": "guǎng gào",
       "tones": "3 4",
       "meaning": "advertisement; a commercial",
       "exampleChinese": "那家公司在广告上花了很多钱。",
@@ -2721,7 +2721,7 @@
     {
       "level": 4,
       "hanzi": "关键",
-      "pinyin": "guānjiàn",
+      "pinyin": "guān jiàn",
       "tones": "1 4",
       "meaning": "crucial; key; pivotal",
       "exampleChinese": "这是一个关键点。",
@@ -2731,7 +2731,7 @@
     {
       "level": 4,
       "hanzi": "观看",
-      "pinyin": "guānkàn",
+      "pinyin": "guān kàn",
       "tones": "1 4",
       "meaning": "to watch; to view",
       "exampleChinese": "他们在仔细观看发生了什么。",
@@ -2741,7 +2741,7 @@
     {
       "level": 4,
       "hanzi": "管理",
-      "pinyin": "guǎnlǐ",
+      "pinyin": "guǎn lǐ",
       "tones": "3 3",
       "meaning": "supervise; manage",
       "exampleChinese": "我妈妈是图书管理员。",
@@ -2751,7 +2751,7 @@
     {
       "level": 4,
       "hanzi": "观众",
-      "pinyin": "guānzhòng",
+      "pinyin": "guān zhòng",
       "tones": "1 4",
       "meaning": "spectator; audience",
       "exampleChinese": "观众深受感动。",
@@ -2761,7 +2761,7 @@
     {
       "level": 4,
       "hanzi": "规定",
-      "pinyin": "guīdìng",
+      "pinyin": "guī dìng",
       "tones": "1 4",
       "meaning": "regulation; stipulate; fix",
       "exampleChinese": "我规定自己在九点之后不看电视。",
@@ -2771,7 +2771,7 @@
     {
       "level": 4,
       "hanzi": "估计",
-      "pinyin": "gūjì",
+      "pinyin": "gū jì",
       "tones": "1 4",
       "meaning": "appraise; estimate",
       "exampleChinese": "估计那就是个笑话吧。",
@@ -2781,7 +2781,7 @@
     {
       "level": 4,
       "hanzi": "顾客",
-      "pinyin": "gùkè",
+      "pinyin": "gù kè",
       "tones": "4 4",
       "meaning": "customer; client",
       "exampleChinese": "顾客永远是正确的吗？",
@@ -2791,7 +2791,7 @@
     {
       "level": 4,
       "hanzi": "鼓励",
-      "pinyin": "gǔlì",
+      "pinyin": "gǔ lì",
       "tones": "3 4",
       "meaning": "encourage; inspire",
       "exampleChinese": "没有人鼓励她。",
@@ -2801,8 +2801,8 @@
     {
       "level": 4,
       "hanzi": "姑娘",
-      "pinyin": "gūniang",
-      "tones": "1 5",
+      "pinyin": "gū niáng",
+      "tones": "1 2",
       "meaning": "girl; young woman; young lady",
       "exampleChinese": "在面包房工作的姑娘很可爱。",
       "examplePinyin": "Zài miànbāofáng gōngzuò de gūniang hěn kě'ài.",
@@ -2811,7 +2811,7 @@
     {
       "level": 4,
       "hanzi": "过程",
-      "pinyin": "guòchéng",
+      "pinyin": "guò chéng",
       "tones": "4 2",
       "meaning": "course of events; process",
       "exampleChinese": "在我们讨论问题的过程中，我想到了一个好主意。",
@@ -2821,7 +2821,7 @@
     {
       "level": 4,
       "hanzi": "国籍",
-      "pinyin": "guójí",
+      "pinyin": "guó jí",
       "tones": "2 2",
       "meaning": "nationality",
       "exampleChinese": "我有美国国籍。",
@@ -2831,7 +2831,7 @@
     {
       "level": 4,
       "hanzi": "国际",
-      "pinyin": "guójì",
+      "pinyin": "guó jì",
       "tones": "2 4",
       "meaning": "international",
       "exampleChinese": "开什么国际玩笑。",
@@ -2841,7 +2841,7 @@
     {
       "level": 4,
       "hanzi": "果汁",
-      "pinyin": "guǒzhī",
+      "pinyin": "guǒ zhī",
       "tones": "3 1",
       "meaning": "fruit juice",
       "exampleChinese": "我想要果汁。",
@@ -2851,7 +2851,7 @@
     {
       "level": 4,
       "hanzi": "故意",
-      "pinyin": "gùyì",
+      "pinyin": "gù yì",
       "tones": "4 4",
       "meaning": "deliberately; intentional; on purpose",
       "exampleChinese": "那不是我故意的。",
@@ -2871,7 +2871,7 @@
     {
       "level": 4,
       "hanzi": "海洋",
-      "pinyin": "hǎiyáng",
+      "pinyin": "hǎi yáng",
       "tones": "3 2",
       "meaning": "ocean",
       "exampleChinese": "废水经常污染海洋。",
@@ -2901,7 +2901,7 @@
     {
       "level": 4,
       "hanzi": "航班",
-      "pinyin": "hángbān",
+      "pinyin": "háng bān",
       "tones": "2 1",
       "meaning": "scheduled flight; flight number",
       "exampleChinese": "我的航班晚点了。",
@@ -2911,7 +2911,7 @@
     {
       "level": 4,
       "hanzi": "寒假",
-      "pinyin": "hánjià",
+      "pinyin": "hán jià",
       "tones": "2 4",
       "meaning": "winter vacation",
       "exampleChinese": "你的寒假怎么过的？",
@@ -2921,7 +2921,7 @@
     {
       "level": 4,
       "hanzi": "寒冷",
-      "pinyin": "hánlěng",
+      "pinyin": "hán lěng",
       "tones": "2 3",
       "meaning": "cold (climate); frigid; very cold",
       "exampleChinese": "天气非常寒冷。",
@@ -2931,8 +2931,8 @@
     {
       "level": 4,
       "hanzi": "好处",
-      "pinyin": "hǎochu",
-      "tones": "3 5",
+      "pinyin": "hǎo chù",
+      "tones": "3 4",
       "meaning": "benefit; advantage",
       "exampleChinese": "这药对你有好处。",
       "examplePinyin": "Zhè yào duì nǐ yǒu hǎochu.",
@@ -2941,7 +2941,7 @@
     {
       "level": 4,
       "hanzi": "好好",
-      "pinyin": "hǎohǎo",
+      "pinyin": "hǎo hǎo",
       "tones": "3 3",
       "meaning": "well; carefully; nicely",
       "exampleChinese": "好好学习。",
@@ -2951,7 +2951,7 @@
     {
       "level": 4,
       "hanzi": "好笑",
-      "pinyin": "hǎoxiào",
+      "pinyin": "hǎo xiào",
       "tones": "3 4",
       "meaning": "laughable; funny; ridiculous",
       "exampleChinese": "这不好笑。",
@@ -2961,7 +2961,7 @@
     {
       "level": 4,
       "hanzi": "合格",
-      "pinyin": "hégé",
+      "pinyin": "hé gé",
       "tones": "2 2",
       "meaning": "qualified; up to standard",
       "exampleChinese": "她是个合格的护士。",
@@ -2971,7 +2971,7 @@
     {
       "level": 4,
       "hanzi": "盒子",
-      "pinyin": "hézi",
+      "pinyin": "hé zi",
       "tones": "2 5",
       "meaning": "box",
       "exampleChinese": "盒子几乎是空的。",
@@ -2981,7 +2981,7 @@
     {
       "level": 4,
       "hanzi": "红包",
-      "pinyin": "hóngbāo",
+      "pinyin": "hóng bāo",
       "tones": "2 1",
       "meaning": "money wrapped in red as a gift; bonus payment; kickback",
       "exampleChinese": "这是给你的红包。",
@@ -3001,7 +3001,7 @@
     {
       "level": 4,
       "hanzi": "后悔",
-      "pinyin": "hòuhuǐ",
+      "pinyin": "hòu huǐ",
       "tones": "4 3",
       "meaning": "to regret; repent",
       "exampleChinese": "他后悔在校时没用功读书。",
@@ -3011,8 +3011,8 @@
     {
       "level": 4,
       "hanzi": "坏处",
-      "pinyin": "huàichu",
-      "tones": "4 5",
+      "pinyin": "huài chù",
+      "tones": "4 4",
       "meaning": "harm; troubles",
       "exampleChinese": "",
       "examplePinyin": "",
@@ -3021,7 +3021,7 @@
     {
       "level": 4,
       "hanzi": "怀疑",
-      "pinyin": "huáiyí",
+      "pinyin": "huái yí",
       "tones": "2 2",
       "meaning": "doubt; to suspect; be skeptical",
       "exampleChinese": "我们非常怀疑。",
@@ -3031,7 +3031,7 @@
     {
       "level": 4,
       "hanzi": "话剧",
-      "pinyin": "huàjù",
+      "pinyin": "huà jù",
       "tones": "4 4",
       "meaning": "stage play; modern drama",
       "exampleChinese": "话剧表演得很精彩。",
@@ -3041,7 +3041,7 @@
     {
       "level": 4,
       "hanzi": "环保",
-      "pinyin": "huánbǎo",
+      "pinyin": "huán bǎo",
       "tones": "2 3",
       "meaning": "environmental protection; environmentally friendly; abbr. for 环境保护",
       "exampleChinese": "学校开展了很多环保活动。",
@@ -3051,7 +3051,7 @@
     {
       "level": 4,
       "hanzi": "换乘",
-      "pinyin": "huànchéng",
+      "pinyin": "huàn chéng",
       "tones": "4 2",
       "meaning": "to change train (plane, bus etc); transfer between modes of transport",
       "exampleChinese": "",
@@ -3061,7 +3061,7 @@
     {
       "level": 4,
       "hanzi": "回复",
-      "pinyin": "huífù",
+      "pinyin": "huí fù",
       "tones": "2 4",
       "meaning": "to recover; to revert; to return to (good health, normal condition etc)",
       "exampleChinese": "我很抱歉回复晚了。",
@@ -3071,7 +3071,7 @@
     {
       "level": 4,
       "hanzi": "回信",
-      "pinyin": "huíxìn",
+      "pinyin": "huí xìn",
       "tones": "2 4",
       "meaning": "to reply; to write back; letter written in reply",
       "exampleChinese": "请快点回信。",
@@ -3081,7 +3081,7 @@
     {
       "level": 4,
       "hanzi": "回忆",
-      "pinyin": "huíyì",
+      "pinyin": "huí yì",
       "tones": "2 4",
       "meaning": "to recall; recollect",
       "exampleChinese": "感谢那些回忆。",
@@ -3091,7 +3091,7 @@
     {
       "level": 4,
       "hanzi": "会员",
-      "pinyin": "huìyuán",
+      "pinyin": "huì yuán",
       "tones": "4 2",
       "meaning": "member",
       "exampleChinese": "您有会员卡吗？",
@@ -3101,7 +3101,7 @@
     {
       "level": 4,
       "hanzi": "互联网",
-      "pinyin": "Hùliánwǎng",
+      "pinyin": "hù lián wǎng",
       "tones": "4 2 3",
       "meaning": "Internet",
       "exampleChinese": "互联网是一种无法估量的信息资源。",
@@ -3141,7 +3141,7 @@
     {
       "level": 4,
       "hanzi": "获得",
-      "pinyin": "huòdé",
+      "pinyin": "huò dé",
       "tones": "4 2",
       "meaning": "obtain; acquire; to gain",
       "exampleChinese": "我们认为他的生意理所当然会获得成功。",
@@ -3151,7 +3151,7 @@
     {
       "level": 4,
       "hanzi": "活动",
-      "pinyin": "huódòng",
+      "pinyin": "huó dòng",
       "tones": "2 4",
       "meaning": "activity; exercise; move about",
       "exampleChinese": "这场减价活动会持续三天，从今天开始。",
@@ -3161,7 +3161,7 @@
     {
       "level": 4,
       "hanzi": "获奖",
-      "pinyin": "huòjiǎng",
+      "pinyin": "huò jiǎng",
       "tones": "4 3",
       "meaning": "to win an award",
       "exampleChinese": "",
@@ -3171,8 +3171,8 @@
     {
       "level": 4,
       "hanzi": "活泼",
-      "pinyin": "huópo",
-      "tones": "2 5",
+      "pinyin": "huó pō",
+      "tones": "2 1",
       "meaning": "lively; vivacious",
       "exampleChinese": "他有点活泼。",
       "examplePinyin": "Tā yǒudiǎn huópo.",
@@ -3181,7 +3181,7 @@
     {
       "level": 4,
       "hanzi": "获取",
-      "pinyin": "huòqǔ",
+      "pinyin": "huò qǔ",
       "tones": "4 3",
       "meaning": "to gain; to get; to acquire",
       "exampleChinese": "",
@@ -3191,7 +3191,7 @@
     {
       "level": 4,
       "hanzi": "忽然",
-      "pinyin": "hūrán",
+      "pinyin": "hū rán",
       "tones": "1 2",
       "meaning": "suddenly; all of a sudden",
       "exampleChinese": "我忽然想起了我死去的妈妈。",
@@ -3201,8 +3201,8 @@
     {
       "level": 4,
       "hanzi": "护士",
-      "pinyin": "hùshi",
-      "tones": "4 5",
+      "pinyin": "hù shì",
+      "tones": "4 4",
       "meaning": "nurse",
       "exampleChinese": "她是护士。",
       "examplePinyin": "Tā shì hùshi.",
@@ -3211,7 +3211,7 @@
     {
       "level": 4,
       "hanzi": "互相",
-      "pinyin": "hùxiāng",
+      "pinyin": "hù xiāng",
       "tones": "4 1",
       "meaning": "mutually; with each other",
       "exampleChinese": "夫妻之间要互相忍让。",
@@ -3261,7 +3261,7 @@
     {
       "level": 4,
       "hanzi": "价格",
-      "pinyin": "jiàgé",
+      "pinyin": "jià gé",
       "tones": "4 2",
       "meaning": "price",
       "exampleChinese": "价格高。",
@@ -3271,7 +3271,7 @@
     {
       "level": 4,
       "hanzi": "家具",
-      "pinyin": "jiājù",
+      "pinyin": "jiā jù",
       "tones": "1 4",
       "meaning": "furniture",
       "exampleChinese": "本来这间房间里没有家具。",
@@ -3281,7 +3281,7 @@
     {
       "level": 4,
       "hanzi": "加快",
-      "pinyin": "jiākuài",
+      "pinyin": "jiā kuài",
       "tones": "1 4",
       "meaning": "to accelerate; to speed up; to hasten",
       "exampleChinese": "",
@@ -3341,7 +3341,7 @@
     {
       "level": 4,
       "hanzi": "降低",
-      "pinyin": "jiàngdī",
+      "pinyin": "jiàng dī",
       "tones": "4 1",
       "meaning": "reduce; to lower; to drop",
       "exampleChinese": "他们正努力降低成本。",
@@ -3351,7 +3351,7 @@
     {
       "level": 4,
       "hanzi": "降价",
-      "pinyin": "jiàngjià",
+      "pinyin": "jiàng jià",
       "tones": "4 4",
       "meaning": "to cut the price; to drive down the price; to get cheaper",
       "exampleChinese": "",
@@ -3361,7 +3361,7 @@
     {
       "level": 4,
       "hanzi": "奖金",
-      "pinyin": "jiǎngjīn",
+      "pinyin": "jiǎng jīn",
       "tones": "3 1",
       "meaning": "bonus",
       "exampleChinese": "他把奖金存到银行了。",
@@ -3371,7 +3371,7 @@
     {
       "level": 4,
       "hanzi": "将来",
-      "pinyin": "jiānglái",
+      "pinyin": "jiāng lái",
       "tones": "1 2",
       "meaning": "the future",
       "exampleChinese": "我不在乎将来。",
@@ -3381,7 +3381,7 @@
     {
       "level": 4,
       "hanzi": "降落",
-      "pinyin": "jiàngluò",
+      "pinyin": "jiàng luò",
       "tones": "4 4",
       "meaning": "descend; to land; put down",
       "exampleChinese": "明天他会在月球降落。",
@@ -3391,7 +3391,7 @@
     {
       "level": 4,
       "hanzi": "降温",
-      "pinyin": "jiàngwēn",
+      "pinyin": "jiàng wēn",
       "tones": "4 1",
       "meaning": "to become cooler; to lower the temperature; cooling",
       "exampleChinese": "",
@@ -3401,7 +3401,7 @@
     {
       "level": 4,
       "hanzi": "奖学金",
-      "pinyin": "jiǎngxuéjīn",
+      "pinyin": "jiǎng xué jīn",
       "tones": "3 2 1",
       "meaning": "scholarship",
       "exampleChinese": "",
@@ -3411,7 +3411,7 @@
     {
       "level": 4,
       "hanzi": "将要",
-      "pinyin": "jiāngyào",
+      "pinyin": "jiāng yào",
       "tones": "1 4",
       "meaning": "will; shall; to be going to",
       "exampleChinese": "绝对将要下雨。",
@@ -3421,7 +3421,7 @@
     {
       "level": 4,
       "hanzi": "减轻",
-      "pinyin": "jiǎnqīng",
+      "pinyin": "jiǎn qīng",
       "tones": "3 1",
       "meaning": "to lighten; to ease; to alleviate",
       "exampleChinese": "痛开始减轻了。",
@@ -3431,7 +3431,7 @@
     {
       "level": 4,
       "hanzi": "减少",
-      "pinyin": "jiǎnshǎo",
+      "pinyin": "jiǎn shǎo",
       "tones": "3 3",
       "meaning": "reduce; to decrease",
       "exampleChinese": "米的产量减少了。",
@@ -3441,7 +3441,7 @@
     {
       "level": 4,
       "hanzi": "健身",
-      "pinyin": "jiànshēn",
+      "pinyin": "jiàn shēn",
       "tones": "4 1",
       "meaning": "to exercise; to keep fit; to work out",
       "exampleChinese": "你今天去不去健身房？",
@@ -3451,7 +3451,7 @@
     {
       "level": 4,
       "hanzi": "健身房",
-      "pinyin": "jiànshēnfáng",
+      "pinyin": "jiàn shēn fáng",
       "tones": "4 1 2",
       "meaning": "gym; fitness club",
       "exampleChinese": "你今天去不去健身房？",
@@ -3461,7 +3461,7 @@
     {
       "level": 4,
       "hanzi": "建议",
-      "pinyin": "jiànyì",
+      "pinyin": "jiàn yì",
       "tones": "4 4",
       "meaning": "to propose; to suggest; recommend",
       "exampleChinese": "我需要些建议。",
@@ -3481,7 +3481,7 @@
     {
       "level": 4,
       "hanzi": "骄傲",
-      "pinyin": "jiāo'ào",
+      "pinyin": "jiāo ào",
       "tones": "1 4",
       "meaning": "proud; arrogant; conceited",
       "exampleChinese": "骄傲使人落后。",
@@ -3491,7 +3491,7 @@
     {
       "level": 4,
       "hanzi": "交警",
-      "pinyin": "jiāojǐng",
+      "pinyin": "jiāo jǐng",
       "tones": "1 3",
       "meaning": "traffic police (abbr. for 交通警察)",
       "exampleChinese": "",
@@ -3501,7 +3501,7 @@
     {
       "level": 4,
       "hanzi": "教练",
-      "pinyin": "jiàoliàn",
+      "pinyin": "jiào liàn",
       "tones": "4 4",
       "meaning": "to coach; to train; instructor",
       "exampleChinese": "她喜欢网球并成为了一个网球教练。",
@@ -3511,7 +3511,7 @@
     {
       "level": 4,
       "hanzi": "交流",
-      "pinyin": "jiāoliú",
+      "pinyin": "jiāo liú",
       "tones": "1 2",
       "meaning": "communicate; exchange; give and take",
       "exampleChinese": "人们需要更多的交流。",
@@ -3521,7 +3521,7 @@
     {
       "level": 4,
       "hanzi": "郊区",
-      "pinyin": "jiāoqū",
+      "pinyin": "jiāo qū",
       "tones": "1 1",
       "meaning": "suburbs; outskirts",
       "exampleChinese": "我们住在郊区。",
@@ -3531,7 +3531,7 @@
     {
       "level": 4,
       "hanzi": "教师",
-      "pinyin": "jiàoshī",
+      "pinyin": "jiào shī",
       "tones": "4 1",
       "meaning": "teacher",
       "exampleChinese": "他是教师。",
@@ -3541,7 +3541,7 @@
     {
       "level": 4,
       "hanzi": "教授",
-      "pinyin": "jiàoshòu",
+      "pinyin": "jiào shòu",
       "tones": "4 4",
       "meaning": "professor; instruct; to lecture",
       "exampleChinese": "我是教授。",
@@ -3551,7 +3551,7 @@
     {
       "level": 4,
       "hanzi": "交通",
-      "pinyin": "jiāotōng",
+      "pinyin": "jiāo tōng",
       "tones": "1 1",
       "meaning": "traffic; transportation",
       "exampleChinese": "北京的交通很好。",
@@ -3561,7 +3561,7 @@
     {
       "level": 4,
       "hanzi": "教学",
-      "pinyin": "jiàoxué",
+      "pinyin": "jiào xué",
       "tones": "4 2",
       "meaning": "teaching; instruction",
       "exampleChinese": "他的教学很好。",
@@ -3571,7 +3571,7 @@
     {
       "level": 4,
       "hanzi": "教育",
-      "pinyin": "jiàoyù",
+      "pinyin": "jiào yù",
       "tones": "4 4",
       "meaning": "education",
       "exampleChinese": "教育的最终目的是什么？",
@@ -3581,7 +3581,7 @@
     {
       "level": 4,
       "hanzi": "叫作",
-      "pinyin": "jiàozuò",
+      "pinyin": "jiào zuò",
       "tones": "4 4",
       "meaning": "to call; to be called",
       "exampleChinese": "古人把筷子叫作箸。",
@@ -3591,8 +3591,8 @@
     {
       "level": 4,
       "hanzi": "价钱",
-      "pinyin": "jiàqian",
-      "tones": "4 5",
+      "pinyin": "jià qián",
+      "tones": "4 2",
       "meaning": "price",
       "exampleChinese": "价钱是10年前的2倍。",
       "examplePinyin": "Jiàqian shì 10niánqián de 2bèi.",
@@ -3601,7 +3601,7 @@
     {
       "level": 4,
       "hanzi": "加强",
-      "pinyin": "jiāqiáng",
+      "pinyin": "jiā qiáng",
       "tones": "1 2",
       "meaning": "to reinforce; to strengthen; to enhance",
       "exampleChinese": "两国要加强合作。",
@@ -3611,7 +3611,7 @@
     {
       "level": 4,
       "hanzi": "假日",
-      "pinyin": "jiàrì",
+      "pinyin": "jià rì",
       "tones": "4 4",
       "meaning": "a holiday; a day off",
       "exampleChinese": "",
@@ -3621,7 +3621,7 @@
     {
       "level": 4,
       "hanzi": "加入",
-      "pinyin": "jiārù",
+      "pinyin": "jiā rù",
       "tones": "1 4",
       "meaning": "to become a member; to join; to mix into",
       "exampleChinese": "来加入我们吧。",
@@ -3631,7 +3631,7 @@
     {
       "level": 4,
       "hanzi": "加上",
-      "pinyin": "jiāshàng",
+      "pinyin": "jiā shàng",
       "tones": "1 4",
       "meaning": "plus; to put in; to add",
       "exampleChinese": "",
@@ -3641,7 +3641,7 @@
     {
       "level": 4,
       "hanzi": "家庭",
-      "pinyin": "jiātíng",
+      "pinyin": "jiā tíng",
       "tones": "1 2",
       "meaning": "family; household",
       "exampleChinese": "我喜欢你的家庭。",
@@ -3651,7 +3651,7 @@
     {
       "level": 4,
       "hanzi": "家乡",
-      "pinyin": "jiāxiāng",
+      "pinyin": "jiā xiāng",
       "tones": "1 1",
       "meaning": "hometown; native place",
       "exampleChinese": "我的家乡非常漂亮。",
@@ -3661,7 +3661,7 @@
     {
       "level": 4,
       "hanzi": "加油",
-      "pinyin": "jiāyóu",
+      "pinyin": "jiā yóu",
       "tones": "1 2",
       "meaning": "to add oil; to top up with gas; to refuel",
       "exampleChinese": "考试加油！",
@@ -3671,7 +3671,7 @@
     {
       "level": 4,
       "hanzi": "加油站",
-      "pinyin": "jiāyóuzhàn",
+      "pinyin": "jiā yóu zhàn",
       "tones": "1 2 4",
       "meaning": "gas station",
       "exampleChinese": "我们在下个加油站停一下。",
@@ -3681,7 +3681,7 @@
     {
       "level": 4,
       "hanzi": "家长",
-      "pinyin": "jiāzhǎng",
+      "pinyin": "jiā zhǎng",
       "tones": "1 3",
       "meaning": "head of a household; family head; patriarch",
       "exampleChinese": "他在艺术世家长大。",
@@ -3691,7 +3691,7 @@
     {
       "level": 4,
       "hanzi": "基本",
-      "pinyin": "jīběn",
+      "pinyin": "jī běn",
       "tones": "1 3",
       "meaning": "basic; fundamental; main",
       "exampleChinese": "它是基本人权。",
@@ -3701,8 +3701,8 @@
     {
       "level": 4,
       "hanzi": "基本上",
-      "pinyin": "jīběnshang",
-      "tones": "1 3 5",
+      "pinyin": "jī běn shàng",
+      "tones": "1 3 4",
       "meaning": "basically; on the whole",
       "exampleChinese": "",
       "examplePinyin": "",
@@ -3711,7 +3711,7 @@
     {
       "level": 4,
       "hanzi": "基础",
-      "pinyin": "jīchǔ",
+      "pinyin": "jī chǔ",
       "tones": "1 3",
       "meaning": "base; foundation; basis",
       "exampleChinese": "真正的友谊建立在彼此信任的基础上。",
@@ -3721,7 +3721,7 @@
     {
       "level": 4,
       "hanzi": "激动",
-      "pinyin": "jīdòng",
+      "pinyin": "jī dòng",
       "tones": "1 4",
       "meaning": "excite; agitate",
       "exampleChinese": "我很激动。",
@@ -3731,7 +3731,7 @@
     {
       "level": 4,
       "hanzi": "街道",
-      "pinyin": "jiēdào",
+      "pinyin": "jiē dào",
       "tones": "1 4",
       "meaning": "street",
       "exampleChinese": "在新加坡的街道上扔垃圾会被罚款。",
@@ -3741,7 +3741,7 @@
     {
       "level": 4,
       "hanzi": "结果",
-      "pinyin": "jiéguǒ",
+      "pinyin": "jié guǒ",
       "tones": "2 3",
       "meaning": "result; outcome; finally",
       "exampleChinese": "这没有结果。",
@@ -3751,7 +3751,7 @@
     {
       "level": 4,
       "hanzi": "节假日",
-      "pinyin": "jiéjiàrì",
+      "pinyin": "jié jià rì",
       "tones": "2 4 4",
       "meaning": "public holiday",
       "exampleChinese": "",
@@ -3761,7 +3761,7 @@
     {
       "level": 4,
       "hanzi": "解释",
-      "pinyin": "jiěshì",
+      "pinyin": "jiě shì",
       "tones": "3 4",
       "meaning": "to explain",
       "exampleChinese": "没时间解释。",
@@ -3771,7 +3771,7 @@
     {
       "level": 4,
       "hanzi": "接受",
-      "pinyin": "jiēshòu",
+      "pinyin": "jiē shòu",
       "tones": "1 4",
       "meaning": "accept; receive (honors, etc.)",
       "exampleChinese": "我不接受。",
@@ -3781,7 +3781,7 @@
     {
       "level": 4,
       "hanzi": "节约",
-      "pinyin": "jiéyuē",
+      "pinyin": "jié yuē",
       "tones": "2 1",
       "meaning": "frugal; to save",
       "exampleChinese": "请节约用电。",
@@ -3791,7 +3791,7 @@
     {
       "level": 4,
       "hanzi": "结账",
-      "pinyin": "jiézhàng",
+      "pinyin": "jié zhàng",
       "tones": "2 4",
       "meaning": "to settle accounts; to pay the bill",
       "exampleChinese": "我们结账吧。",
@@ -3801,7 +3801,7 @@
     {
       "level": 4,
       "hanzi": "接着",
-      "pinyin": "jiēzhe",
+      "pinyin": "jiē zhe",
       "tones": "1 5",
       "meaning": "continue; carry on; to catch",
       "exampleChinese": "茶点过后我们接着开会。",
@@ -3811,7 +3811,7 @@
     {
       "level": 4,
       "hanzi": "计划",
-      "pinyin": "jìhuà",
+      "pinyin": "jì huà",
       "tones": "4 4",
       "meaning": "plan; project",
       "exampleChinese": "这计划如何？",
@@ -3821,7 +3821,7 @@
     {
       "level": 4,
       "hanzi": "积极",
-      "pinyin": "jījí",
+      "pinyin": "jī jí",
       "tones": "1 2",
       "meaning": "active; positive; energetic",
       "exampleChinese": "你必须积极主动。",
@@ -3831,7 +3831,7 @@
     {
       "level": 4,
       "hanzi": "积累",
-      "pinyin": "jīlěi",
+      "pinyin": "jī lěi",
       "tones": "1 3",
       "meaning": "accumulate; accumulation",
       "exampleChinese": "知识要靠阅读来积累。",
@@ -3851,7 +3851,7 @@
     {
       "level": 4,
       "hanzi": "精彩",
-      "pinyin": "jīngcǎi",
+      "pinyin": "jīng cǎi",
       "tones": "1 3",
       "meaning": "brilliant; spectacular; wonderful",
       "exampleChinese": "那是场精彩的会议。",
@@ -3861,7 +3861,7 @@
     {
       "level": 4,
       "hanzi": "警察",
-      "pinyin": "jǐngchá",
+      "pinyin": "jǐng chá",
       "tones": "3 2",
       "meaning": "police",
       "exampleChinese": "叫警察！",
@@ -3871,7 +3871,7 @@
     {
       "level": 4,
       "hanzi": "景点",
-      "pinyin": "jǐngdiǎn",
+      "pinyin": "jǐng diǎn",
       "tones": "3 3",
       "meaning": "tourist attraction; scenic spot",
       "exampleChinese": "",
@@ -3881,7 +3881,7 @@
     {
       "level": 4,
       "hanzi": "经济",
-      "pinyin": "jīngjì",
+      "pinyin": "jīng jì",
       "tones": "1 4",
       "meaning": "economy; economic",
       "exampleChinese": "我姐姐在大学学经济学。",
@@ -3891,7 +3891,7 @@
     {
       "level": 4,
       "hanzi": "京剧",
-      "pinyin": "jīngjù",
+      "pinyin": "jīng jù",
       "tones": "1 4",
       "meaning": "Beijing Opera",
       "exampleChinese": "我爷爷是个京剧戏迷。",
@@ -3901,7 +3901,7 @@
     {
       "level": 4,
       "hanzi": "经历",
-      "pinyin": "jīnglì",
+      "pinyin": "jīng lì",
       "tones": "1 4",
       "meaning": "undergo; to experience",
       "exampleChinese": "他有许多不愉快的经历。",
@@ -3911,7 +3911,7 @@
     {
       "level": 4,
       "hanzi": "景区",
-      "pinyin": "jǐngqū",
+      "pinyin": "jǐng qū",
       "tones": "3 1",
       "meaning": "scenic area",
       "exampleChinese": "",
@@ -3921,7 +3921,7 @@
     {
       "level": 4,
       "hanzi": "竟然",
-      "pinyin": "jìngrán",
+      "pinyin": "jìng rán",
       "tones": "4 2",
       "meaning": "unexpectedly; to one's surprise; go so far as to",
       "exampleChinese": "我很惊讶你竟然那么天真。",
@@ -3931,7 +3931,7 @@
     {
       "level": 4,
       "hanzi": "景色",
-      "pinyin": "jǐngsè",
+      "pinyin": "jǐng sè",
       "tones": "3 4",
       "meaning": "scenery; landscape; scene",
       "exampleChinese": "从这儿看景色很美。",
@@ -3941,7 +3941,7 @@
     {
       "level": 4,
       "hanzi": "尽管",
-      "pinyin": "jǐnguǎn",
+      "pinyin": "jǐn guǎn",
       "tones": "3 3",
       "meaning": "despite; although; even though",
       "exampleChinese": "尽管提问。",
@@ -3951,7 +3951,7 @@
     {
       "level": 4,
       "hanzi": "经验",
-      "pinyin": "jīngyàn",
+      "pinyin": "jīng yàn",
       "tones": "1 4",
       "meaning": "experience",
       "exampleChinese": "实战经验比书本更重要。",
@@ -3961,7 +3961,7 @@
     {
       "level": 4,
       "hanzi": "竞争",
-      "pinyin": "jìngzhēng",
+      "pinyin": "jìng zhēng",
       "tones": "4 1",
       "meaning": "compete",
       "exampleChinese": "学好外语可以提高竞争力。",
@@ -3971,7 +3971,7 @@
     {
       "level": 4,
       "hanzi": "镜子",
-      "pinyin": "jìngzi",
+      "pinyin": "jìng zi",
       "tones": "4 5",
       "meaning": "mirror",
       "exampleChinese": "照镜子。",
@@ -3981,7 +3981,7 @@
     {
       "level": 4,
       "hanzi": "今后",
-      "pinyin": "jīnhòu",
+      "pinyin": "jīn hòu",
       "tones": "1 4",
       "meaning": "hereafter; henceforth; in the future",
       "exampleChinese": "我对自己发誓今后不会再那么做。",
@@ -3991,7 +3991,7 @@
     {
       "level": 4,
       "hanzi": "仅仅",
-      "pinyin": "jǐnjǐn",
+      "pinyin": "jǐn jǐn",
       "tones": "3 3",
       "meaning": "barely; only; merely",
       "exampleChinese": "我仅仅吃了口面包。",
@@ -4001,7 +4001,7 @@
     {
       "level": 4,
       "hanzi": "进入",
-      "pinyin": "jìnrù",
+      "pinyin": "jìn rù",
       "tones": "4 4",
       "meaning": "to enter; to join; to go into",
       "exampleChinese": "当我进入那个房间的时候，她正在弹钢琴。",
@@ -4011,7 +4011,7 @@
     {
       "level": 4,
       "hanzi": "进行",
-      "pinyin": "jìnxíng",
+      "pinyin": "jìn xíng",
       "tones": "4 2",
       "meaning": "carry on; carry out; undertake",
       "exampleChinese": "中国的国歌是《义勇军进行曲》。",
@@ -4021,7 +4021,7 @@
     {
       "level": 4,
       "hanzi": "紧张",
-      "pinyin": "jǐnzhāng",
+      "pinyin": "jǐn zhāng",
       "tones": "3 1",
       "meaning": "nervous; tension; strain",
       "exampleChinese": "第一次登台，我很紧张。",
@@ -4031,7 +4031,7 @@
     {
       "level": 4,
       "hanzi": "禁止",
-      "pinyin": "jìnzhǐ",
+      "pinyin": "jìn zhǐ",
       "tones": "4 3",
       "meaning": "to ban; prohibit",
       "exampleChinese": "禁止吸烟。",
@@ -4041,7 +4041,7 @@
     {
       "level": 4,
       "hanzi": "既然",
-      "pinyin": "jìrán",
+      "pinyin": "jì rán",
       "tones": "4 2",
       "meaning": "since; given that; now that",
       "exampleChinese": "既然母亲病了，我就待在家里没去上学。",
@@ -4051,7 +4051,7 @@
     {
       "level": 4,
       "hanzi": "及时",
-      "pinyin": "jíshí",
+      "pinyin": "jí shí",
       "tones": "2 2",
       "meaning": "timely; in time; promptly",
       "exampleChinese": "我估计我无法及时赶到。",
@@ -4061,7 +4061,7 @@
     {
       "level": 4,
       "hanzi": "即使",
-      "pinyin": "jíshǐ",
+      "pinyin": "jí shǐ",
       "tones": "2 3",
       "meaning": "even if; even though",
       "exampleChinese": "即使我知道答案，我也不会告诉你。",
@@ -4071,7 +4071,7 @@
     {
       "level": 4,
       "hanzi": "技术",
-      "pinyin": "jìshù",
+      "pinyin": "jì shù",
       "tones": "4 4",
       "meaning": "technology; technique; skill",
       "exampleChinese": "现代科学技术让我们的生活更加舒适。",
@@ -4081,7 +4081,7 @@
     {
       "level": 4,
       "hanzi": "究竟",
-      "pinyin": "jiūjìng",
+      "pinyin": "jiū jìng",
       "tones": "1 4",
       "meaning": "after all; when all is said and done; actually",
       "exampleChinese": "究竟谁要负责？",
@@ -4091,7 +4091,7 @@
     {
       "level": 4,
       "hanzi": "就是",
-      "pinyin": "jiùshì",
+      "pinyin": "jiù shì",
       "tones": "4 4",
       "meaning": "exactly; precisely; only",
       "exampleChinese": "就是这样的。",
@@ -4101,7 +4101,7 @@
     {
       "level": 4,
       "hanzi": "继续",
-      "pinyin": "jìxù",
+      "pinyin": "jì xù",
       "tones": "4 4",
       "meaning": "to continue; to go on; to proceed",
       "exampleChinese": "继续看。",
@@ -4111,7 +4111,7 @@
     {
       "level": 4,
       "hanzi": "记者",
-      "pinyin": "jìzhě",
+      "pinyin": "jì zhě",
       "tones": "4 3",
       "meaning": "reporter; journalist",
       "exampleChinese": "我是记者。",
@@ -4141,7 +4141,7 @@
     {
       "level": 4,
       "hanzi": "举办",
-      "pinyin": "jǔbàn",
+      "pinyin": "jǔ bàn",
       "tones": "3 4",
       "meaning": "to conduct; to hold",
       "exampleChinese": "他举办了一场舞会。",
@@ -4151,7 +4151,7 @@
     {
       "level": 4,
       "hanzi": "聚餐",
-      "pinyin": "jùcān",
+      "pinyin": "jù cān",
       "tones": "4 1",
       "meaning": "communal meal; formal dinner of club or group",
       "exampleChinese": "",
@@ -4161,7 +4161,7 @@
     {
       "level": 4,
       "hanzi": "聚会",
-      "pinyin": "jùhuì",
+      "pinyin": "jù huì",
       "tones": "4 4",
       "meaning": "hold a meeting; get together; a party",
       "exampleChinese": "开个聚会很好。",
@@ -4171,7 +4171,7 @@
     {
       "level": 4,
       "hanzi": "拒绝",
-      "pinyin": "jùjué",
+      "pinyin": "jù jué",
       "tones": "4 2",
       "meaning": "to refuse; to decline; to reject",
       "exampleChinese": "我必须拒绝。",
@@ -4181,7 +4181,7 @@
     {
       "level": 4,
       "hanzi": "距离",
-      "pinyin": "jùlí",
+      "pinyin": "jù lí",
       "tones": "4 2",
       "meaning": "distance; be apart; away from",
       "exampleChinese": "他们之间隔着很远的距离。",
@@ -4191,7 +4191,7 @@
     {
       "level": 4,
       "hanzi": "举例",
-      "pinyin": "jǔlì",
+      "pinyin": "jǔ lì",
       "tones": "3 4",
       "meaning": "to give an example",
       "exampleChinese": "写文章要先立论，再举例子。",
@@ -4201,7 +4201,7 @@
     {
       "level": 4,
       "hanzi": "举行",
-      "pinyin": "jǔxíng",
+      "pinyin": "jǔ xíng",
       "tones": "3 2",
       "meaning": "convene; to hold (a meeting, ceremony, etc.)",
       "exampleChinese": "明天举行典礼。",
@@ -4211,7 +4211,7 @@
     {
       "level": 4,
       "hanzi": "剧院",
-      "pinyin": "jùyuàn",
+      "pinyin": "jù yuàn",
       "tones": "4 4",
       "meaning": "theater",
       "exampleChinese": "在去剧院的路上，我看到了一起车祸。",
@@ -4221,7 +4221,7 @@
     {
       "level": 4,
       "hanzi": "开玩笑",
-      "pinyin": "kāi wánxiào",
+      "pinyin": "kāi wán xiào",
       "tones": "1 2 4",
       "meaning": "joke; play a joke; make fun of",
       "exampleChinese": "我开玩笑。",
@@ -4231,7 +4231,7 @@
     {
       "level": 4,
       "hanzi": "看法",
-      "pinyin": "kànfǎ",
+      "pinyin": "kàn fǎ",
       "tones": "4 3",
       "meaning": "point of view; opinion",
       "exampleChinese": "我不同意你的看法。",
@@ -4251,7 +4251,7 @@
     {
       "level": 4,
       "hanzi": "考虑",
-      "pinyin": "kǎolǜ",
+      "pinyin": "kǎo lǜ",
       "tones": "3 4",
       "meaning": "think over; consider",
       "exampleChinese": "我之后再考虑。",
@@ -4261,7 +4261,7 @@
     {
       "level": 4,
       "hanzi": "考生",
-      "pinyin": "kǎoshēng",
+      "pinyin": "kǎo shēng",
       "tones": "3 1",
       "meaning": "exam candidate; student whose name has been put forward for an exam",
       "exampleChinese": "考生都来了。",
@@ -4301,7 +4301,7 @@
     {
       "level": 4,
       "hanzi": "课程",
-      "pinyin": "kèchéng",
+      "pinyin": "kè chéng",
       "tones": "4 2",
       "meaning": "course; academic program",
       "exampleChinese": "课程下周开始。",
@@ -4311,7 +4311,7 @@
     {
       "level": 4,
       "hanzi": "科技",
-      "pinyin": "kējì",
+      "pinyin": "kē jì",
       "tones": "1 4",
       "meaning": "science and technology",
       "exampleChinese": "日本是世界高科技产业的领头人。",
@@ -4321,7 +4321,7 @@
     {
       "level": 4,
       "hanzi": "肯定",
-      "pinyin": "kěndìng",
+      "pinyin": "kěn dìng",
       "tones": "3 4",
       "meaning": "sure; definite; affirm",
       "exampleChinese": "你绝对肯定吗？",
@@ -4331,8 +4331,8 @@
     {
       "level": 4,
       "hanzi": "客气",
-      "pinyin": "kèqi",
-      "tones": "4 5",
+      "pinyin": "kè qì",
+      "tones": "4 4",
       "meaning": "polite; courteous; formal",
       "exampleChinese": "别客气，这是我应该做的。",
       "examplePinyin": "Bié kèqi, zhè shì wǒ yīnggāi zuò de.",
@@ -4341,8 +4341,8 @@
     {
       "level": 4,
       "hanzi": "咳嗽",
-      "pinyin": "késou",
-      "tones": "2 5",
+      "pinyin": "ké sòu",
+      "tones": "2 4",
       "meaning": "to cough",
       "exampleChinese": "我咳嗽。",
       "examplePinyin": "Wǒ késou.",
@@ -4351,7 +4351,7 @@
     {
       "level": 4,
       "hanzi": "课堂",
-      "pinyin": "kètáng",
+      "pinyin": "kè táng",
       "tones": "4 2",
       "meaning": "classroom; class session",
       "exampleChinese": "汤姆在课堂上睡着了。",
@@ -4361,7 +4361,7 @@
     {
       "level": 4,
       "hanzi": "客厅",
-      "pinyin": "kètīng",
+      "pinyin": "kè tīng",
       "tones": "4 1",
       "meaning": "living room; parlor",
       "exampleChinese": "汤姆正在客厅里等着。",
@@ -4371,7 +4371,7 @@
     {
       "level": 4,
       "hanzi": "可惜",
-      "pinyin": "kěxī",
+      "pinyin": "kě xī",
       "tones": "3 1",
       "meaning": "it's a pity; regrettable; too bad",
       "exampleChinese": "太可惜了！",
@@ -4381,7 +4381,7 @@
     {
       "level": 4,
       "hanzi": "科学",
-      "pinyin": "kēxué",
+      "pinyin": "kē xué",
       "tones": "1 2",
       "meaning": "science; scientific knowledge",
       "exampleChinese": "我不喜欢科学。",
@@ -4391,8 +4391,8 @@
     {
       "level": 4,
       "hanzi": "空",
-      "pinyin": "kòng",
-      "tones": "4",
+      "pinyin": "kōng",
+      "tones": "1",
       "meaning": "to empty",
       "exampleChinese": "我姐姐是空姐。",
       "examplePinyin": "Wǒ jiějie shì kōngjiě.",
@@ -4411,7 +4411,7 @@
     {
       "level": 4,
       "hanzi": "恐怕",
-      "pinyin": "kǒngpà",
+      "pinyin": "kǒng pà",
       "tones": "3 4",
       "meaning": "be afraid; to fear; I'm afraid that...",
       "exampleChinese": "恐怕不行。",
@@ -4421,7 +4421,7 @@
     {
       "level": 4,
       "hanzi": "空气",
-      "pinyin": "kōngqì",
+      "pinyin": "kōng qì",
       "tones": "1 4",
       "meaning": "air",
       "exampleChinese": "空气有点冷。",
@@ -4431,7 +4431,7 @@
     {
       "level": 4,
       "hanzi": "口语",
-      "pinyin": "kǒuyǔ",
+      "pinyin": "kǒu yǔ",
       "tones": "3 3",
       "meaning": "colloquial speech; spoken language; vernacular language",
       "exampleChinese": "他的汉语口语很好。",
@@ -4451,7 +4451,7 @@
     {
       "level": 4,
       "hanzi": "快餐",
-      "pinyin": "kuàicān",
+      "pinyin": "kuài cān",
       "tones": "4 1",
       "meaning": "fast food; snack; quick meal",
       "exampleChinese": "我受够吃快餐了。",
@@ -4461,7 +4461,7 @@
     {
       "level": 4,
       "hanzi": "快递",
-      "pinyin": "kuàidì",
+      "pinyin": "kuài dì",
       "tones": "4 4",
       "meaning": "express delivery",
       "exampleChinese": "快递员给我打了电话。",
@@ -4471,7 +4471,7 @@
     {
       "level": 4,
       "hanzi": "快速",
-      "pinyin": "kuàisù",
+      "pinyin": "kuài sù",
       "tones": "4 4",
       "meaning": "fast; high-speed; rapid",
       "exampleChinese": "我被他英语的快速进步惊呆了。",
@@ -4491,8 +4491,8 @@
     {
       "level": 4,
       "hanzi": "困难",
-      "pinyin": "kùnnan",
-      "tones": "4 5",
+      "pinyin": "kùn nán",
+      "tones": "4 2",
       "meaning": "difficulty; difficult; problem",
       "exampleChinese": "我呼吸困难。",
       "examplePinyin": "Wǒ hūxī kùnnan.",
@@ -4521,8 +4521,8 @@
     {
       "level": 4,
       "hanzi": "来不及",
-      "pinyin": "lái bu jí",
-      "tones": "2 5 2",
+      "pinyin": "lái bù jí",
+      "tones": "2 4 2",
       "meaning": "there's not enough time (to do something); it's too late",
       "exampleChinese": "时间快来不及了。",
       "examplePinyin": "Shíjiān kuài lái bu jí le.",
@@ -4541,7 +4541,7 @@
     {
       "level": 4,
       "hanzi": "垃圾",
-      "pinyin": "lājī",
+      "pinyin": "lā jī",
       "tones": "1 1",
       "meaning": "trash; refuse; garbage",
       "exampleChinese": "别在这儿扔垃圾。",
@@ -4561,7 +4561,7 @@
     {
       "level": 4,
       "hanzi": "浪费",
-      "pinyin": "làngfèi",
+      "pinyin": "làng fèi",
       "tones": "4 4",
       "meaning": "to waste; squander",
       "exampleChinese": "这是浪费时间。",
@@ -4571,7 +4571,7 @@
     {
       "level": 4,
       "hanzi": "浪漫",
-      "pinyin": "làngmàn",
+      "pinyin": "làng màn",
       "tones": "4 4",
       "meaning": "romantic",
       "exampleChinese": "汤姆非常的浪漫。",
@@ -4581,7 +4581,7 @@
     {
       "level": 4,
       "hanzi": "老虎",
-      "pinyin": "lǎohǔ",
+      "pinyin": "lǎo hǔ",
       "tones": "3 3",
       "meaning": "tiger",
       "exampleChinese": "这不是老虎。",
@@ -4591,7 +4591,7 @@
     {
       "level": 4,
       "hanzi": "老家",
-      "pinyin": "lǎojiā",
+      "pinyin": "lǎo jiā",
       "tones": "3 1",
       "meaning": "native place; place of origin; home state or region",
       "exampleChinese": "他住得离老家很远。",
@@ -4601,7 +4601,7 @@
     {
       "level": 4,
       "hanzi": "老年",
-      "pinyin": "lǎonián",
+      "pinyin": "lǎo nián",
       "tones": "3 2",
       "meaning": "elderly; old age; autumn of one's years",
       "exampleChinese": "我奶奶得了老年痴呆症，常常忘事。",
@@ -4611,8 +4611,8 @@
     {
       "level": 4,
       "hanzi": "老是",
-      "pinyin": "lǎoshi",
-      "tones": "3 5",
+      "pinyin": "lǎo shì",
+      "tones": "3 4",
       "meaning": "always",
       "exampleChinese": "他老是把我和我姐姐搞错。",
       "examplePinyin": "Tā lǎoshi bǎ wǒ hé wǒ jiějie gǎocuò.",
@@ -4621,7 +4621,7 @@
     {
       "level": 4,
       "hanzi": "冷静",
-      "pinyin": "lěngjìng",
+      "pinyin": "lěng jìng",
       "tones": "3 4",
       "meaning": "calm; cool-headed; sober",
       "exampleChinese": "冷静点。",
@@ -4661,8 +4661,8 @@
     {
       "level": 4,
       "hanzi": "量",
-      "pinyin": "liáng",
-      "tones": "2",
+      "pinyin": "liàng",
+      "tones": "4",
       "meaning": "to measure",
       "exampleChinese": "吃药要定时定量。",
       "examplePinyin": "Chī yào yào dìngshí dìngliàng.",
@@ -4691,7 +4691,7 @@
     {
       "level": 4,
       "hanzi": "联系",
-      "pinyin": "liánxì",
+      "pinyin": "lián xì",
       "tones": "2 4",
       "meaning": "integrate; link; connection",
       "exampleChinese": "联系我。",
@@ -4711,7 +4711,7 @@
     {
       "level": 4,
       "hanzi": "理发",
-      "pinyin": "lǐfà",
+      "pinyin": "lǐ fà",
       "tones": "3 4",
       "meaning": "a barber, hairdressing; haircut",
       "exampleChinese": "你该理发了。",
@@ -4721,8 +4721,8 @@
     {
       "level": 4,
       "hanzi": "厉害",
-      "pinyin": "lìhai",
-      "tones": "4 5",
+      "pinyin": "lì hài",
+      "tones": "4 4",
       "meaning": "terrible; formidable; fierce",
       "exampleChinese": "我烧得很厉害。",
       "examplePinyin": "Wǒ shāo de hěn lìhai.",
@@ -4731,7 +4731,7 @@
     {
       "level": 4,
       "hanzi": "理解",
-      "pinyin": "lǐjiě",
+      "pinyin": "lǐ jiě",
       "tones": "3 3",
       "meaning": "comprehend; understand",
       "exampleChinese": "没人理解我。",
@@ -4741,7 +4741,7 @@
     {
       "level": 4,
       "hanzi": "礼貌",
-      "pinyin": "lǐmào",
+      "pinyin": "lǐ mào",
       "tones": "3 4",
       "meaning": "courtesy; politeness; manners",
       "exampleChinese": "用手指点别人不礼貌。",
@@ -4761,7 +4761,7 @@
     {
       "level": 4,
       "hanzi": "零花钱",
-      "pinyin": "línghuāqián",
+      "pinyin": "líng huā qián",
       "tones": "2 1 2",
       "meaning": "pocket money; allowance",
       "exampleChinese": "",
@@ -4771,7 +4771,7 @@
     {
       "level": 4,
       "hanzi": "零钱",
-      "pinyin": "língqián",
+      "pinyin": "líng qián",
       "tones": "2 2",
       "meaning": "small change (of money)",
       "exampleChinese": "有零钱吗？",
@@ -4781,7 +4781,7 @@
     {
       "level": 4,
       "hanzi": "零食",
-      "pinyin": "língshí",
+      "pinyin": "líng shí",
       "tones": "2 2",
       "meaning": "snack; nibbles",
       "exampleChinese": "帮我买点零食吧。",
@@ -4791,7 +4791,7 @@
     {
       "level": 4,
       "hanzi": "另外",
-      "pinyin": "lìngwài",
+      "pinyin": "lìng wài",
       "tones": "4 4",
       "meaning": "another; in addition; besides",
       "exampleChinese": "那是我在这里的另外一个理由。",
@@ -4801,7 +4801,7 @@
     {
       "level": 4,
       "hanzi": "零下",
-      "pinyin": "língxià",
+      "pinyin": "líng xià",
       "tones": "2 4",
       "meaning": "below zero (esp. temperature)",
       "exampleChinese": "今天零下五度。",
@@ -4811,8 +4811,8 @@
     {
       "level": 4,
       "hanzi": "力气",
-      "pinyin": "lìqi",
-      "tones": "4 5",
+      "pinyin": "lì qì",
+      "tones": "4 4",
       "meaning": "physical strength; effort",
       "exampleChinese": "我没力气了。",
       "examplePinyin": "Wǒ méi lìqi le.",
@@ -4821,7 +4821,7 @@
     {
       "level": 4,
       "hanzi": "例如",
-      "pinyin": "lìrú",
+      "pinyin": "lì rú",
       "tones": "4 2",
       "meaning": "for example; for instance",
       "exampleChinese": "很多地方有卖的，例如这里。",
@@ -4851,7 +4851,7 @@
     {
       "level": 4,
       "hanzi": "流利",
-      "pinyin": "liúlì",
+      "pinyin": "liú lì",
       "tones": "2 4",
       "meaning": "fluent",
       "exampleChinese": "他说法语说得很流利。",
@@ -4861,8 +4861,8 @@
     {
       "level": 4,
       "hanzi": "留下",
-      "pinyin": "liúxia",
-      "tones": "2 5",
+      "pinyin": "liú xià",
+      "tones": "2 4",
       "meaning": "to leave behind; to stay behind; to remain",
       "exampleChinese": "我不能留下。",
       "examplePinyin": "Wǒ bùnéng liúxia.",
@@ -4871,7 +4871,7 @@
     {
       "level": 4,
       "hanzi": "流行",
-      "pinyin": "liúxíng",
+      "pinyin": "liú xíng",
       "tones": "2 2",
       "meaning": "spread; prevalent; be popular",
       "exampleChinese": "红色不流行了。",
@@ -4881,7 +4881,7 @@
     {
       "level": 4,
       "hanzi": "理想",
-      "pinyin": "lǐxiǎng",
+      "pinyin": "lǐ xiǎng",
       "tones": "3 3",
       "meaning": "ideal",
       "exampleChinese": "他被证实是个理想丈夫。",
@@ -4891,7 +4891,7 @@
     {
       "level": 4,
       "hanzi": "例子",
-      "pinyin": "lìzi",
+      "pinyin": "lì zi",
       "tones": "4 5",
       "meaning": "case; (for) instance; example",
       "exampleChinese": "给我个例子。",
@@ -4911,7 +4911,7 @@
     {
       "level": 4,
       "hanzi": "旅馆",
-      "pinyin": "lǚguǎn",
+      "pinyin": "lǚ guǎn",
       "tones": "3 3",
       "meaning": "hotel",
       "exampleChinese": "旅馆在哪里？",
@@ -4921,7 +4921,7 @@
     {
       "level": 4,
       "hanzi": "路过",
-      "pinyin": "lùguò",
+      "pinyin": "lù guò",
       "tones": "4 4",
       "meaning": "to pass by or through",
       "exampleChinese": "路过的人都会驻足一观。",
@@ -4931,7 +4931,7 @@
     {
       "level": 4,
       "hanzi": "旅客",
-      "pinyin": "lǚkè",
+      "pinyin": "lǚ kè",
       "tones": "3 4",
       "meaning": "traveler; tourist",
       "exampleChinese": "机场正在寻呼一位姓王的旅客。",
@@ -4951,7 +4951,7 @@
     {
       "level": 4,
       "hanzi": "律师",
-      "pinyin": "lǜshī",
+      "pinyin": "lǜ shī",
       "tones": "4 1",
       "meaning": "lawyer",
       "exampleChinese": "我是你的律师。",
@@ -4961,7 +4961,7 @@
     {
       "level": 4,
       "hanzi": "旅行",
-      "pinyin": "lǚxíng",
+      "pinyin": "lǚ xíng",
       "tones": "3 2",
       "meaning": "travel",
       "exampleChinese": "我想去义大利旅行。",
@@ -4971,8 +4971,8 @@
     {
       "level": 4,
       "hanzi": "麻烦",
-      "pinyin": "máfan",
-      "tones": "2 5",
+      "pinyin": "má fán",
+      "tones": "2 2",
       "meaning": "trouble (someone); troubling; bothersome",
       "exampleChinese": "他有麻烦。",
       "examplePinyin": "Tā yǒu máfan.",
@@ -4991,7 +4991,7 @@
     {
       "level": 4,
       "hanzi": "馒头",
-      "pinyin": "mántou",
+      "pinyin": "mán tou",
       "tones": "2 5",
       "meaning": "steamed bun",
       "exampleChinese": "我早上吃馒头。",
@@ -5001,7 +5001,7 @@
     {
       "level": 4,
       "hanzi": "毛巾",
-      "pinyin": "máojīn",
+      "pinyin": "máo jīn",
       "tones": "2 1",
       "meaning": "towel; washcloth",
       "exampleChinese": "我再拿块毛巾过来。",
@@ -5011,7 +5011,7 @@
     {
       "level": 4,
       "hanzi": "毛衣",
-      "pinyin": "máoyī",
+      "pinyin": "máo yī",
       "tones": "2 1",
       "meaning": "(wool) sweater",
       "exampleChinese": "她给他一件毛衣。",
@@ -5021,7 +5021,7 @@
     {
       "level": 4,
       "hanzi": "帽子",
-      "pinyin": "màozi",
+      "pinyin": "mào zi",
       "tones": "4 5",
       "meaning": "hat; cap",
       "exampleChinese": "戴上你的帽子。",
@@ -5041,7 +5041,7 @@
     {
       "level": 4,
       "hanzi": "美好",
-      "pinyin": "měihǎo",
+      "pinyin": "měi hǎo",
       "tones": "3 3",
       "meaning": "beautiful; fine",
       "exampleChinese": "世界真美好。",
@@ -5051,7 +5051,7 @@
     {
       "level": 4,
       "hanzi": "美景",
-      "pinyin": "měijǐng",
+      "pinyin": "měi jǐng",
       "tones": "3 3",
       "meaning": "beautiful scenery",
       "exampleChinese": "",
@@ -5061,7 +5061,7 @@
     {
       "level": 4,
       "hanzi": "美丽",
-      "pinyin": "měilì",
+      "pinyin": "měi lì",
       "tones": "3 4",
       "meaning": "beautiful",
       "exampleChinese": "生活是美丽的。",
@@ -5071,7 +5071,7 @@
     {
       "level": 4,
       "hanzi": "美食",
-      "pinyin": "měishí",
+      "pinyin": "měi shí",
       "tones": "3 2",
       "meaning": "culinary delicacy; fine food; gourmet food",
       "exampleChinese": "我爱吃美食。",
@@ -5091,7 +5091,7 @@
     {
       "level": 4,
       "hanzi": "梦想",
-      "pinyin": "mèngxiǎng",
+      "pinyin": "mèng xiǎng",
       "tones": "4 3",
       "meaning": "(fig.) to dream of; dream",
       "exampleChinese": "别放弃梦想。",
@@ -5111,7 +5111,7 @@
     {
       "level": 4,
       "hanzi": "面对",
-      "pinyin": "miànduì",
+      "pinyin": "miàn duì",
       "tones": "4 4",
       "meaning": "to face; to confront",
       "exampleChinese": "试着用积极的态度去面对任何事情。",
@@ -5121,7 +5121,7 @@
     {
       "level": 4,
       "hanzi": "面试",
-      "pinyin": "miànshì",
+      "pinyin": "miàn shì",
       "tones": "4 4",
       "meaning": "to be interviewed (as a candidate); interview",
       "exampleChinese": "面试最好穿素色的衣服。",
@@ -5141,7 +5141,7 @@
     {
       "level": 4,
       "hanzi": "密码",
-      "pinyin": "mìmǎ",
+      "pinyin": "mì mǎ",
       "tones": "4 3",
       "meaning": "password; secret code",
       "exampleChinese": "我们毫不费力地想出了密码。",
@@ -5151,7 +5151,7 @@
     {
       "level": 4,
       "hanzi": "民族",
-      "pinyin": "mínzú",
+      "pinyin": "mín zú",
       "tones": "2 2",
       "meaning": "nationality; ethnic group",
       "exampleChinese": "她从小学民族舞。",
@@ -5171,7 +5171,7 @@
     {
       "level": 4,
       "hanzi": "目标",
-      "pinyin": "mùbiāo",
+      "pinyin": "mù biāo",
       "tones": "4 1",
       "meaning": "target; goal; objective",
       "exampleChinese": "她达到了目标。",
@@ -5181,7 +5181,7 @@
     {
       "level": 4,
       "hanzi": "目的",
-      "pinyin": "mùdì",
+      "pinyin": "mù dì",
       "tones": "4 4",
       "meaning": "purpose; aim; goal",
       "exampleChinese": "这是我的目的。",
@@ -5191,7 +5191,7 @@
     {
       "level": 4,
       "hanzi": "目的地",
-      "pinyin": "mùdìdì",
+      "pinyin": "mù dì dì",
       "tones": "4 4 4",
       "meaning": "destination (location)",
       "exampleChinese": "他在街上漫无目的地走着。",
@@ -5201,7 +5201,7 @@
     {
       "level": 4,
       "hanzi": "母女",
-      "pinyin": "mǔnǚ",
+      "pinyin": "mǔ nǚ",
       "tones": "3 3",
       "meaning": "mother and daughter; mother-daughter",
       "exampleChinese": "",
@@ -5211,7 +5211,7 @@
     {
       "level": 4,
       "hanzi": "目前",
-      "pinyin": "mùqián",
+      "pinyin": "mù qián",
       "tones": "4 2",
       "meaning": "at the present time; currently",
       "exampleChinese": "目前我问题很多。",
@@ -5221,8 +5221,8 @@
     {
       "level": 4,
       "hanzi": "母亲",
-      "pinyin": "mǔqin",
-      "tones": "3 5",
+      "pinyin": "mǔ qīn",
+      "tones": "3 1",
       "meaning": "mother",
       "exampleChinese": "这是我母亲。",
       "examplePinyin": "Zhè shì wǒ mǔqin.",
@@ -5231,8 +5231,8 @@
     {
       "level": 4,
       "hanzi": "母子",
-      "pinyin": "mǔzǐ",
-      "tones": "3 3",
+      "pinyin": "mǔ zi",
+      "tones": "3 5",
       "meaning": "mother and child; parent and subsidiary (companies); principal and interest",
       "exampleChinese": "",
       "examplePinyin": "",
@@ -5241,7 +5241,7 @@
     {
       "level": 4,
       "hanzi": "耐心",
-      "pinyin": "nàixīn",
+      "pinyin": "nài xīn",
       "tones": "4 1",
       "meaning": "to be patient",
       "exampleChinese": "耐心等着。",
@@ -5251,7 +5251,7 @@
     {
       "level": 4,
       "hanzi": "南部",
-      "pinyin": "nánbù",
+      "pinyin": "nán bù",
       "tones": "2 4",
       "meaning": "southern part",
       "exampleChinese": "他们是从法国南部来的。",
@@ -5261,7 +5261,7 @@
     {
       "level": 4,
       "hanzi": "难道",
-      "pinyin": "nándào",
+      "pinyin": "nán dào",
       "tones": "2 4",
       "meaning": "could it be that ...?; don't tell me ...",
       "exampleChinese": "难道你不想念什么吗？",
@@ -5271,7 +5271,7 @@
     {
       "level": 4,
       "hanzi": "男士",
-      "pinyin": "nánshì",
+      "pinyin": "nán shì",
       "tones": "2 4",
       "meaning": "man; gentleman",
       "exampleChinese": "",
@@ -5281,7 +5281,7 @@
     {
       "level": 4,
       "hanzi": "难受",
-      "pinyin": "nánshòu",
+      "pinyin": "nán shòu",
       "tones": "2 4",
       "meaning": "feel unwell; to suffer pain",
       "exampleChinese": "我难受三周了。",
@@ -5291,7 +5291,7 @@
     {
       "level": 4,
       "hanzi": "难忘",
-      "pinyin": "nánwàng",
+      "pinyin": "nán wàng",
       "tones": "2 4",
       "meaning": "unforgettable",
       "exampleChinese": "一场令人难忘的事件发生了。",
@@ -5301,7 +5301,7 @@
     {
       "level": 4,
       "hanzi": "男性",
-      "pinyin": "nánxìng",
+      "pinyin": "nán xìng",
       "tones": "2 4",
       "meaning": "the male sex; a male",
       "exampleChinese": "有些人说日本是个男性统治的社会。",
@@ -5321,7 +5321,7 @@
     {
       "level": 4,
       "hanzi": "内容",
-      "pinyin": "nèiróng",
+      "pinyin": "nèi róng",
       "tones": "4 2",
       "meaning": "content; substance; details",
       "exampleChinese": "我刚才说的内容，你想补充么？",
@@ -5331,7 +5331,7 @@
     {
       "level": 4,
       "hanzi": "内心",
-      "pinyin": "nèixīn",
+      "pinyin": "nèi xīn",
       "tones": "4 1",
       "meaning": "heart; innermost being; (math.) incenter",
       "exampleChinese": "他的内心世界很丰富。",
@@ -5341,7 +5341,7 @@
     {
       "level": 4,
       "hanzi": "能否",
-      "pinyin": "néngfǒu",
+      "pinyin": "néng fǒu",
       "tones": "2 3",
       "meaning": "whether or not; can it or can't it; is it possible?",
       "exampleChinese": "能否请您给我看一下您的护照？",
@@ -5351,7 +5351,7 @@
     {
       "level": 4,
       "hanzi": "能够",
-      "pinyin": "nénggòu",
+      "pinyin": "néng gòu",
       "tones": "2 4",
       "meaning": "to be capable of; to be able to; can",
       "exampleChinese": "她不能够见他。",
@@ -5361,7 +5361,7 @@
     {
       "level": 4,
       "hanzi": "能力",
-      "pinyin": "nénglì",
+      "pinyin": "néng lì",
       "tones": "2 4",
       "meaning": "capability; capable; ability",
       "exampleChinese": "你有能力去做这个吗？",
@@ -5371,7 +5371,7 @@
     {
       "level": 4,
       "hanzi": "年底",
-      "pinyin": "niándǐ",
+      "pinyin": "nián dǐ",
       "tones": "2 3",
       "meaning": "the end of the year; year-end",
       "exampleChinese": "年底大家都忙得不可开交。",
@@ -5381,7 +5381,7 @@
     {
       "level": 4,
       "hanzi": "年龄",
-      "pinyin": "niánlíng",
+      "pinyin": "nián líng",
       "tones": "2 2",
       "meaning": "(a person's) age",
       "exampleChinese": "你能猜到我的年龄吗？",
@@ -5401,7 +5401,7 @@
     {
       "level": 4,
       "hanzi": "农村",
-      "pinyin": "nóngcūn",
+      "pinyin": "nóng cūn",
       "tones": "2 1",
       "meaning": "rural area; village",
       "exampleChinese": "我大伯住在农村。",
@@ -5411,7 +5411,7 @@
     {
       "level": 4,
       "hanzi": "暖和",
-      "pinyin": "nuǎnhuo",
+      "pinyin": "nuǎn huo",
       "tones": "3 5",
       "meaning": "warm; nice and warm",
       "exampleChinese": "去年冬天很暖和。",
@@ -5421,7 +5421,7 @@
     {
       "level": 4,
       "hanzi": "女性",
-      "pinyin": "nǚxìng",
+      "pinyin": "nǚ xìng",
       "tones": "3 4",
       "meaning": "woman; the female sex",
       "exampleChinese": "你是位了不起的女性。",
@@ -5431,7 +5431,7 @@
     {
       "level": 4,
       "hanzi": "偶尔",
-      "pinyin": "ǒu'ěr",
+      "pinyin": "ǒu ěr",
       "tones": "3 3",
       "meaning": "occasionally; once in a while; sometimes",
       "exampleChinese": "它偶尔会发生。",
@@ -5481,7 +5481,7 @@
     {
       "level": 4,
       "hanzi": "排球",
-      "pinyin": "páiqiú",
+      "pinyin": "pái qiú",
       "tones": "2 2",
       "meaning": "volleyball",
       "exampleChinese": "我常打排球。",
@@ -5491,7 +5491,7 @@
     {
       "level": 4,
       "hanzi": "牌子",
-      "pinyin": "páizi",
+      "pinyin": "pái zi",
       "tones": "2 5",
       "meaning": "sign; trademark; brand",
       "exampleChinese": "",
@@ -5501,7 +5501,7 @@
     {
       "level": 4,
       "hanzi": "判断",
-      "pinyin": "pànduàn",
+      "pinyin": "pàn duàn",
       "tones": "4 4",
       "meaning": "to judge; judgment; to decide",
       "exampleChinese": "我一直都相信你的判断。",
@@ -5541,7 +5541,7 @@
     {
       "level": 4,
       "hanzi": "皮肤",
-      "pinyin": "pífū",
+      "pinyin": "pí fū",
       "tones": "2 1",
       "meaning": "skin",
       "exampleChinese": "她的皮肤白得像雪。",
@@ -5551,7 +5551,7 @@
     {
       "level": 4,
       "hanzi": "平常",
-      "pinyin": "píngcháng",
+      "pinyin": "píng cháng",
       "tones": "2 2",
       "meaning": "ordinary; common; usually",
       "exampleChinese": "我比平常晚到。",
@@ -5561,7 +5561,7 @@
     {
       "level": 4,
       "hanzi": "乒乓球",
-      "pinyin": "pīngpāngqiú",
+      "pinyin": "pīng pāng qiú",
       "tones": "1 1 2",
       "meaning": "ping pong; table tennis",
       "exampleChinese": "下课以后我们去打乒乓球吧。",
@@ -5571,7 +5571,7 @@
     {
       "level": 4,
       "hanzi": "批评",
-      "pinyin": "pīpíng",
+      "pinyin": "pī píng",
       "tones": "1 2",
       "meaning": "criticize",
       "exampleChinese": "你总是批评我！",
@@ -5581,8 +5581,8 @@
     {
       "level": 4,
       "hanzi": "脾气",
-      "pinyin": "píqi",
-      "tones": "2 5",
+      "pinyin": "pí qì",
+      "tones": "2 4",
       "meaning": "temperament; disposition; temper",
       "exampleChinese": "她脾气有点坏。",
       "examplePinyin": "Tā píqi yǒudiǎn huài.",
@@ -5591,7 +5591,7 @@
     {
       "level": 4,
       "hanzi": "皮鞋",
-      "pinyin": "píxié",
+      "pinyin": "pí xié",
       "tones": "2 2",
       "meaning": "leather shoes",
       "exampleChinese": "我要他擦亮我的皮鞋。",
@@ -5611,7 +5611,7 @@
     {
       "level": 4,
       "hanzi": "普遍",
-      "pinyin": "pǔbiàn",
+      "pinyin": "pǔ biàn",
       "tones": "3 4",
       "meaning": "common; universal; general",
       "exampleChinese": "学术造假比你想象的普遍。",
@@ -5621,8 +5621,8 @@
     {
       "level": 4,
       "hanzi": "葡萄",
-      "pinyin": "pútao",
-      "tones": "2 5",
+      "pinyin": "pú táo",
+      "tones": "2 2",
       "meaning": "grape",
       "exampleChinese": "我喜欢葡萄酒。",
       "examplePinyin": "Wǒ xǐhuan pútaojiǔ.",
@@ -5631,8 +5631,8 @@
     {
       "level": 4,
       "hanzi": "葡萄酒",
-      "pinyin": "pútaojiǔ",
-      "tones": "2 5 3",
+      "pinyin": "pú táo jiǔ",
+      "tones": "2 2 3",
       "meaning": "(grape) wine",
       "exampleChinese": "我喜欢葡萄酒。",
       "examplePinyin": "Wǒ xǐhuan pútaojiǔ.",
@@ -5641,7 +5641,7 @@
     {
       "level": 4,
       "hanzi": "普通",
-      "pinyin": "pǔtōng",
+      "pinyin": "pǔ tōng",
       "tones": "3 1",
       "meaning": "common; ordinary; general",
       "exampleChinese": "那个名字很普通吗？",
@@ -5651,7 +5651,7 @@
     {
       "level": 4,
       "hanzi": "普通话",
-      "pinyin": "pǔtōnghuà",
+      "pinyin": "pǔ tōng huà",
       "tones": "3 1 4",
       "meaning": "Mandarin (common language)",
       "exampleChinese": "他说一口纯正的普通话。",
@@ -5681,7 +5681,7 @@
     {
       "level": 4,
       "hanzi": "前方",
-      "pinyin": "qiánfāng",
+      "pinyin": "qián fāng",
       "tones": "2 1",
       "meaning": "ahead; the front",
       "exampleChinese": "前方施工，车辆缓行。",
@@ -5701,7 +5701,7 @@
     {
       "level": 4,
       "hanzi": "前后",
-      "pinyin": "qiánhòu",
+      "pinyin": "qián hòu",
       "tones": "2 4",
       "meaning": "around; from beginning to end; all around",
       "exampleChinese": "他说的话前后互相矛盾。",
@@ -5711,7 +5711,7 @@
     {
       "level": 4,
       "hanzi": "千克",
-      "pinyin": "qiānkè",
+      "pinyin": "qiān kè",
       "tones": "1 4",
       "meaning": "kilogram",
       "exampleChinese": "",
@@ -5721,7 +5721,7 @@
     {
       "level": 4,
       "hanzi": "千万",
-      "pinyin": "qiānwàn",
+      "pinyin": "qiān wàn",
       "tones": "1 4",
       "meaning": "ten million; be sure to; must",
       "exampleChinese": "千万别误会我的意思。",
@@ -5731,7 +5731,7 @@
     {
       "level": 4,
       "hanzi": "签证",
-      "pinyin": "qiānzhèng",
+      "pinyin": "qiān zhèng",
       "tones": "1 4",
       "meaning": "visa",
       "exampleChinese": "我申请了签证。",
@@ -5771,7 +5771,7 @@
     {
       "level": 4,
       "hanzi": "巧克力",
-      "pinyin": "qiǎokèlì",
+      "pinyin": "qiǎo kè lì",
       "tones": "3 4 4",
       "meaning": "chocolate",
       "exampleChinese": "谁要热巧克力？",
@@ -5781,7 +5781,7 @@
     {
       "level": 4,
       "hanzi": "其次",
-      "pinyin": "qícì",
+      "pinyin": "qí cì",
       "tones": "2 4",
       "meaning": "next; secondly",
       "exampleChinese": "他总是先想别人，其次才想到自己。",
@@ -5791,7 +5791,7 @@
     {
       "level": 4,
       "hanzi": "起到",
-      "pinyin": "qǐdào",
+      "pinyin": "qǐ dào",
       "tones": "3 4",
       "meaning": "(in an expression of the form 起到 + … + 作用) to have (a (motivating etc) effect); to play (a (stabilizing etc…",
       "exampleChinese": "他的忠告没起到太大的作用。",
@@ -5801,7 +5801,7 @@
     {
       "level": 4,
       "hanzi": "气候",
-      "pinyin": "qìhòu",
+      "pinyin": "qì hòu",
       "tones": "4 4",
       "meaning": "climate; atmosphere; weather",
       "exampleChinese": "我对这气候习惯了。",
@@ -5811,7 +5811,7 @@
     {
       "level": 4,
       "hanzi": "期末",
-      "pinyin": "qīmò",
+      "pinyin": "qī mò",
       "tones": "1 4",
       "meaning": "the end of a term or semester (in school)",
       "exampleChinese": "",
@@ -5841,7 +5841,7 @@
     {
       "level": 4,
       "hanzi": "情况",
-      "pinyin": "qíngkuàng",
+      "pinyin": "qíng kuàng",
       "tones": "2 4",
       "meaning": "circumstance; state of affairs; situation",
       "exampleChinese": "这要看情况。",
@@ -5851,7 +5851,7 @@
     {
       "level": 4,
       "hanzi": "青年",
-      "pinyin": "qīngnián",
+      "pinyin": "qīng nián",
       "tones": "1 2",
       "meaning": "youth; youthful years; young person",
       "exampleChinese": "附近有没有青年旅舍？",
@@ -5861,7 +5861,7 @@
     {
       "level": 4,
       "hanzi": "轻松",
-      "pinyin": "qīngsōng",
+      "pinyin": "qīng sōng",
       "tones": "1 1",
       "meaning": "relaxed; gentle; easygoing",
       "exampleChinese": "我感觉轻松了。",
@@ -5871,7 +5871,7 @@
     {
       "level": 4,
       "hanzi": "庆祝",
-      "pinyin": "qìngzhù",
+      "pinyin": "qìng zhù",
       "tones": "4 4",
       "meaning": "to celebrate",
       "exampleChinese": "你是怎样庆祝生日的？",
@@ -5881,8 +5881,8 @@
     {
       "level": 4,
       "hanzi": "亲戚",
-      "pinyin": "qīnqi",
-      "tones": "1 5",
+      "pinyin": "qīn qī",
+      "tones": "1 1",
       "meaning": "a relative (i.e. family relation)",
       "exampleChinese": "她没有任何亲戚朋友照顾她。",
       "examplePinyin": "Tā méiyǒu rènhé qīnqi péngyou zhàogu tā.",
@@ -5891,7 +5891,7 @@
     {
       "level": 4,
       "hanzi": "汽水",
-      "pinyin": "qìshuǐ",
+      "pinyin": "qì shuǐ",
       "tones": "4 3",
       "meaning": "soda pop; carbonated soft drink",
       "exampleChinese": "天很热，我想喝汽水。",
@@ -5901,7 +5901,7 @@
     {
       "level": 4,
       "hanzi": "球队",
-      "pinyin": "qiúduì",
+      "pinyin": "qiú duì",
       "tones": "2 4",
       "meaning": "sports team (basketball, soccer, football etc)",
       "exampleChinese": "一个足球队由十一个球员组成。",
@@ -5911,7 +5911,7 @@
     {
       "level": 4,
       "hanzi": "球迷",
-      "pinyin": "qiúmí",
+      "pinyin": "qiú mí",
       "tones": "2 2",
       "meaning": "fan (ball sports)",
       "exampleChinese": "球迷们高兴得发狂。",
@@ -5921,7 +5921,7 @@
     {
       "level": 4,
       "hanzi": "气温",
-      "pinyin": "qìwēn",
+      "pinyin": "qì wēn",
       "tones": "4 1",
       "meaning": "air temperature",
       "exampleChinese": "气温降低了。",
@@ -5931,7 +5931,7 @@
     {
       "level": 4,
       "hanzi": "其中",
-      "pinyin": "qízhōng",
+      "pinyin": "qí zhōng",
       "tones": "2 1",
       "meaning": "among; in; included among these",
       "exampleChinese": "其中一个学生今天没来。",
@@ -5941,7 +5941,7 @@
     {
       "level": 4,
       "hanzi": "期中",
-      "pinyin": "qīzhōng",
+      "pinyin": "qī zhōng",
       "tones": "1 1",
       "meaning": "interim; midterm",
       "exampleChinese": "下星期有期中考。",
@@ -5981,7 +5981,7 @@
     {
       "level": 4,
       "hanzi": "全部",
-      "pinyin": "quánbù",
+      "pinyin": "quán bù",
       "tones": "2 4",
       "meaning": "whole; entire; complete",
       "exampleChinese": "这就是全部吗？",
@@ -5991,7 +5991,7 @@
     {
       "level": 4,
       "hanzi": "全都",
-      "pinyin": "quándōu",
+      "pinyin": "quán dōu",
       "tones": "2 1",
       "meaning": "all; without exception",
       "exampleChinese": "您全都有。",
@@ -6001,7 +6001,7 @@
     {
       "level": 4,
       "hanzi": "全球",
-      "pinyin": "quánqiú",
+      "pinyin": "quán qiú",
       "tones": "2 2",
       "meaning": "the whole world; worldwide; global",
       "exampleChinese": "放眼全球，立足本土。",
@@ -6011,7 +6011,7 @@
     {
       "level": 4,
       "hanzi": "全身",
-      "pinyin": "quánshēn",
+      "pinyin": "quán shēn",
       "tones": "2 1",
       "meaning": "the whole body; (typography) em",
       "exampleChinese": "她全身都疼。",
@@ -6021,7 +6021,7 @@
     {
       "level": 4,
       "hanzi": "区别",
-      "pinyin": "qūbié",
+      "pinyin": "qū bié",
       "tones": "1 2",
       "meaning": "difference; distinguish",
       "exampleChinese": "您很容易就能看出区别。",
@@ -6031,7 +6031,7 @@
     {
       "level": 4,
       "hanzi": "取得",
-      "pinyin": "qǔdé",
+      "pinyin": "qǔ dé",
       "tones": "3 2",
       "meaning": "to acquire; to get; to obtain",
       "exampleChinese": "我还没有取得那么大的进展。",
@@ -6061,7 +6061,7 @@
     {
       "level": 4,
       "hanzi": "缺点",
-      "pinyin": "quēdiǎn",
+      "pinyin": "quē diǎn",
       "tones": "1 3",
       "meaning": "weak point; defect; fault",
       "exampleChinese": "电视的确有一些缺点。",
@@ -6071,7 +6071,7 @@
     {
       "level": 4,
       "hanzi": "缺少",
-      "pinyin": "quēshǎo",
+      "pinyin": "quē shǎo",
       "tones": "1 3",
       "meaning": "to lack; be short of; be deficient in",
       "exampleChinese": "水是生命所不可缺少的。",
@@ -6081,7 +6081,7 @@
     {
       "level": 4,
       "hanzi": "确实",
-      "pinyin": "quèshí",
+      "pinyin": "què shí",
       "tones": "4 2",
       "meaning": "indeed; in truth; reliable",
       "exampleChinese": "她确实死了。",
@@ -6091,7 +6091,7 @@
     {
       "level": 4,
       "hanzi": "取消",
-      "pinyin": "qǔxiāo",
+      "pinyin": "qǔ xiāo",
       "tones": "3 1",
       "meaning": "to cancel; to call off; to revoke",
       "exampleChinese": "会议取消了。",
@@ -6101,7 +6101,7 @@
     {
       "level": 4,
       "hanzi": "然而",
-      "pinyin": "rán'ér",
+      "pinyin": "rán ér",
       "tones": "2 2",
       "meaning": "however; yet; but",
       "exampleChinese": "她穿着白裙飘然而至。",
@@ -6111,8 +6111,8 @@
     {
       "level": 4,
       "hanzi": "热闹",
-      "pinyin": "rènao",
-      "tones": "4 5",
+      "pinyin": "rè nào",
+      "tones": "4 4",
       "meaning": "bustling; lively; busy",
       "exampleChinese": "乡民们都来看热闹。",
       "examplePinyin": "Xiāngmínmen dōu lái kàn rènao.",
@@ -6141,7 +6141,7 @@
     {
       "level": 4,
       "hanzi": "仍然",
-      "pinyin": "réngrán",
+      "pinyin": "réng rán",
       "tones": "2 2",
       "meaning": "still; yet",
       "exampleChinese": "我仍然爱着她。",
@@ -6151,7 +6151,7 @@
     {
       "level": 4,
       "hanzi": "任何",
-      "pinyin": "rènhé",
+      "pinyin": "rèn hé",
       "tones": "4 2",
       "meaning": "any; whatever; whichever",
       "exampleChinese": "我会做任何事。",
@@ -6161,7 +6161,7 @@
     {
       "level": 4,
       "hanzi": "人生",
-      "pinyin": "rénshēng",
+      "pinyin": "rén shēng",
       "tones": "2 1",
       "meaning": "life (one's time on earth)",
       "exampleChinese": "人生是有趣的。",
@@ -6171,7 +6171,7 @@
     {
       "level": 4,
       "hanzi": "人数",
-      "pinyin": "rénshù",
+      "pinyin": "rén shù",
       "tones": "2 4",
       "meaning": "number of people",
       "exampleChinese": "出国的人数一直在增加。",
@@ -6181,8 +6181,8 @@
     {
       "level": 4,
       "hanzi": "任务",
-      "pinyin": "rènwu",
-      "tones": "4 5",
+      "pinyin": "rèn wù",
+      "tones": "4 4",
       "meaning": "a mission; an assignment; a task",
       "exampleChinese": "任务完成。",
       "examplePinyin": "Rènwu wánchéng.",
@@ -6191,7 +6191,7 @@
     {
       "level": 4,
       "hanzi": "人员",
-      "pinyin": "rényuán",
+      "pinyin": "rén yuán",
       "tones": "2 2",
       "meaning": "staff; crew; personnel",
       "exampleChinese": "全体销售人员通宵达旦地工作了一周。",
@@ -6201,7 +6201,7 @@
     {
       "level": 4,
       "hanzi": "日常",
-      "pinyin": "rìcháng",
+      "pinyin": "rì cháng",
       "tones": "4 2",
       "meaning": "day-to-day; daily; everyday",
       "exampleChinese": "电视在日常生活中起着重要的作用。",
@@ -6211,7 +6211,7 @@
     {
       "level": 4,
       "hanzi": "日记",
-      "pinyin": "rìjì",
+      "pinyin": "rì jì",
       "tones": "4 4",
       "meaning": "diary",
       "exampleChinese": "你记日记吗？",
@@ -6221,7 +6221,7 @@
     {
       "level": 4,
       "hanzi": "日期",
-      "pinyin": "rìqī",
+      "pinyin": "rì qī",
       "tones": "4 1",
       "meaning": "date",
       "exampleChinese": "我们必须快点定下旅游日期。",
@@ -6231,7 +6231,7 @@
     {
       "level": 4,
       "hanzi": "日子",
-      "pinyin": "rìzi",
+      "pinyin": "rì zi",
       "tones": "4 5",
       "meaning": "day; a (calendar) date; days of one's life",
       "exampleChinese": "明天是个大日子。",
@@ -6251,7 +6251,7 @@
     {
       "level": 4,
       "hanzi": "入口",
-      "pinyin": "rùkǒu",
+      "pinyin": "rù kǒu",
       "tones": "4 3",
       "meaning": "entrance",
       "exampleChinese": "请在建筑的入口处等我。",
@@ -6261,7 +6261,7 @@
     {
       "level": 4,
       "hanzi": "入学",
-      "pinyin": "rùxué",
+      "pinyin": "rù xué",
       "tones": "4 2",
       "meaning": "to enter a school or college; to go to school for the first time as a child",
       "exampleChinese": "他忙着准备入学考试。",
@@ -6271,7 +6271,7 @@
     {
       "level": 4,
       "hanzi": "入住",
-      "pinyin": "rùzhù",
+      "pinyin": "rù zhù",
       "tones": "4 4",
       "meaning": "to check in (at a hotel etc); to move into (a house)",
       "exampleChinese": "",
@@ -6291,7 +6291,7 @@
     {
       "level": 4,
       "hanzi": "扫码",
-      "pinyin": "sǎomǎ",
+      "pinyin": "sǎo mǎ",
       "tones": "3 3",
       "meaning": "to scan a QR code or barcode",
       "exampleChinese": "",
@@ -6301,7 +6301,7 @@
     {
       "level": 4,
       "hanzi": "森林",
-      "pinyin": "sēnlín",
+      "pinyin": "sēn lín",
       "tones": "1 2",
       "meaning": "forest",
       "exampleChinese": "他在森林中迷了路。",
@@ -6311,8 +6311,8 @@
     {
       "level": 4,
       "hanzi": "商量",
-      "pinyin": "shāngliang",
-      "tones": "1 5",
+      "pinyin": "shāng liáng",
+      "tones": "1 2",
       "meaning": "consult; talk over; discuss",
       "exampleChinese": "我不知道该和谁商量好。",
       "examplePinyin": "Wǒ bù zhīdao gāi hé shuí shāngliang hǎo.",
@@ -6321,7 +6321,7 @@
     {
       "level": 4,
       "hanzi": "上门",
-      "pinyin": "shàngmén",
+      "pinyin": "shàng mén",
       "tones": "4 2",
       "meaning": "to drop in; to visit; to lock a door",
       "exampleChinese": "",
@@ -6331,7 +6331,7 @@
     {
       "level": 4,
       "hanzi": "商品",
-      "pinyin": "shāngpǐn",
+      "pinyin": "shāng pǐn",
       "tones": "1 3",
       "meaning": "commodity; goods; merchandise",
       "exampleChinese": "商品经济让市场上的东西越来越多。",
@@ -6341,7 +6341,7 @@
     {
       "level": 4,
       "hanzi": "伤心",
-      "pinyin": "shāngxīn",
+      "pinyin": "shāng xīn",
       "tones": "1 1",
       "meaning": "sad; grieve; brokenhearted",
       "exampleChinese": "别伤心。",
@@ -6361,7 +6361,7 @@
     {
       "level": 4,
       "hanzi": "少见",
-      "pinyin": "shǎojiàn",
+      "pinyin": "shǎo jiàn",
       "tones": "3 4",
       "meaning": "rare; seldom seen; (formal) it's a rare pleasure to see you",
       "exampleChinese": "野生的华南虎已经很少见了。",
@@ -6371,7 +6371,7 @@
     {
       "level": 4,
       "hanzi": "少量",
-      "pinyin": "shǎoliàng",
+      "pinyin": "shǎo liàng",
       "tones": "3 4",
       "meaning": "a smidgen; a little bit; a few",
       "exampleChinese": "",
@@ -6381,7 +6381,7 @@
     {
       "level": 4,
       "hanzi": "少年",
-      "pinyin": "shàonián",
+      "pinyin": "shào nián",
       "tones": "4 2",
       "meaning": "early youth; youngster; (literary) youth",
       "exampleChinese": "他是个日本少年。",
@@ -6391,7 +6391,7 @@
     {
       "level": 4,
       "hanzi": "少数",
-      "pinyin": "shǎoshù",
+      "pinyin": "shǎo shù",
       "tones": "3 4",
       "meaning": "small number; few; minority",
       "exampleChinese": "博物馆的参观者中有少数是外国人。",
@@ -6401,7 +6401,7 @@
     {
       "level": 4,
       "hanzi": "稍微",
-      "pinyin": "shāowēi",
+      "pinyin": "shāo wēi",
       "tones": "1 1",
       "meaning": "a little bit; slightly",
       "exampleChinese": "稍微随意一点。",
@@ -6411,7 +6411,7 @@
     {
       "level": 4,
       "hanzi": "社会",
-      "pinyin": "shèhuì",
+      "pinyin": "shè huì",
       "tones": "4 4",
       "meaning": "society",
       "exampleChinese": "他们忙于社会改革。",
@@ -6441,7 +6441,7 @@
     {
       "level": 4,
       "hanzi": "身份证",
-      "pinyin": "shēnfènzhèng",
+      "pinyin": "shēn fèn zhèng",
       "tones": "1 4 4",
       "meaning": "identity card; ID",
       "exampleChinese": "这是我的身份证。",
@@ -6491,7 +6491,7 @@
     {
       "level": 4,
       "hanzi": "生命",
-      "pinyin": "shēngmìng",
+      "pinyin": "shēng mìng",
       "tones": "1 4",
       "meaning": "life",
       "exampleChinese": "我爱我的生命。",
@@ -6501,8 +6501,8 @@
     {
       "level": 4,
       "hanzi": "生意",
-      "pinyin": "shēngyi",
-      "tones": "1 5",
+      "pinyin": "shēng yì",
+      "tones": "1 4",
       "meaning": "business; trade",
       "exampleChinese": "生意怎么样？",
       "examplePinyin": "Shēngyi zěnmeyàng?",
@@ -6511,7 +6511,7 @@
     {
       "level": 4,
       "hanzi": "申请",
-      "pinyin": "shēnqǐng",
+      "pinyin": "shēn qǐng",
       "tones": "1 3",
       "meaning": "apply for; application",
       "exampleChinese": "我申请了签证。",
@@ -6521,7 +6521,7 @@
     {
       "level": 4,
       "hanzi": "甚至",
-      "pinyin": "shènzhì",
+      "pinyin": "shèn zhì",
       "tones": "4 4",
       "meaning": "even (to the point of); so much so that",
       "exampleChinese": "我甚至不想试试。",
@@ -6531,7 +6531,7 @@
     {
       "level": 4,
       "hanzi": "摄氏度",
-      "pinyin": "shèshìdù",
+      "pinyin": "shè shì dù",
       "tones": "4 4 4",
       "meaning": "°C (degrees Celsius)",
       "exampleChinese": "",
@@ -6551,7 +6551,7 @@
     {
       "level": 4,
       "hanzi": "失败",
-      "pinyin": "shībài",
+      "pinyin": "shī bài",
       "tones": "1 4",
       "meaning": "be defeated; fail; lose",
       "exampleChinese": "失败乃成功之母。",
@@ -6561,7 +6561,7 @@
     {
       "level": 4,
       "hanzi": "市场",
-      "pinyin": "shìchǎng",
+      "pinyin": "shì chǎng",
       "tones": "4 3",
       "meaning": "marketplace; market; bazaar",
       "exampleChinese": "日本米市场禁止进口。",
@@ -6571,7 +6571,7 @@
     {
       "level": 4,
       "hanzi": "十分",
-      "pinyin": "shífēn",
+      "pinyin": "shí fēn",
       "tones": "2 1",
       "meaning": "very; fully; 100%",
       "exampleChinese": "公车晚了十分钟。",
@@ -6581,7 +6581,7 @@
     {
       "level": 4,
       "hanzi": "是否",
-      "pinyin": "shìfǒu",
+      "pinyin": "shì fǒu",
       "tones": "4 3",
       "meaning": "whether (or not); if",
       "exampleChinese": "他问我是否很忙？",
@@ -6591,8 +6591,8 @@
     {
       "level": 4,
       "hanzi": "师傅",
-      "pinyin": "shīfu",
-      "tones": "1 5",
+      "pinyin": "shī fù",
+      "tones": "1 4",
       "meaning": "master; qualified worker; teacher",
       "exampleChinese": "师傅，请等一下。",
       "examplePinyin": "Shīfu, qǐng děng yíxià.",
@@ -6601,7 +6601,7 @@
     {
       "level": 4,
       "hanzi": "使馆",
-      "pinyin": "shǐguǎn",
+      "pinyin": "shǐ guǎn",
       "tones": "3 3",
       "meaning": "consulate; diplomatic mission",
       "exampleChinese": "他有权出入美国大使馆。",
@@ -6611,7 +6611,7 @@
     {
       "level": 4,
       "hanzi": "适合",
-      "pinyin": "shìhé",
+      "pinyin": "shì hé",
       "tones": "4 2",
       "meaning": "to suit; to fit",
       "exampleChinese": "他不适合当老师。",
@@ -6621,7 +6621,7 @@
     {
       "level": 4,
       "hanzi": "实际",
-      "pinyin": "shíjì",
+      "pinyin": "shí jì",
       "tones": "2 4",
       "meaning": "actual; reality; practice",
       "exampleChinese": "实际上我错了。",
@@ -6631,7 +6631,7 @@
     {
       "level": 4,
       "hanzi": "世纪",
-      "pinyin": "shìjì",
+      "pinyin": "shì jì",
       "tones": "4 4",
       "meaning": "century",
       "exampleChinese": "他生于19世纪。",
@@ -6641,7 +6641,7 @@
     {
       "level": 4,
       "hanzi": "时间表",
-      "pinyin": "shíjiānbiǎo",
+      "pinyin": "shí jiān biǎo",
       "tones": "2 1 3",
       "meaning": "schedule; timetable",
       "exampleChinese": "有时间表吗？",
@@ -6651,7 +6651,7 @@
     {
       "level": 4,
       "hanzi": "实际上",
-      "pinyin": "shíjìshàng",
+      "pinyin": "shí jì shàng",
       "tones": "2 4 4",
       "meaning": "in fact; in reality; as a matter of fact",
       "exampleChinese": "实际上我错了。",
@@ -6661,7 +6661,7 @@
     {
       "level": 4,
       "hanzi": "食品",
-      "pinyin": "shípǐn",
+      "pinyin": "shí pǐn",
       "tones": "2 3",
       "meaning": "foodstuff; food; provisions",
       "exampleChinese": "这个店卖食品。",
@@ -6671,7 +6671,7 @@
     {
       "level": 4,
       "hanzi": "视频",
-      "pinyin": "shìpín",
+      "pinyin": "shì pín",
       "tones": "4 2",
       "meaning": "video",
       "exampleChinese": "她迷上了视频。",
@@ -6681,7 +6681,7 @@
     {
       "level": 4,
       "hanzi": "市区",
-      "pinyin": "shìqū",
+      "pinyin": "shì qū",
       "tones": "4 1",
       "meaning": "urban district; downtown; city center",
       "exampleChinese": "我每周末都会去市区。",
@@ -6691,7 +6691,7 @@
     {
       "level": 4,
       "hanzi": "失去",
-      "pinyin": "shīqù",
+      "pinyin": "shī qù",
       "tones": "1 4",
       "meaning": "to lose",
       "exampleChinese": "我们失去了它。",
@@ -6701,7 +6701,7 @@
     {
       "level": 4,
       "hanzi": "师生",
-      "pinyin": "shīshēng",
+      "pinyin": "shī shēng",
       "tones": "1 1",
       "meaning": "teachers and students",
       "exampleChinese": "",
@@ -6711,7 +6711,7 @@
     {
       "level": 4,
       "hanzi": "食堂",
-      "pinyin": "shítáng",
+      "pinyin": "shí táng",
       "tones": "2 2",
       "meaning": "dining hall; cafeteria",
       "exampleChinese": "中午我们去食堂吃饭。",
@@ -6721,7 +6721,7 @@
     {
       "level": 4,
       "hanzi": "试题",
-      "pinyin": "shìtí",
+      "pinyin": "shì tí",
       "tones": "4 2",
       "meaning": "exam question; test topic",
       "exampleChinese": "",
@@ -6731,7 +6731,7 @@
     {
       "level": 4,
       "hanzi": "失望",
-      "pinyin": "shīwàng",
+      "pinyin": "shī wàng",
       "tones": "1 4",
       "meaning": "disappointed; lose hope",
       "exampleChinese": "不要失望。",
@@ -6741,7 +6741,7 @@
     {
       "level": 4,
       "hanzi": "食物",
-      "pinyin": "shíwù",
+      "pinyin": "shí wù",
       "tones": "2 4",
       "meaning": "food",
       "exampleChinese": "它是食物。",
@@ -6751,7 +6751,7 @@
     {
       "level": 4,
       "hanzi": "适应",
-      "pinyin": "shìyìng",
+      "pinyin": "shì yìng",
       "tones": "4 4",
       "meaning": "to suit; to fit; adapt",
       "exampleChinese": "我适应新环境很慢。",
@@ -6761,7 +6761,7 @@
     {
       "level": 4,
       "hanzi": "使用",
-      "pinyin": "shǐyòng",
+      "pinyin": "shǐ yòng",
       "tones": "3 4",
       "meaning": "to use; employ; apply",
       "exampleChinese": "我使用这个。",
@@ -6771,7 +6771,7 @@
     {
       "level": 4,
       "hanzi": "实在",
-      "pinyin": "shízài",
+      "pinyin": "shí zài",
       "tones": "2 4",
       "meaning": "honest; in reality; honestly",
       "exampleChinese": "这实在不合适。",
@@ -6781,7 +6781,7 @@
     {
       "level": 4,
       "hanzi": "十字路口",
-      "pinyin": "shízìlùkǒu",
+      "pinyin": "shí zì lù kǒu",
       "tones": "2 4 4 3",
       "meaning": "crossroads; intersection",
       "exampleChinese": "在十字路口右转。",
@@ -6801,8 +6801,8 @@
     {
       "level": 4,
       "hanzi": "受不了",
-      "pinyin": "shòu bu liǎo",
-      "tones": "4 5 3",
+      "pinyin": "shòu bù liǎo",
+      "tones": "4 4 3",
       "meaning": "cannot endure; unbearable; can't stand",
       "exampleChinese": "我受不了他。",
       "examplePinyin": "Wǒ shòu bu liǎo tā.",
@@ -6811,7 +6811,7 @@
     {
       "level": 4,
       "hanzi": "首都",
-      "pinyin": "shǒudū",
+      "pinyin": "shǒu dū",
       "tones": "3 1",
       "meaning": "capital (city)",
       "exampleChinese": "日本的首都是东京。",
@@ -6821,7 +6821,7 @@
     {
       "level": 4,
       "hanzi": "收费",
-      "pinyin": "shōufèi",
+      "pinyin": "shōu fèi",
       "tones": "1 4",
       "meaning": "to charge a fee",
       "exampleChinese": "",
@@ -6831,7 +6831,7 @@
     {
       "level": 4,
       "hanzi": "售票员",
-      "pinyin": "shòupiàoyuán",
+      "pinyin": "shòu piào yuán",
       "tones": "4 4 2",
       "meaning": "ticket seller",
       "exampleChinese": "",
@@ -6841,7 +6841,7 @@
     {
       "level": 4,
       "hanzi": "收入",
-      "pinyin": "shōurù",
+      "pinyin": "shōu rù",
       "tones": "1 4",
       "meaning": "take in; income; revenue",
       "exampleChinese": "他收入可观。",
@@ -6851,7 +6851,7 @@
     {
       "level": 4,
       "hanzi": "受伤",
-      "pinyin": "shòushāng",
+      "pinyin": "shòu shāng",
       "tones": "4 1",
       "meaning": "to sustain injuries; wounded (in an accident etc); harmed",
       "exampleChinese": "我受伤了。",
@@ -6861,8 +6861,8 @@
     {
       "level": 4,
       "hanzi": "收拾",
-      "pinyin": "shōushi",
-      "tones": "1 5",
+      "pinyin": "shōu shí",
+      "tones": "1 2",
       "meaning": "to tidy; put in order; to repair",
       "exampleChinese": "收拾房间。",
       "examplePinyin": "Shōushi fángjiān.",
@@ -6871,7 +6871,7 @@
     {
       "level": 4,
       "hanzi": "收听",
-      "pinyin": "shōutīng",
+      "pinyin": "shōu tīng",
       "tones": "1 1",
       "meaning": "to listen to (a radio broadcast)",
       "exampleChinese": "",
@@ -6881,7 +6881,7 @@
     {
       "level": 4,
       "hanzi": "首先",
-      "pinyin": "shǒuxiān",
+      "pinyin": "shǒu xiān",
       "tones": "3 1",
       "meaning": "first (of all); in the first place; firstly",
       "exampleChinese": "我在会上首先发言。",
@@ -6911,8 +6911,8 @@
     {
       "level": 4,
       "hanzi": "熟",
-      "pinyin": "shú/shóu",
-      "tones": "2 2",
+      "pinyin": "shú",
+      "tones": "2",
       "meaning": "ripe; mature; thoroughly cooked",
       "exampleChinese": "我和他熟识多年了。",
       "examplePinyin": "Wǒ hé tā shúshi duō nián le.",
@@ -6931,7 +6931,7 @@
     {
       "level": 4,
       "hanzi": "暑假",
-      "pinyin": "shǔjià",
+      "pinyin": "shǔ jià",
       "tones": "3 4",
       "meaning": "summer vacation",
       "exampleChinese": "我真的非常期待暑假。",
@@ -6941,7 +6941,7 @@
     {
       "level": 4,
       "hanzi": "数量",
-      "pinyin": "shùliàng",
+      "pinyin": "shù liàng",
       "tones": "4 4",
       "meaning": "amount; quantity; number",
       "exampleChinese": "数量不如质量。",
@@ -6951,7 +6951,7 @@
     {
       "level": 4,
       "hanzi": "树林",
-      "pinyin": "shùlín",
+      "pinyin": "shù lín",
       "tones": "4 2",
       "meaning": "woods; grove; forest",
       "exampleChinese": "我在树林里迷路了。",
@@ -6961,7 +6961,7 @@
     {
       "level": 4,
       "hanzi": "顺便",
-      "pinyin": "shùnbiàn",
+      "pinyin": "shùn biàn",
       "tones": "4 4",
       "meaning": "conveniently; in passing; on the way",
       "exampleChinese": "顺便问一句，你今晚有空吗？",
@@ -6971,7 +6971,7 @@
     {
       "level": 4,
       "hanzi": "顺利",
-      "pinyin": "shùnlì",
+      "pinyin": "shùn lì",
       "tones": "4 4",
       "meaning": "go smoothly; without a hitch; successful",
       "exampleChinese": "一切都很顺利。",
@@ -6981,7 +6981,7 @@
     {
       "level": 4,
       "hanzi": "顺序",
-      "pinyin": "shùnxù",
+      "pinyin": "shùn xù",
       "tones": "4 4",
       "meaning": "sequence; order",
       "exampleChinese": "生产按顺序进行。",
@@ -6991,7 +6991,7 @@
     {
       "level": 4,
       "hanzi": "说法",
-      "pinyin": "shuōfǎ",
+      "pinyin": "shuō fǎ",
       "tones": "1 3",
       "meaning": "way of saying it; wording; explanation",
       "exampleChinese": "蒙特娄的人说法语。",
@@ -7001,7 +7001,7 @@
     {
       "level": 4,
       "hanzi": "说明",
-      "pinyin": "shuōmíng",
+      "pinyin": "shuō míng",
       "tones": "1 2",
       "meaning": "explain; explanation; illustrate",
       "exampleChinese": "这什么都说明不了！",
@@ -7011,7 +7011,7 @@
     {
       "level": 4,
       "hanzi": "说明书",
-      "pinyin": "shuōmíngshū",
+      "pinyin": "shuō míng shū",
       "tones": "1 2 1",
       "meaning": "(technical) manual; (book of) directions; synopsis (of a play or film)",
       "exampleChinese": "",
@@ -7021,7 +7021,7 @@
     {
       "level": 4,
       "hanzi": "硕士",
-      "pinyin": "shuòshì",
+      "pinyin": "shuò shì",
       "tones": "4 4",
       "meaning": "Master's degree (M.A.)",
       "exampleChinese": "他硕士毕业了。",
@@ -7031,7 +7031,7 @@
     {
       "level": 4,
       "hanzi": "熟悉",
-      "pinyin": "shúxī",
+      "pinyin": "shú xī",
       "tones": "2 1",
       "meaning": "familiar with; know well",
       "exampleChinese": "他熟悉日本文化。",
@@ -7041,7 +7041,7 @@
     {
       "level": 4,
       "hanzi": "数字",
-      "pinyin": "shùzì",
+      "pinyin": "shù zì",
       "tones": "4 4",
       "meaning": "number; numeral; figure",
       "exampleChinese": "算数处理数字。",
@@ -7081,7 +7081,7 @@
     {
       "level": 4,
       "hanzi": "酸奶",
-      "pinyin": "suānnǎi",
+      "pinyin": "suān nǎi",
       "tones": "1 3",
       "meaning": "yogurt",
       "exampleChinese": "早饭我喜欢吃酸奶和蓝莓。",
@@ -7091,7 +7091,7 @@
     {
       "level": 4,
       "hanzi": "速度",
-      "pinyin": "sùdù",
+      "pinyin": "sù dù",
       "tones": "4 4",
       "meaning": "speed; rate; velocity",
       "exampleChinese": "他们跑步的速度很平均。",
@@ -7101,7 +7101,7 @@
     {
       "level": 4,
       "hanzi": "随便",
-      "pinyin": "suíbiàn",
+      "pinyin": "suí biàn",
       "tones": "2 4",
       "meaning": "as one pleases; informal; random",
       "exampleChinese": "随便坐。",
@@ -7111,7 +7111,7 @@
     {
       "level": 4,
       "hanzi": "随着",
-      "pinyin": "suízhe",
+      "pinyin": "suí zhe",
       "tones": "2 5",
       "meaning": "along with; in the wake of",
       "exampleChinese": "随着时间的推移，比赛增加了规则以使之更安全。",
@@ -7121,7 +7121,7 @@
     {
       "level": 4,
       "hanzi": "塑料",
-      "pinyin": "sùliào",
+      "pinyin": "sù liào",
       "tones": "4 4",
       "meaning": "plastic; plastics (general term for synthetic polymer materials)",
       "exampleChinese": "塑料盘子在烤箱里会化的。",
@@ -7131,7 +7131,7 @@
     {
       "level": 4,
       "hanzi": "孙女",
-      "pinyin": "sūnnǚ",
+      "pinyin": "sūn nǚ",
       "tones": "1 3",
       "meaning": "son's daughter; granddaughter",
       "exampleChinese": "她的外孙女今年五岁。",
@@ -7141,7 +7141,7 @@
     {
       "level": 4,
       "hanzi": "孙子",
-      "pinyin": "sūnzi",
+      "pinyin": "sūn zi",
       "tones": "1 5",
       "meaning": "grandson; son's son",
       "exampleChinese": "他有两个孙子。",
@@ -7151,7 +7151,7 @@
     {
       "level": 4,
       "hanzi": "所有",
-      "pinyin": "suǒyǒu",
+      "pinyin": "suǒ yǒu",
       "tones": "3 3",
       "meaning": "all; to have; to possess",
       "exampleChinese": "所有人都想知道。",
@@ -7181,8 +7181,8 @@
     {
       "level": 4,
       "hanzi": "态度",
-      "pinyin": "tàidu",
-      "tones": "4 5",
+      "pinyin": "tài dù",
+      "tones": "4 4",
       "meaning": "manner; bearing; attitude",
       "exampleChinese": "我对他的态度变了。",
       "examplePinyin": "Wǒ duì tā de tàidu biàn le.",
@@ -7191,7 +7191,7 @@
     {
       "level": 4,
       "hanzi": "抬头",
-      "pinyin": "táitóu",
+      "pinyin": "tái tóu",
       "tones": "2 2",
       "meaning": "to raise one's head; to look up; (fig.) to begin to emerge",
       "exampleChinese": "爸爸的额头上有抬头纹。",
@@ -7211,8 +7211,8 @@
     {
       "level": 4,
       "hanzi": "弹",
-      "pinyin": "tán",
-      "tones": "2",
+      "pinyin": "dàn",
+      "tones": "4",
       "meaning": "to pluck (a string); to play (a string instrument); to spring or leap",
       "exampleChinese": "他每天晚上都弹吉他。",
       "examplePinyin": "Tā měi tiān wǎnshang dōu tán jítā.",
@@ -7251,7 +7251,7 @@
     {
       "level": 4,
       "hanzi": "讨论",
-      "pinyin": "tǎolùn",
+      "pinyin": "tǎo lùn",
       "tones": "3 4",
       "meaning": "to discuss; discussion; to talk over",
       "exampleChinese": "他们在讨论谁？",
@@ -7261,7 +7261,7 @@
     {
       "level": 4,
       "hanzi": "讨厌",
-      "pinyin": "tǎoyàn",
+      "pinyin": "tǎo yàn",
       "tones": "3 4",
       "meaning": "to hate; loathe; disgusting",
       "exampleChinese": "我讨厌鱼。",
@@ -7271,7 +7271,7 @@
     {
       "level": 4,
       "hanzi": "特点",
-      "pinyin": "tèdiǎn",
+      "pinyin": "tè diǎn",
       "tones": "4 3",
       "meaning": "a characteristic; trait; feature",
       "exampleChinese": "他写的字很有特点。",
@@ -7291,7 +7291,7 @@
     {
       "level": 4,
       "hanzi": "填写",
-      "pinyin": "tiánxiě",
+      "pinyin": "tián xiě",
       "tones": "2 3",
       "meaning": "to fill in a form; to write data in a box (on a questionnaire or web form)",
       "exampleChinese": "请填写这份表格。",
@@ -7301,7 +7301,7 @@
     {
       "level": 4,
       "hanzi": "条件",
-      "pinyin": "tiáojiàn",
+      "pinyin": "tiáo jiàn",
       "tones": "2 4",
       "meaning": "condition; circumstances; prerequisite",
       "exampleChinese": "我不认识符合条件的人。",
@@ -7311,7 +7311,7 @@
     {
       "level": 4,
       "hanzi": "提出",
-      "pinyin": "tíchū",
+      "pinyin": "tí chū",
       "tones": "2 1",
       "meaning": "to raise (an issue); to propose; to put forward",
       "exampleChinese": "你能提出解决问题的方法吗？",
@@ -7321,7 +7321,7 @@
     {
       "level": 4,
       "hanzi": "提到",
-      "pinyin": "tídào",
+      "pinyin": "tí dào",
       "tones": "2 4",
       "meaning": "to mention; to raise (a subject); to refer to",
       "exampleChinese": "您的名字被提到了。",
@@ -7331,7 +7331,7 @@
     {
       "level": 4,
       "hanzi": "提供",
-      "pinyin": "tígōng",
+      "pinyin": "tí gōng",
       "tones": "2 1",
       "meaning": "to supply; provide; furnish",
       "exampleChinese": "材料将被提供。",
@@ -7341,7 +7341,7 @@
     {
       "level": 4,
       "hanzi": "体检",
-      "pinyin": "tǐjiǎn",
+      "pinyin": "tǐ jiǎn",
       "tones": "3 3",
       "meaning": "physical checkup; abbr. for 体格检查",
       "exampleChinese": "",
@@ -7361,7 +7361,7 @@
     {
       "level": 4,
       "hanzi": "停车",
-      "pinyin": "tíngchē",
+      "pinyin": "tíng chē",
       "tones": "2 1",
       "meaning": "to pull up (stop one's vehicle); to park; (of a machine) to stop working",
       "exampleChinese": "这里可以停车。",
@@ -7371,7 +7371,7 @@
     {
       "level": 4,
       "hanzi": "停车场",
-      "pinyin": "tíngchēchǎng",
+      "pinyin": "tíng chē chǎng",
       "tones": "2 1 3",
       "meaning": "parking lot; car park",
       "exampleChinese": "停车场是免费的。",
@@ -7381,7 +7381,7 @@
     {
       "level": 4,
       "hanzi": "听力",
-      "pinyin": "tīnglì",
+      "pinyin": "tīng lì",
       "tones": "1 4",
       "meaning": "hearing; listening ability",
       "exampleChinese": "我的听力不好。",
@@ -7391,7 +7391,7 @@
     {
       "level": 4,
       "hanzi": "停止",
-      "pinyin": "tíngzhǐ",
+      "pinyin": "tíng zhǐ",
       "tones": "2 3",
       "meaning": "to stop; to halt; to cease",
       "exampleChinese": "请即刻停止。",
@@ -7401,7 +7401,7 @@
     {
       "level": 4,
       "hanzi": "听众",
-      "pinyin": "tīngzhòng",
+      "pinyin": "tīng zhòng",
       "tones": "1 4",
       "meaning": "audience; listeners",
       "exampleChinese": "我们有很多听众。",
@@ -7411,7 +7411,7 @@
     {
       "level": 4,
       "hanzi": "提前",
-      "pinyin": "tíqián",
+      "pinyin": "tí qián",
       "tones": "2 2",
       "meaning": "shift to an earlier date; bring forward; to advance",
       "exampleChinese": "我会让你提前知道。",
@@ -7421,7 +7421,7 @@
     {
       "level": 4,
       "hanzi": "体温",
-      "pinyin": "tǐwēn",
+      "pinyin": "tǐ wēn",
       "tones": "3 1",
       "meaning": "(body) temperature",
       "exampleChinese": "我每六小时量一次体温。",
@@ -7431,7 +7431,7 @@
     {
       "level": 4,
       "hanzi": "提醒",
-      "pinyin": "tíxǐng",
+      "pinyin": "tí xǐng",
       "tones": "2 3",
       "meaning": "remind; call attention to; warn of",
       "exampleChinese": "请提醒我明天把报告寄了。",
@@ -7441,7 +7441,7 @@
     {
       "level": 4,
       "hanzi": "体重",
-      "pinyin": "tǐzhòng",
+      "pinyin": "tǐ zhòng",
       "tones": "3 4",
       "meaning": "body weight",
       "exampleChinese": "我担心我的体重。",
@@ -7481,7 +7481,7 @@
     {
       "level": 4,
       "hanzi": "通过",
-      "pinyin": "tōngguò",
+      "pinyin": "tōng guò",
       "tones": "1 4",
       "meaning": "by means of; through (a method); pass through",
       "exampleChinese": "我没通过。",
@@ -7491,7 +7491,7 @@
     {
       "level": 4,
       "hanzi": "童年",
-      "pinyin": "tóngnián",
+      "pinyin": "tóng nián",
       "tones": "2 2",
       "meaning": "childhood",
       "exampleChinese": "我的童年很快乐。",
@@ -7501,7 +7501,7 @@
     {
       "level": 4,
       "hanzi": "同时",
-      "pinyin": "tóngshí",
+      "pinyin": "tóng shí",
       "tones": "2 2",
       "meaning": "at the same time; simultaneously",
       "exampleChinese": "房间里的所有人都同时看了看自己的手表。",
@@ -7511,7 +7511,7 @@
     {
       "level": 4,
       "hanzi": "同样",
-      "pinyin": "tóngyàng",
+      "pinyin": "tóng yàng",
       "tones": "2 4",
       "meaning": "same; equal; similar",
       "exampleChinese": "请给我同样的东西。",
@@ -7521,7 +7521,7 @@
     {
       "level": 4,
       "hanzi": "通知",
-      "pinyin": "tōngzhī",
+      "pinyin": "tōng zhī",
       "tones": "1 1",
       "meaning": "notify; to inform; notice",
       "exampleChinese": "你拿着通知单去邮局取包裹。",
@@ -7531,7 +7531,7 @@
     {
       "level": 4,
       "hanzi": "头痛",
-      "pinyin": "tóutòng",
+      "pinyin": "tóu tòng",
       "tones": "2 4",
       "meaning": "to have a headache",
       "exampleChinese": "我头痛。",
@@ -7571,7 +7571,7 @@
     {
       "level": 4,
       "hanzi": "推迟",
-      "pinyin": "tuīchí",
+      "pinyin": "tuī chí",
       "tones": "1 2",
       "meaning": "postpone; defer",
       "exampleChinese": "我们推迟了会议。",
@@ -7581,7 +7581,7 @@
     {
       "level": 4,
       "hanzi": "推出",
-      "pinyin": "tuīchū",
+      "pinyin": "tuī chū",
       "tones": "1 1",
       "meaning": "to push out; to release; to launch",
       "exampleChinese": "她把他推出窗户。",
@@ -7601,7 +7601,7 @@
     {
       "level": 4,
       "hanzi": "图片",
-      "pinyin": "túpiàn",
+      "pinyin": "tú piàn",
       "tones": "2 4",
       "meaning": "picture; photograph",
       "exampleChinese": "我会给你看图片。",
@@ -7611,7 +7611,7 @@
     {
       "level": 4,
       "hanzi": "外出",
-      "pinyin": "wàichū",
+      "pinyin": "wài chū",
       "tones": "4 1",
       "meaning": "to go out; to go away (on a trip etc)",
       "exampleChinese": "我父亲外出了。",
@@ -7621,7 +7621,7 @@
     {
       "level": 4,
       "hanzi": "外套",
-      "pinyin": "wàitào",
+      "pinyin": "wài tào",
       "tones": "4 4",
       "meaning": "outer garment; jacket; coat",
       "exampleChinese": "她需要一件外套。",
@@ -7631,7 +7631,7 @@
     {
       "level": 4,
       "hanzi": "晚安",
-      "pinyin": "wǎn’ān",
+      "pinyin": "wǎn ān",
       "tones": "3 1",
       "meaning": "Good night!; Good evening!",
       "exampleChinese": "我要睡了。晚安。",
@@ -7641,7 +7641,7 @@
     {
       "level": 4,
       "hanzi": "晚餐",
-      "pinyin": "wǎncān",
+      "pinyin": "wǎn cān",
       "tones": "3 1",
       "meaning": "evening meal; dinner",
       "exampleChinese": "我准备晚餐。",
@@ -7651,7 +7651,7 @@
     {
       "level": 4,
       "hanzi": "网购",
-      "pinyin": "wǎnggòu",
+      "pinyin": "wǎng gòu",
       "tones": "3 4",
       "meaning": "Internet shopping; to purchase online",
       "exampleChinese": "",
@@ -7661,7 +7661,7 @@
     {
       "level": 4,
       "hanzi": "往往",
-      "pinyin": "wǎngwǎng",
+      "pinyin": "wǎng wǎng",
       "tones": "3 3",
       "meaning": "often; frequently; more often than not",
       "exampleChinese": "解决问题最简便的方法往往是最好的办法。",
@@ -7671,7 +7671,7 @@
     {
       "level": 4,
       "hanzi": "网页",
-      "pinyin": "wǎngyè",
+      "pinyin": "wǎng yè",
       "tones": "3 4",
       "meaning": "web page",
       "exampleChinese": "",
@@ -7681,7 +7681,7 @@
     {
       "level": 4,
       "hanzi": "网友",
-      "pinyin": "wǎngyǒu",
+      "pinyin": "wǎng yǒu",
       "tones": "3 3",
       "meaning": "online friend; netizen; Internet user",
       "exampleChinese": "",
@@ -7691,7 +7691,7 @@
     {
       "level": 4,
       "hanzi": "网址",
-      "pinyin": "wǎngzhǐ",
+      "pinyin": "wǎng zhǐ",
       "tones": "3 3",
       "meaning": "website; web address; URL",
       "exampleChinese": "",
@@ -7701,7 +7701,7 @@
     {
       "level": 4,
       "hanzi": "完全",
-      "pinyin": "wánquán",
+      "pinyin": "wán quán",
       "tones": "2 2",
       "meaning": "complete; whole; totally",
       "exampleChinese": "我完全同意。",
@@ -7711,7 +7711,7 @@
     {
       "level": 4,
       "hanzi": "袜子",
-      "pinyin": "wàzi",
+      "pinyin": "wà zi",
       "tones": "4 5",
       "meaning": "socks; stockings",
       "exampleChinese": "她穿上袜子。",
@@ -7721,8 +7721,8 @@
     {
       "level": 4,
       "hanzi": "为",
-      "pinyin": "wéi",
-      "tones": "2",
+      "pinyin": "wèi",
+      "tones": "4",
       "meaning": "to take sth as; to act as; to serve as",
       "exampleChinese": "马大为在看莎士比亚的书。",
       "examplePinyin": "Mǎ Dàwéi zài kàn Shāshìbǐyà de shū.",
@@ -7741,8 +7741,8 @@
     {
       "level": 4,
       "hanzi": "味道",
-      "pinyin": "wèidao",
-      "tones": "4 5",
+      "pinyin": "wèi dào",
+      "tones": "4 4",
       "meaning": "flavor; taste",
       "exampleChinese": "这只火鸡味道很好。",
       "examplePinyin": "Zhè zhī huǒjī wèidao hěn hǎo.",
@@ -7751,7 +7751,7 @@
     {
       "level": 4,
       "hanzi": "卫生",
-      "pinyin": "wèishēng",
+      "pinyin": "wèi shēng",
       "tones": "4 1",
       "meaning": "hygienic; sanitary; hygiene",
       "exampleChinese": "我当时在卫生间。",
@@ -7761,7 +7761,7 @@
     {
       "level": 4,
       "hanzi": "危险",
-      "pinyin": "wēixiǎn",
+      "pinyin": "wēi xiǎn",
       "tones": "1 3",
       "meaning": "danger; dangerous; perilous",
       "exampleChinese": "它有危险。",
@@ -7781,7 +7781,7 @@
     {
       "level": 4,
       "hanzi": "温度",
-      "pinyin": "wēndù",
+      "pinyin": "wēn dù",
       "tones": "1 4",
       "meaning": "temperature",
       "exampleChinese": "室外的温度很高。",
@@ -7791,7 +7791,7 @@
     {
       "level": 4,
       "hanzi": "文件",
-      "pinyin": "wénjiàn",
+      "pinyin": "wén jiàn",
       "tones": "2 4",
       "meaning": "document; file",
       "exampleChinese": "文件被风刮起来。",
@@ -7801,7 +7801,7 @@
     {
       "level": 4,
       "hanzi": "文章",
-      "pinyin": "wénzhāng",
+      "pinyin": "wén zhāng",
       "tones": "2 1",
       "meaning": "article; essay",
       "exampleChinese": "你看文章了没？",
@@ -7811,7 +7811,7 @@
     {
       "level": 4,
       "hanzi": "文字",
-      "pinyin": "wénzì",
+      "pinyin": "wén zì",
       "tones": "2 4",
       "meaning": "character; script; writing",
       "exampleChinese": "这是个文字游戏。",
@@ -7831,7 +7831,7 @@
     {
       "level": 4,
       "hanzi": "午餐",
-      "pinyin": "wǔcān",
+      "pinyin": "wǔ cān",
       "tones": "3 1",
       "meaning": "lunch; luncheon",
       "exampleChinese": "午餐好了。",
@@ -7841,7 +7841,7 @@
     {
       "level": 4,
       "hanzi": "无法",
-      "pinyin": "wúfǎ",
+      "pinyin": "wú fǎ",
       "tones": "2 3",
       "meaning": "unable to; incapable of",
       "exampleChinese": "你无法证明。",
@@ -7851,7 +7851,7 @@
     {
       "level": 4,
       "hanzi": "误会",
-      "pinyin": "wùhuì",
+      "pinyin": "wù huì",
       "tones": "4 4",
       "meaning": "to misunderstand; to mistake",
       "exampleChinese": "我很抱歉误会了您。",
@@ -7861,7 +7861,7 @@
     {
       "level": 4,
       "hanzi": "无聊",
-      "pinyin": "wúliáo",
+      "pinyin": "wú liáo",
       "tones": "2 2",
       "meaning": "nonsense; bored; silly",
       "exampleChinese": "真的很无聊。",
@@ -7871,7 +7871,7 @@
     {
       "level": 4,
       "hanzi": "无论",
-      "pinyin": "wúlùn",
+      "pinyin": "wú lùn",
       "tones": "2 4",
       "meaning": "no matter what; regardless of whether...",
       "exampleChinese": "无论如何说不通。",
@@ -7881,7 +7881,7 @@
     {
       "level": 4,
       "hanzi": "污染",
-      "pinyin": "wūrǎn",
+      "pinyin": "wū rǎn",
       "tones": "1 3",
       "meaning": "pollution; contamination",
       "exampleChinese": "我们有一节关于环境污染的讲座。",
@@ -7911,7 +7911,7 @@
     {
       "level": 4,
       "hanzi": "下降",
-      "pinyin": "xiàjiàng",
+      "pinyin": "xià jiàng",
       "tones": "4 4",
       "meaning": "to decline; to drop; to fall",
       "exampleChinese": "气温突然下降了。",
@@ -7971,7 +7971,7 @@
     {
       "level": 4,
       "hanzi": "相比",
-      "pinyin": "xiāngbǐ",
+      "pinyin": "xiāng bǐ",
       "tones": "1 3",
       "meaning": "to compare",
       "exampleChinese": "今天相比往常，稍暖一些。",
@@ -7981,7 +7981,7 @@
     {
       "level": 4,
       "hanzi": "想法",
-      "pinyin": "xiǎngfǎ",
+      "pinyin": "xiǎng fǎ",
       "tones": "3 3",
       "meaning": "way of thinking; opinion; notion",
       "exampleChinese": "想法很重要。",
@@ -7991,7 +7991,7 @@
     {
       "level": 4,
       "hanzi": "相反",
-      "pinyin": "xiāngfǎn",
+      "pinyin": "xiāng fǎn",
       "tones": "1 3",
       "meaning": "opposite; contrary",
       "exampleChinese": "他做的和我要求的相反。",
@@ -8001,7 +8001,7 @@
     {
       "level": 4,
       "hanzi": "相互",
-      "pinyin": "xiānghù",
+      "pinyin": "xiāng hù",
       "tones": "1 4",
       "meaning": "each other; mutual",
       "exampleChinese": "相互理解能促进和平。",
@@ -8011,7 +8011,7 @@
     {
       "level": 4,
       "hanzi": "相同",
-      "pinyin": "xiāngtóng",
+      "pinyin": "xiāng tóng",
       "tones": "1 2",
       "meaning": "identical; same; alike",
       "exampleChinese": "你和我有相同的想法。",
@@ -8021,7 +8021,7 @@
     {
       "level": 4,
       "hanzi": "详细",
-      "pinyin": "xiángxì",
+      "pinyin": "xiáng xì",
       "tones": "2 4",
       "meaning": "detailed; in detail; minute",
       "exampleChinese": "我下周会详细说明的。",
@@ -8031,7 +8031,7 @@
     {
       "level": 4,
       "hanzi": "鲜花",
-      "pinyin": "xiānhuā",
+      "pinyin": "xiān huā",
       "tones": "1 1",
       "meaning": "flower; fresh flowers",
       "exampleChinese": "灵堂里摆满了鲜花。",
@@ -8041,7 +8041,7 @@
     {
       "level": 4,
       "hanzi": "现金",
-      "pinyin": "xiànjīn",
+      "pinyin": "xiàn jīn",
       "tones": "4 1",
       "meaning": "cash",
       "exampleChinese": "接受现金捐赠。",
@@ -8051,7 +8051,7 @@
     {
       "level": 4,
       "hanzi": "羡慕",
-      "pinyin": "xiànmù",
+      "pinyin": "xiàn mù",
       "tones": "4 4",
       "meaning": "to envy; admire",
       "exampleChinese": "我羡慕他。",
@@ -8061,7 +8061,7 @@
     {
       "level": 4,
       "hanzi": "线上",
-      "pinyin": "xiànshàng",
+      "pinyin": "xiàn shàng",
       "tones": "4 4",
       "meaning": "online",
       "exampleChinese": "太阳出现在地平线上。",
@@ -8071,7 +8071,7 @@
     {
       "level": 4,
       "hanzi": "线下",
-      "pinyin": "xiànxià",
+      "pinyin": "xiàn xià",
       "tones": "4 4",
       "meaning": "offline; below the line",
       "exampleChinese": "",
@@ -8081,7 +8081,7 @@
     {
       "level": 4,
       "hanzi": "现有",
-      "pinyin": "xiànyǒu",
+      "pinyin": "xiàn yǒu",
       "tones": "4 3",
       "meaning": "currently existing; currently available",
       "exampleChinese": "",
@@ -8091,7 +8091,7 @@
     {
       "level": 4,
       "hanzi": "小吃",
-      "pinyin": "xiǎochī",
+      "pinyin": "xiǎo chī",
       "tones": "3 1",
       "meaning": "snack; refreshments",
       "exampleChinese": "饭前先吃点小吃吧！",
@@ -8101,7 +8101,7 @@
     {
       "level": 4,
       "hanzi": "效果",
-      "pinyin": "xiàoguǒ",
+      "pinyin": "xiào guǒ",
       "tones": "4 3",
       "meaning": "effect; result",
       "exampleChinese": "运动减肥的效果很好。",
@@ -8111,8 +8111,8 @@
     {
       "level": 4,
       "hanzi": "笑话",
-      "pinyin": "xiàohua",
-      "tones": "4 5",
+      "pinyin": "xiào huà",
+      "tones": "4 4",
       "meaning": "joke; laugh at",
       "exampleChinese": "你在笑话谁？",
       "examplePinyin": "Nǐ zài xiàohua shuí?",
@@ -8121,7 +8121,7 @@
     {
       "level": 4,
       "hanzi": "小伙子",
-      "pinyin": "xiǎohuǒzi",
+      "pinyin": "xiǎo huǒ zi",
       "tones": "3 3 5",
       "meaning": "young man; lad; youngster",
       "exampleChinese": "",
@@ -8131,7 +8131,7 @@
     {
       "level": 4,
       "hanzi": "小说",
-      "pinyin": "xiǎoshuō",
+      "pinyin": "xiǎo shuō",
       "tones": "3 1",
       "meaning": "novel; fiction",
       "exampleChinese": "她在5年里写了5本小说。",
@@ -8141,8 +8141,8 @@
     {
       "level": 4,
       "hanzi": "消息",
-      "pinyin": "xiāoxi",
-      "tones": "1 5",
+      "pinyin": "xiāo xī",
+      "tones": "1 1",
       "meaning": "news; information",
       "exampleChinese": "我有消息。",
       "examplePinyin": "Wǒ yǒu xiāoxi.",
@@ -8151,7 +8151,7 @@
     {
       "level": 4,
       "hanzi": "小组",
-      "pinyin": "xiǎozǔ",
+      "pinyin": "xiǎo zǔ",
       "tones": "3 3",
       "meaning": "group",
       "exampleChinese": "他犯了错，连带着整个小组也受了批评。",
@@ -8161,7 +8161,7 @@
     {
       "level": 4,
       "hanzi": "西部",
-      "pinyin": "xībù",
+      "pinyin": "xī bù",
       "tones": "1 4",
       "meaning": "western part",
       "exampleChinese": "马里在非洲西部。",
@@ -8171,8 +8171,8 @@
     {
       "level": 4,
       "hanzi": "血",
-      "pinyin": "xiě",
-      "tones": "3",
+      "pinyin": "xuè",
+      "tones": "4",
       "meaning": "see 血",
       "exampleChinese": "他的手上有血。",
       "examplePinyin": "Tā de shǒu shang yǒu xiě.",
@@ -8181,7 +8181,7 @@
     {
       "level": 4,
       "hanzi": "西红柿",
-      "pinyin": "xīhóngshì",
+      "pinyin": "xī hóng shì",
       "tones": "1 2 4",
       "meaning": "tomato",
       "exampleChinese": "西红柿是红的。",
@@ -8221,7 +8221,7 @@
     {
       "level": 4,
       "hanzi": "性别",
-      "pinyin": "xìngbié",
+      "pinyin": "xìng bié",
       "tones": "4 2",
       "meaning": "gender; sex; sexual distinction",
       "exampleChinese": "嫌疑犯目前性别不明。",
@@ -8231,7 +8231,7 @@
     {
       "level": 4,
       "hanzi": "兴奋",
-      "pinyin": "xīngfèn",
+      "pinyin": "xīng fèn",
       "tones": "1 4",
       "meaning": "excitement; be excited",
       "exampleChinese": "他们非常兴奋。",
@@ -8241,7 +8241,7 @@
     {
       "level": 4,
       "hanzi": "幸福",
-      "pinyin": "xìngfú",
+      "pinyin": "xìng fú",
       "tones": "4 2",
       "meaning": "happy; blessed; fortunate",
       "exampleChinese": "祝您阖家幸福！",
@@ -8251,7 +8251,7 @@
     {
       "level": 4,
       "hanzi": "性格",
-      "pinyin": "xìnggé",
+      "pinyin": "xìng gé",
       "tones": "4 2",
       "meaning": "nature; personality; temperament",
       "exampleChinese": "科学上，血型和性格的关联性没有被证明。",
@@ -8261,8 +8261,8 @@
     {
       "level": 4,
       "hanzi": "星星",
-      "pinyin": "xīngxing",
-      "tones": "1 5",
+      "pinyin": "xīng xīng",
+      "tones": "1 1",
       "meaning": "(coll.) a star; the stars in the sky",
       "exampleChinese": "这是本关于星星的书。",
       "examplePinyin": "Zhè shì běn guānyú xīngxing de shū.",
@@ -8271,7 +8271,7 @@
     {
       "level": 4,
       "hanzi": "信号",
-      "pinyin": "xìnhào",
+      "pinyin": "xìn hào",
       "tones": "4 4",
       "meaning": "signal",
       "exampleChinese": "在第一个信号灯处右转。",
@@ -8281,7 +8281,7 @@
     {
       "level": 4,
       "hanzi": "辛苦",
-      "pinyin": "xīnkǔ",
+      "pinyin": "xīn kǔ",
       "tones": "1 3",
       "meaning": "hard; exhausting; toilsome",
       "exampleChinese": "大家辛苦了！",
@@ -8291,7 +8291,7 @@
     {
       "level": 4,
       "hanzi": "心情",
-      "pinyin": "xīnqíng",
+      "pinyin": "xīn qíng",
       "tones": "1 2",
       "meaning": "mood; state of mind",
       "exampleChinese": "她心情不好。",
@@ -8301,7 +8301,7 @@
     {
       "level": 4,
       "hanzi": "信息",
-      "pinyin": "xìnxī",
+      "pinyin": "xìn xī",
       "tones": "4 1",
       "meaning": "information; news; message",
       "exampleChinese": "我们想要更多信息。",
@@ -8311,7 +8311,7 @@
     {
       "level": 4,
       "hanzi": "信心",
-      "pinyin": "xìnxīn",
+      "pinyin": "xìn xīn",
       "tones": "4 1",
       "meaning": "confidence; faith (in sb. or sth.)",
       "exampleChinese": "他失却了信心。",
@@ -8331,7 +8331,7 @@
     {
       "level": 4,
       "hanzi": "兄弟",
-      "pinyin": "xiōngdì",
+      "pinyin": "xiōng dì",
       "tones": "1 4",
       "meaning": "brothers; younger brother; I, me (humble term used by men in public speech)",
       "exampleChinese": "我有兄弟。",
@@ -8351,7 +8351,7 @@
     {
       "level": 4,
       "hanzi": "修理",
-      "pinyin": "xiūlǐ",
+      "pinyin": "xiū lǐ",
       "tones": "1 3",
       "meaning": "to repair; perform maintenance; to overhaul",
       "exampleChinese": "它需要修理。",
@@ -8361,7 +8361,7 @@
     {
       "level": 4,
       "hanzi": "细心",
-      "pinyin": "xìxīn",
+      "pinyin": "xì xīn",
       "tones": "4 1",
       "meaning": "meticulous; careful; attentive",
       "exampleChinese": "",
@@ -8371,7 +8371,7 @@
     {
       "level": 4,
       "hanzi": "吸引",
-      "pinyin": "xīyǐn",
+      "pinyin": "xī yǐn",
       "tones": "1 3",
       "meaning": "attract (interest, investment, etc.)",
       "exampleChinese": "他被那个女人吸引住了。",
@@ -8381,7 +8381,7 @@
     {
       "level": 4,
       "hanzi": "许多",
-      "pinyin": "xǔduō",
+      "pinyin": "xǔ duō",
       "tones": "3 1",
       "meaning": "many; a lot; much",
       "exampleChinese": "你有许多书。",
@@ -8391,7 +8391,7 @@
     {
       "level": 4,
       "hanzi": "学费",
-      "pinyin": "xuéfèi",
+      "pinyin": "xué fèi",
       "tones": "2 4",
       "meaning": "tuition fee; tuition",
       "exampleChinese": "开学前，学生要缴纳学费。",
@@ -8401,7 +8401,7 @@
     {
       "level": 4,
       "hanzi": "学院",
-      "pinyin": "xuéyuàn",
+      "pinyin": "xué yuàn",
       "tones": "2 4",
       "meaning": "college; educational institute; school",
       "exampleChinese": "她在外语学院学习汉语。",
@@ -8421,7 +8421,7 @@
     {
       "level": 4,
       "hanzi": "牙膏",
-      "pinyin": "yágāo",
+      "pinyin": "yá gāo",
       "tones": "2 1",
       "meaning": "toothpaste",
       "exampleChinese": "在哪儿我能找到牙膏？",
@@ -8431,7 +8431,7 @@
     {
       "level": 4,
       "hanzi": "压力",
-      "pinyin": "yālì",
+      "pinyin": "yā lì",
       "tones": "1 4",
       "meaning": "pressure; stress",
       "exampleChinese": "我最近压力有点大。",
@@ -8471,7 +8471,7 @@
     {
       "level": 4,
       "hanzi": "演唱",
-      "pinyin": "yǎnchàng",
+      "pinyin": "yǎn chàng",
       "tones": "3 4",
       "meaning": "to sing (for an audience); vocal performance",
       "exampleChinese": "汤姆今晚会去演唱会。",
@@ -8481,7 +8481,7 @@
     {
       "level": 4,
       "hanzi": "演出",
-      "pinyin": "yǎnchū",
+      "pinyin": "yǎn chū",
       "tones": "3 1",
       "meaning": "to act (in a play); to perform; to put on a show",
       "exampleChinese": "演出什么时候开始？",
@@ -8491,7 +8491,7 @@
     {
       "level": 4,
       "hanzi": "养成",
-      "pinyin": "yǎngchéng",
+      "pinyin": "yǎng chéng",
       "tones": "3 2",
       "meaning": "cultivate; acquire; to form",
       "exampleChinese": "你们该养成使用字典的习惯。",
@@ -8501,7 +8501,7 @@
     {
       "level": 4,
       "hanzi": "严格",
-      "pinyin": "yángé",
+      "pinyin": "yán gé",
       "tones": "2 2",
       "meaning": "strict; stringent; tight",
       "exampleChinese": "他对自己的孩子很严格。",
@@ -8511,7 +8511,7 @@
     {
       "level": 4,
       "hanzi": "阳光",
-      "pinyin": "yángguāng",
+      "pinyin": "yáng guāng",
       "tones": "2 1",
       "meaning": "sunshine; sunlight",
       "exampleChinese": "虽然有阳光照射，但还是很冷。",
@@ -8521,7 +8521,7 @@
     {
       "level": 4,
       "hanzi": "样子",
-      "pinyin": "yàngzi",
+      "pinyin": "yàng zi",
       "tones": "4 5",
       "meaning": "manner; air; appearance",
       "exampleChinese": "我知道他的样子，但不知道他的名字。",
@@ -8531,7 +8531,7 @@
     {
       "level": 4,
       "hanzi": "眼镜",
-      "pinyin": "yǎnjìng",
+      "pinyin": "yǎn jìng",
       "tones": "3 4",
       "meaning": "glasses; spectacles",
       "exampleChinese": "我的眼镜在哪里？",
@@ -8541,7 +8541,7 @@
     {
       "level": 4,
       "hanzi": "研究",
-      "pinyin": "yánjiū",
+      "pinyin": "yán jiū",
       "tones": "2 1",
       "meaning": "to study; to research",
       "exampleChinese": "他研究了十年。",
@@ -8551,7 +8551,7 @@
     {
       "level": 4,
       "hanzi": "研究生",
-      "pinyin": "yánjiūshēng",
+      "pinyin": "yán jiū shēng",
       "tones": "2 1 1",
       "meaning": "graduate student; postgraduate student; research student",
       "exampleChinese": "",
@@ -8561,7 +8561,7 @@
     {
       "level": 4,
       "hanzi": "眼前",
-      "pinyin": "yǎnqián",
+      "pinyin": "yǎn qián",
       "tones": "3 2",
       "meaning": "before one's eyes; now; at present",
       "exampleChinese": "元旦就在眼前。",
@@ -8571,7 +8571,7 @@
     {
       "level": 4,
       "hanzi": "演员",
-      "pinyin": "yǎnyuán",
+      "pinyin": "yǎn yuán",
       "tones": "3 2",
       "meaning": "actor or actress; performer",
       "exampleChinese": "她穿得像个演员。",
@@ -8581,7 +8581,7 @@
     {
       "level": 4,
       "hanzi": "严重",
-      "pinyin": "yánzhòng",
+      "pinyin": "yán zhòng",
       "tones": "2 4",
       "meaning": "grave; serious; critical",
       "exampleChinese": "严重吗？",
@@ -8591,7 +8591,7 @@
     {
       "level": 4,
       "hanzi": "邀请",
-      "pinyin": "yāoqǐng",
+      "pinyin": "yāo qǐng",
       "tones": "1 3",
       "meaning": "to invite",
       "exampleChinese": "你没受到邀请。",
@@ -8601,7 +8601,7 @@
     {
       "level": 4,
       "hanzi": "钥匙",
-      "pinyin": "yàoshi",
+      "pinyin": "yào shi",
       "tones": "4 5",
       "meaning": "key",
       "exampleChinese": "我钥匙丢了。",
@@ -8611,8 +8611,8 @@
     {
       "level": 4,
       "hanzi": "要是",
-      "pinyin": "yàoshi",
-      "tones": "4 5",
+      "pinyin": "yào shì",
+      "tones": "4 4",
       "meaning": "if; suppose; in case",
       "exampleChinese": "要是能去日本就好了。",
       "examplePinyin": "Yàoshi néng qù Rìběn jiù hǎo le.",
@@ -8621,7 +8621,7 @@
     {
       "level": 4,
       "hanzi": "亚洲",
-      "pinyin": "Yàzhōu",
+      "pinyin": "yà zhōu",
       "tones": "4 1",
       "meaning": "Asia",
       "exampleChinese": "日本在亚洲。",
@@ -8641,7 +8641,7 @@
     {
       "level": 4,
       "hanzi": "夜晚",
-      "pinyin": "yèwǎn",
+      "pinyin": "yè wǎn",
       "tones": "4 3",
       "meaning": "night",
       "exampleChinese": "夜晚很冷。",
@@ -8651,7 +8651,7 @@
     {
       "level": 4,
       "hanzi": "也许",
-      "pinyin": "yěxǔ",
+      "pinyin": "yě xǔ",
       "tones": "3 3",
       "meaning": "perhaps; probably; maybe",
       "exampleChinese": "也许下一次吧。",
@@ -8661,7 +8661,7 @@
     {
       "level": 4,
       "hanzi": "叶子",
-      "pinyin": "yèzi",
+      "pinyin": "yè zi",
       "tones": "4 5",
       "meaning": "leaves",
       "exampleChinese": "叶子落了。",
@@ -8681,7 +8681,7 @@
     {
       "level": 4,
       "hanzi": "意见",
-      "pinyin": "yìjiàn",
+      "pinyin": "yì jiàn",
       "tones": "4 4",
       "meaning": "opinion; view; suggestion",
       "exampleChinese": "我需要你的意见。",
@@ -8691,7 +8691,7 @@
     {
       "level": 4,
       "hanzi": "因此",
-      "pinyin": "yīncǐ",
+      "pinyin": "yīn cǐ",
       "tones": "1 3",
       "meaning": "therefore; thus; that is why",
       "exampleChinese": "下雨，因此比赛延期了。",
@@ -8701,7 +8701,7 @@
     {
       "level": 4,
       "hanzi": "以内",
-      "pinyin": "yǐnèi",
+      "pinyin": "yǐ nèi",
       "tones": "3 4",
       "meaning": "within; less than",
       "exampleChinese": "",
@@ -8721,7 +8721,7 @@
     {
       "level": 4,
       "hanzi": "赢得",
-      "pinyin": "yíngdé",
+      "pinyin": "yíng dé",
       "tones": "2 2",
       "meaning": "to win; to gain",
       "exampleChinese": "他赢得一切了。",
@@ -8731,7 +8731,7 @@
     {
       "level": 4,
       "hanzi": "应聘",
-      "pinyin": "yìngpìn",
+      "pinyin": "yìng pìn",
       "tones": "4 4",
       "meaning": "accept a job offer; to apply for a job",
       "exampleChinese": "她到一家著名的公司应聘。",
@@ -8741,7 +8741,7 @@
     {
       "level": 4,
       "hanzi": "引起",
-      "pinyin": "yǐnqǐ",
+      "pinyin": "yǐn qǐ",
       "tones": "3 3",
       "meaning": "give rise to; lead to; to cause",
       "exampleChinese": "汤姆只是想引起你的注意。",
@@ -8751,7 +8751,7 @@
     {
       "level": 4,
       "hanzi": "印象",
-      "pinyin": "yìnxiàng",
+      "pinyin": "yìn xiàng",
       "tones": "4 4",
       "meaning": "impression",
       "exampleChinese": "第一印象很重要。",
@@ -8761,7 +8761,7 @@
     {
       "level": 4,
       "hanzi": "一切",
-      "pinyin": "yīqiè",
+      "pinyin": "yī qiè",
       "tones": "1 4",
       "meaning": "all; every; everything",
       "exampleChinese": "一切正常。",
@@ -8771,8 +8771,8 @@
     {
       "level": 4,
       "hanzi": "一生",
-      "pinyin": "yìshēng",
-      "tones": "4 1",
+      "pinyin": "yī shēng",
+      "tones": "1 1",
       "meaning": "all one's life; throughout one's life",
       "exampleChinese": "你想如何过完一生？",
       "examplePinyin": "Nǐ xiǎng rúhé guò wán yīshēng?",
@@ -8781,7 +8781,7 @@
     {
       "level": 4,
       "hanzi": "艺术",
-      "pinyin": "yìshù",
+      "pinyin": "yì shù",
       "tones": "4 4",
       "meaning": "art",
       "exampleChinese": "他们都是艺术家。",
@@ -8791,7 +8791,7 @@
     {
       "level": 4,
       "hanzi": "勇敢",
-      "pinyin": "yǒnggǎn",
+      "pinyin": "yǒng gǎn",
       "tones": "3 3",
       "meaning": "brave; courageous",
       "exampleChinese": "他很勇敢。",
@@ -8801,7 +8801,7 @@
     {
       "level": 4,
       "hanzi": "用来",
-      "pinyin": "yònglái",
+      "pinyin": "yòng lái",
       "tones": "4 2",
       "meaning": "to be used for",
       "exampleChinese": "那种鞋子用来登山是不行的。",
@@ -8811,7 +8811,7 @@
     {
       "level": 4,
       "hanzi": "用于",
-      "pinyin": "yòngyú",
+      "pinyin": "yòng yú",
       "tones": "4 2",
       "meaning": "to use in; to use on; to use for",
       "exampleChinese": "",
@@ -8821,7 +8821,7 @@
     {
       "level": 4,
       "hanzi": "永远",
-      "pinyin": "yǒngyuǎn",
+      "pinyin": "yǒng yuǎn",
       "tones": "3 3",
       "meaning": "forever; eternal; always",
       "exampleChinese": "永远不要说永远。",
@@ -8851,7 +8851,7 @@
     {
       "level": 4,
       "hanzi": "优点",
-      "pinyin": "yōudiǎn",
+      "pinyin": "yōu diǎn",
       "tones": "1 3",
       "meaning": "merit; good point; a strength",
       "exampleChinese": "你们的优点和缺点是什么？",
@@ -8861,7 +8861,7 @@
     {
       "level": 4,
       "hanzi": "友好",
-      "pinyin": "yǒuhǎo",
+      "pinyin": "yǒu hǎo",
       "tones": "3 3",
       "meaning": "friendly (relations); close friends",
       "exampleChinese": "你和他都很友好 。",
@@ -8871,7 +8871,7 @@
     {
       "level": 4,
       "hanzi": "幽默",
-      "pinyin": "yōumò",
+      "pinyin": "yōu mò",
       "tones": "1 4",
       "meaning": "humorous",
       "exampleChinese": "你很有幽默感。",
@@ -8881,7 +8881,7 @@
     {
       "level": 4,
       "hanzi": "尤其",
-      "pinyin": "yóuqí",
+      "pinyin": "yóu qí",
       "tones": "2 2",
       "meaning": "especially; particularly",
       "exampleChinese": "尤其是要有耐心。",
@@ -8891,7 +8891,7 @@
     {
       "level": 4,
       "hanzi": "友情",
-      "pinyin": "yǒuqíng",
+      "pinyin": "yǒu qíng",
       "tones": "3 2",
       "meaning": "friendly feelings; friendship",
       "exampleChinese": "还有什么比友情更好呢？",
@@ -8901,7 +8901,7 @@
     {
       "level": 4,
       "hanzi": "有趣",
-      "pinyin": "yǒuqù",
+      "pinyin": "yǒu qù",
       "tones": "3 4",
       "meaning": "interesting; fascinating; amusing",
       "exampleChinese": "那真有趣。",
@@ -8911,7 +8911,7 @@
     {
       "level": 4,
       "hanzi": "游玩",
-      "pinyin": "yóuwán",
+      "pinyin": "yóu wán",
       "tones": "2 2",
       "meaning": "to amuse oneself; to have fun; to go sightseeing",
       "exampleChinese": "她工作之余顺便在巴黎游玩。",
@@ -8921,7 +8921,7 @@
     {
       "level": 4,
       "hanzi": "有效",
-      "pinyin": "yǒuxiào",
+      "pinyin": "yǒu xiào",
       "tones": "3 4",
       "meaning": "effective; in effect; valid",
       "exampleChinese": "这张票三日有效。",
@@ -8931,7 +8931,7 @@
     {
       "level": 4,
       "hanzi": "优秀",
-      "pinyin": "yōuxiù",
+      "pinyin": "yōu xiù",
       "tones": "1 4",
       "meaning": "outstanding; excellent",
       "exampleChinese": "你是个优秀的记者。",
@@ -8941,7 +8941,7 @@
     {
       "level": 4,
       "hanzi": "友谊",
-      "pinyin": "yǒuyì",
+      "pinyin": "yǒu yì",
       "tones": "3 4",
       "meaning": "friendship; companionship",
       "exampleChinese": "友谊紧紧联系着我们。",
@@ -8951,7 +8951,7 @@
     {
       "level": 4,
       "hanzi": "由于",
-      "pinyin": "yóuyú",
+      "pinyin": "yóu yú",
       "tones": "2 2",
       "meaning": "due to; owing to; as a result of",
       "exampleChinese": "由于我生病了，我便没去上学。",
@@ -8961,7 +8961,7 @@
     {
       "level": 4,
       "hanzi": "有着",
-      "pinyin": "yǒuzhe",
+      "pinyin": "yǒu zhe",
       "tones": "3 5",
       "meaning": "to have; to possess",
       "exampleChinese": "你有着漂亮的腿。",
@@ -8981,7 +8981,7 @@
     {
       "level": 4,
       "hanzi": "原来",
-      "pinyin": "yuánlái",
+      "pinyin": "yuán lái",
       "tones": "2 2",
       "meaning": "original; former; as it turns out",
       "exampleChinese": "这是我原来的学校。",
@@ -8991,7 +8991,7 @@
     {
       "level": 4,
       "hanzi": "远离",
-      "pinyin": "yuǎnlí",
+      "pinyin": "yuǎn lí",
       "tones": "3 2",
       "meaning": "to be far from; to keep away from",
       "exampleChinese": "儿童应该远离河流。有危险。",
@@ -9001,7 +9001,7 @@
     {
       "level": 4,
       "hanzi": "原谅",
-      "pinyin": "yuánliàng",
+      "pinyin": "yuán liàng",
       "tones": "2 4",
       "meaning": "to excuse; forgive; to pardon",
       "exampleChinese": "请您原谅。",
@@ -9011,7 +9011,7 @@
     {
       "level": 4,
       "hanzi": "原因",
-      "pinyin": "yuányīn",
+      "pinyin": "yuán yīn",
       "tones": "2 1",
       "meaning": "cause; reason",
       "exampleChinese": "我明白原因。",
@@ -9021,7 +9021,7 @@
     {
       "level": 4,
       "hanzi": "院长",
-      "pinyin": "yuànzhǎng",
+      "pinyin": "yuàn zhǎng",
       "tones": "4 3",
       "meaning": "chair of a board; university president; college dean",
       "exampleChinese": "",
@@ -9031,7 +9031,7 @@
     {
       "level": 4,
       "hanzi": "院子",
-      "pinyin": "yuànzi",
+      "pinyin": "yuàn zi",
       "tones": "4 5",
       "meaning": "courtyard; garden; yard",
       "exampleChinese": "院子里的是狗屋。",
@@ -9051,8 +9051,8 @@
     {
       "level": 4,
       "hanzi": "月饼",
-      "pinyin": "yuèbing",
-      "tones": "4 5",
+      "pinyin": "yuè bǐng",
+      "tones": "4 3",
       "meaning": "mooncake (esp. for the Mid-Autumn Festival)",
       "exampleChinese": "中秋节我们吃月饼。",
       "examplePinyin": "Zhōngqiūjié wǒmen chī yuèbing.",
@@ -9061,7 +9061,7 @@
     {
       "level": 4,
       "hanzi": "阅读",
-      "pinyin": "yuèdú",
+      "pinyin": "yuè dú",
       "tones": "4 2",
       "meaning": "read; reading",
       "exampleChinese": "我喜欢阅读。",
@@ -9071,7 +9071,7 @@
     {
       "level": 4,
       "hanzi": "月份",
-      "pinyin": "yuèfèn",
+      "pinyin": "yuè fèn",
       "tones": "4 4",
       "meaning": "month",
       "exampleChinese": "8月份没课。",
@@ -9081,7 +9081,7 @@
     {
       "level": 4,
       "hanzi": "约会",
-      "pinyin": "yuēhuì",
+      "pinyin": "yuē huì",
       "tones": "1 4",
       "meaning": "appointment; engagement; date",
       "exampleChinese": "我打算今晚和她约会。",
@@ -9091,7 +9091,7 @@
     {
       "level": 4,
       "hanzi": "语法",
-      "pinyin": "yǔfǎ",
+      "pinyin": "yǔ fǎ",
       "tones": "3 3",
       "meaning": "grammar",
       "exampleChinese": "语法是很复杂的。",
@@ -9101,7 +9101,7 @@
     {
       "level": 4,
       "hanzi": "愉快",
-      "pinyin": "yúkuài",
+      "pinyin": "yú kuài",
       "tones": "2 4",
       "meaning": "happy; cheerful; delightful",
       "exampleChinese": "飞行愉快！",
@@ -9121,7 +9121,7 @@
     {
       "level": 4,
       "hanzi": "允许",
-      "pinyin": "yǔnxǔ",
+      "pinyin": "yǔn xǔ",
       "tones": "3 3",
       "meaning": "to permit; allow",
       "exampleChinese": "我不允许。",
@@ -9131,7 +9131,7 @@
     {
       "level": 4,
       "hanzi": "于是",
-      "pinyin": "yúshì",
+      "pinyin": "yú shì",
       "tones": "2 4",
       "meaning": "as a result; thus; therefore",
       "exampleChinese": "他完成了工作，于是回家了。",
@@ -9141,7 +9141,7 @@
     {
       "level": 4,
       "hanzi": "预习",
-      "pinyin": "yùxí",
+      "pinyin": "yù xí",
       "tones": "4 2",
       "meaning": "(of students) prepare a lesson before class; preview",
       "exampleChinese": "你预习了吗？",
@@ -9151,7 +9151,7 @@
     {
       "level": 4,
       "hanzi": "再次",
-      "pinyin": "zàicì",
+      "pinyin": "zài cì",
       "tones": "4 4",
       "meaning": "once more; once again",
       "exampleChinese": "我希望再次见到它。",
@@ -9161,7 +9161,7 @@
     {
       "level": 4,
       "hanzi": "再说",
-      "pinyin": "zàishuō",
+      "pinyin": "zài shuō",
       "tones": "4 1",
       "meaning": "to say again; to put off a discussion until later; moreover",
       "exampleChinese": "我不会再说了。",
@@ -9171,7 +9171,7 @@
     {
       "level": 4,
       "hanzi": "暂时",
-      "pinyin": "zànshí",
+      "pinyin": "zàn shí",
       "tones": "4 2",
       "meaning": "temporary; transient; for the moment",
       "exampleChinese": "他们说情况只是暂时的。",
@@ -9181,7 +9181,7 @@
     {
       "level": 4,
       "hanzi": "暂停",
-      "pinyin": "zàntíng",
+      "pinyin": "zàn tíng",
       "tones": "4 2",
       "meaning": "to suspend; time-out (e.g. in sports); stoppage",
       "exampleChinese": "",
@@ -9191,7 +9191,7 @@
     {
       "level": 4,
       "hanzi": "早餐",
-      "pinyin": "zǎocān",
+      "pinyin": "zǎo cān",
       "tones": "3 1",
       "meaning": "breakfast",
       "exampleChinese": "你早餐吃什么？",
@@ -9201,8 +9201,8 @@
     {
       "level": 4,
       "hanzi": "早晨",
-      "pinyin": "zǎochen",
-      "tones": "3 5",
+      "pinyin": "zǎo chén",
+      "tones": "3 2",
       "meaning": "early morning; also pr.",
       "exampleChinese": "今天早晨被头给疼醒了。",
       "examplePinyin": "Jīntiān zǎochen bèi tóu gěi téng xǐng le.",
@@ -9211,7 +9211,7 @@
     {
       "level": 4,
       "hanzi": "杂志",
-      "pinyin": "zázhì",
+      "pinyin": "zá zhì",
       "tones": "2 4",
       "meaning": "magazine",
       "exampleChinese": "那家店卖报纸和杂志。",
@@ -9221,7 +9221,7 @@
     {
       "level": 4,
       "hanzi": "增加",
-      "pinyin": "zēngjiā",
+      "pinyin": "zēng jiā",
       "tones": "1 1",
       "meaning": "to increase; to raise; add",
       "exampleChinese": "出国的人数一直在增加。",
@@ -9231,7 +9231,7 @@
     {
       "level": 4,
       "hanzi": "增长",
-      "pinyin": "zēngzhǎng",
+      "pinyin": "zēng zhǎng",
       "tones": "1 3",
       "meaning": "to grow; to increase",
       "exampleChinese": "汽车的数量在增长。",
@@ -9241,7 +9241,7 @@
     {
       "level": 4,
       "hanzi": "责任",
-      "pinyin": "zérèn",
+      "pinyin": "zé rèn",
       "tones": "2 4",
       "meaning": "responsibility; blame; duty",
       "exampleChinese": "我对此负有责任。",
@@ -9251,8 +9251,8 @@
     {
       "level": 4,
       "hanzi": "着",
-      "pinyin": "zháo",
-      "tones": "2",
+      "pinyin": "zhe",
+      "tones": "5",
       "meaning": "to touch; to come in contact with; to feel",
       "exampleChinese": "别着急，慢慢来。",
       "examplePinyin": "Bié zháojí, mànmàn lái.",
@@ -9261,7 +9261,7 @@
     {
       "level": 4,
       "hanzi": "着火",
-      "pinyin": "zháohuǒ",
+      "pinyin": "zháo huǒ",
       "tones": "2 3",
       "meaning": "to catch fire",
       "exampleChinese": "房子着火了。",
@@ -9271,7 +9271,7 @@
     {
       "level": 4,
       "hanzi": "招聘",
-      "pinyin": "zhāopìn",
+      "pinyin": "zhāo pìn",
       "tones": "1 4",
       "meaning": "recruitment; take job applications for a job",
       "exampleChinese": "他想招聘新员工。",
@@ -9311,7 +9311,7 @@
     {
       "level": 4,
       "hanzi": "正常",
-      "pinyin": "zhèngcháng",
+      "pinyin": "zhèng cháng",
       "tones": "4 2",
       "meaning": "normal; regular; ordinary",
       "exampleChinese": "很正常。",
@@ -9321,7 +9321,7 @@
     {
       "level": 4,
       "hanzi": "整个",
-      "pinyin": "zhěnggè",
+      "pinyin": "zhěng gè",
       "tones": "3 4",
       "meaning": "whole; entire; total",
       "exampleChinese": "他把整个苹果都吃了。",
@@ -9331,7 +9331,7 @@
     {
       "level": 4,
       "hanzi": "正好",
-      "pinyin": "zhènghǎo",
+      "pinyin": "zhèng hǎo",
       "tones": "4 3",
       "meaning": "just (in time); just right; just enough",
       "exampleChinese": "正好那个时候，公交车停下来了。",
@@ -9341,7 +9341,7 @@
     {
       "level": 4,
       "hanzi": "证件",
-      "pinyin": "zhèngjiàn",
+      "pinyin": "zhèng jiàn",
       "tones": "4 4",
       "meaning": "certificate; papers; credentials",
       "exampleChinese": "我的证件丢了。",
@@ -9351,7 +9351,7 @@
     {
       "level": 4,
       "hanzi": "整理",
-      "pinyin": "zhěnglǐ",
+      "pinyin": "zhěng lǐ",
       "tones": "3 3",
       "meaning": "put in order; arrange; straighten up",
       "exampleChinese": "妈妈在整理房间。",
@@ -9361,7 +9361,7 @@
     {
       "level": 4,
       "hanzi": "证明",
-      "pinyin": "zhèngmíng",
+      "pinyin": "zhèng míng",
       "tones": "4 2",
       "meaning": "proof; testify; confirm",
       "exampleChinese": "你无法证明。",
@@ -9371,7 +9371,7 @@
     {
       "level": 4,
       "hanzi": "正确",
-      "pinyin": "zhèngquè",
+      "pinyin": "zhèng què",
       "tones": "4 4",
       "meaning": "correct; proper",
       "exampleChinese": "你知道我是正确的。",
@@ -9381,7 +9381,7 @@
     {
       "level": 4,
       "hanzi": "正式",
-      "pinyin": "zhèngshì",
+      "pinyin": "zhèng shì",
       "tones": "4 4",
       "meaning": "formal; official",
       "exampleChinese": "你没必要那么正式。",
@@ -9391,7 +9391,7 @@
     {
       "level": 4,
       "hanzi": "真正",
-      "pinyin": "zhēnzhèng",
+      "pinyin": "zhēn zhèng",
       "tones": "1 4",
       "meaning": "genuine; real; true",
       "exampleChinese": "可那不是真正的问题所在。",
@@ -9431,7 +9431,7 @@
     {
       "level": 4,
       "hanzi": "支持",
-      "pinyin": "zhīchí",
+      "pinyin": "zhī chí",
       "tones": "1 2",
       "meaning": "sustain; hold out; support",
       "exampleChinese": "没人支持她。",
@@ -9441,7 +9441,7 @@
     {
       "level": 4,
       "hanzi": "指出",
-      "pinyin": "zhǐchū",
+      "pinyin": "zhǐ chū",
       "tones": "3 1",
       "meaning": "to indicate; to point out",
       "exampleChinese": "老师指出了我作文里的错误。",
@@ -9451,7 +9451,7 @@
     {
       "level": 4,
       "hanzi": "值得",
-      "pinyin": "zhíde",
+      "pinyin": "zhí de",
       "tones": "2 5",
       "meaning": "be worth; deserve",
       "exampleChinese": "这真的值得吗？",
@@ -9461,7 +9461,7 @@
     {
       "level": 4,
       "hanzi": "支付",
-      "pinyin": "zhīfù",
+      "pinyin": "zhī fù",
       "tones": "1 4",
       "meaning": "to pay (money)",
       "exampleChinese": "我想用信用卡支付。",
@@ -9471,7 +9471,7 @@
     {
       "level": 4,
       "hanzi": "只好",
-      "pinyin": "zhǐhǎo",
+      "pinyin": "zhǐ hǎo",
       "tones": "3 3",
       "meaning": "have to; be forced to",
       "exampleChinese": "昨天太冷了，我只好待在家里。",
@@ -9481,7 +9481,7 @@
     {
       "level": 4,
       "hanzi": "之后",
-      "pinyin": "zhīhòu",
+      "pinyin": "zhī hòu",
       "tones": "1 4",
       "meaning": "after; behind; (at the beginning of a sentence) afterwards",
       "exampleChinese": "我之后再考虑。",
@@ -9491,7 +9491,7 @@
     {
       "level": 4,
       "hanzi": "之间",
-      "pinyin": "zhījiān",
+      "pinyin": "zhī jiān",
       "tones": "1 1",
       "meaning": "(after a noun) between; among; amid",
       "exampleChinese": "我们之间肯定有误会。",
@@ -9501,7 +9501,7 @@
     {
       "level": 4,
       "hanzi": "直接",
-      "pinyin": "zhíjiē",
+      "pinyin": "zhí jiē",
       "tones": "2 1",
       "meaning": "direct; immediate",
       "exampleChinese": "直接回家。",
@@ -9511,7 +9511,7 @@
     {
       "level": 4,
       "hanzi": "纸巾",
-      "pinyin": "zhǐjīn",
+      "pinyin": "zhǐ jīn",
       "tones": "3 1",
       "meaning": "paper towel; napkin; facial tissue",
       "exampleChinese": "用纸巾把那口锅擦干。",
@@ -9521,7 +9521,7 @@
     {
       "level": 4,
       "hanzi": "质量",
-      "pinyin": "zhìliàng",
+      "pinyin": "zhì liàng",
       "tones": "4 4",
       "meaning": "quality; mass (physics)",
       "exampleChinese": "数量不如质量。",
@@ -9531,7 +9531,7 @@
     {
       "level": 4,
       "hanzi": "之前",
-      "pinyin": "zhīqián",
+      "pinyin": "zhī qián",
       "tones": "1 2",
       "meaning": "before; prior to; ago",
       "exampleChinese": "之前你在哪里？",
@@ -9541,7 +9541,7 @@
     {
       "level": 4,
       "hanzi": "至少",
-      "pinyin": "zhìshǎo",
+      "pinyin": "zhì shǎo",
       "tones": "4 3",
       "meaning": "at least; (to say the) least",
       "exampleChinese": "它至少要花五美元。",
@@ -9551,8 +9551,8 @@
     {
       "level": 4,
       "hanzi": "知识",
-      "pinyin": "zhīshi",
-      "tones": "1 5",
+      "pinyin": "zhī shí",
+      "tones": "1 2",
       "meaning": "knowledge; intellectual",
       "exampleChinese": "知识就是力量。",
       "examplePinyin": "Zhīshi jiùshì lìliang.",
@@ -9561,7 +9561,7 @@
     {
       "level": 4,
       "hanzi": "植物",
-      "pinyin": "zhíwù",
+      "pinyin": "zhí wù",
       "tones": "2 4",
       "meaning": "plant; botanical; vegetation",
       "exampleChinese": "星期天我们去植物园看花吧。",
@@ -9571,7 +9571,7 @@
     {
       "level": 4,
       "hanzi": "职业",
-      "pinyin": "zhíyè",
+      "pinyin": "zhí yè",
       "tones": "2 4",
       "meaning": "profession; occupation",
       "exampleChinese": "他的职业是医生。",
@@ -9581,7 +9581,7 @@
     {
       "level": 4,
       "hanzi": "之中",
-      "pinyin": "zhīzhōng",
+      "pinyin": "zhī zhōng",
       "tones": "1 1",
       "meaning": "inside; among; in the midst of (doing sth)",
       "exampleChinese": "你处于危险之中。",
@@ -9601,8 +9601,8 @@
     {
       "level": 4,
       "hanzi": "种",
-      "pinyin": "zhòng",
-      "tones": "4",
+      "pinyin": "zhǒng",
+      "tones": "3",
       "meaning": "to plant; to grow; to cultivate",
       "exampleChinese": "我买了好几种水果。",
       "examplePinyin": "Wǒ mǎile hǎo jǐ zhǒng shuǐguǒ.",
@@ -9611,7 +9611,7 @@
     {
       "level": 4,
       "hanzi": "中餐",
-      "pinyin": "zhōngcān",
+      "pinyin": "zhōng cān",
       "tones": "1 1",
       "meaning": "lunch; Chinese meal; Chinese food",
       "exampleChinese": "我们点了中餐。",
@@ -9621,7 +9621,7 @@
     {
       "level": 4,
       "hanzi": "重点",
-      "pinyin": "zhòngdiǎn",
+      "pinyin": "zhòng diǎn",
       "tones": "4 3",
       "meaning": "emphasis; main point",
       "exampleChinese": "我没有抓到他演讲的重点。",
@@ -9631,7 +9631,7 @@
     {
       "level": 4,
       "hanzi": "中年",
-      "pinyin": "zhōngnián",
+      "pinyin": "zhōng nián",
       "tones": "1 2",
       "meaning": "middle age",
       "exampleChinese": "",
@@ -9641,7 +9641,7 @@
     {
       "level": 4,
       "hanzi": "重视",
-      "pinyin": "zhòngshì",
+      "pinyin": "zhòng shì",
       "tones": "4 4",
       "meaning": "to value; take seriously",
       "exampleChinese": "公司很重视人才。",
@@ -9651,7 +9651,7 @@
     {
       "level": 4,
       "hanzi": "周围",
-      "pinyin": "zhōuwéi",
+      "pinyin": "zhōu wéi",
       "tones": "1 2",
       "meaning": "surroundings; vicinity; environment",
       "exampleChinese": "他住在公园周围的某个地方。",
@@ -9691,7 +9691,7 @@
     {
       "level": 4,
       "hanzi": "转发",
-      "pinyin": "zhuǎnfā",
+      "pinyin": "zhuǎn fā",
       "tones": "3 1",
       "meaning": "to transmit; to forward (mail, SMS, packets of data); to pass on",
       "exampleChinese": "",
@@ -9711,7 +9711,7 @@
     {
       "level": 4,
       "hanzi": "转机",
-      "pinyin": "zhuǎnjī",
+      "pinyin": "zhuǎn jī",
       "tones": "3 1",
       "meaning": "(to take) a turn for the better; to change planes",
       "exampleChinese": "我们在法兰克福转机。",
@@ -9721,7 +9721,7 @@
     {
       "level": 4,
       "hanzi": "专门",
-      "pinyin": "zhuānmén",
+      "pinyin": "zhuān mén",
       "tones": "1 2",
       "meaning": "specialized",
       "exampleChinese": "这辆车专门载运水果。",
@@ -9731,7 +9731,7 @@
     {
       "level": 4,
       "hanzi": "专业",
-      "pinyin": "zhuānyè",
+      "pinyin": "zhuān yè",
       "tones": "1 4",
       "meaning": "profession; specialized field of study; major",
       "exampleChinese": "你选好专业了吗",
@@ -9741,7 +9741,7 @@
     {
       "level": 4,
       "hanzi": "祝贺",
-      "pinyin": "zhùhè",
+      "pinyin": "zhù hè",
       "tones": "4 4",
       "meaning": "congratulate",
       "exampleChinese": "祝贺你。",
@@ -9751,7 +9751,7 @@
     {
       "level": 4,
       "hanzi": "著名",
-      "pinyin": "zhùmíng",
+      "pinyin": "zhù míng",
       "tones": "4 2",
       "meaning": "famous; well-known; celebration",
       "exampleChinese": "她是一个著名的歌手。",
@@ -9771,7 +9771,7 @@
     {
       "level": 4,
       "hanzi": "准确",
-      "pinyin": "zhǔnquè",
+      "pinyin": "zhǔn què",
       "tones": "3 4",
       "meaning": "accurate; precise",
       "exampleChinese": "准确性在计算中很重要。",
@@ -9781,7 +9781,7 @@
     {
       "level": 4,
       "hanzi": "准时",
-      "pinyin": "zhǔnshí",
+      "pinyin": "zhǔn shí",
       "tones": "3 2",
       "meaning": "punctually; on time",
       "exampleChinese": "他准时来了。",
@@ -9791,8 +9791,8 @@
     {
       "level": 4,
       "hanzi": "主意",
-      "pinyin": "zhǔyi",
-      "tones": "3 5",
+      "pinyin": "zhǔ yì",
+      "tones": "3 4",
       "meaning": "plan; idea; decision",
       "exampleChinese": "我没主意了。",
       "examplePinyin": "Wǒ méi zhǔyi le.",
@@ -9811,7 +9811,7 @@
     {
       "level": 4,
       "hanzi": "资料",
-      "pinyin": "zīliào",
+      "pinyin": "zī liào",
       "tones": "1 4",
       "meaning": "material; resources; data",
       "exampleChinese": "学校有一个声像资料室。",
@@ -9821,7 +9821,7 @@
     {
       "level": 4,
       "hanzi": "自然",
-      "pinyin": "zìrán",
+      "pinyin": "zì rán",
       "tones": "4 2",
       "meaning": "nature; natural",
       "exampleChinese": "你的头发自然发色是什么颜色？",
@@ -9831,7 +9831,7 @@
     {
       "level": 4,
       "hanzi": "自习",
-      "pinyin": "zìxí",
+      "pinyin": "zì xí",
       "tones": "4 2",
       "meaning": "to study in one's free time; individual study; to study outside of class time (reviewing one's lessons)",
       "exampleChinese": "",
@@ -9841,7 +9841,7 @@
     {
       "level": 4,
       "hanzi": "仔细",
-      "pinyin": "zǐxì",
+      "pinyin": "zǐ xì",
       "tones": "3 4",
       "meaning": "careful; attentive; cautious",
       "exampleChinese": "仔细听着。",
@@ -9851,7 +9851,7 @@
     {
       "level": 4,
       "hanzi": "自信",
-      "pinyin": "zìxìn",
+      "pinyin": "zì xìn",
       "tones": "4 4",
       "meaning": "self-confidence",
       "exampleChinese": "你必须得自信。",
@@ -9861,7 +9861,7 @@
     {
       "level": 4,
       "hanzi": "自学",
-      "pinyin": "zìxué",
+      "pinyin": "zì xué",
       "tones": "4 2",
       "meaning": "self-study; to study on one's own",
       "exampleChinese": "",
@@ -9871,7 +9871,7 @@
     {
       "level": 4,
       "hanzi": "总结",
-      "pinyin": "zǒngjié",
+      "pinyin": "zǒng jié",
       "tones": "3 2",
       "meaning": "summarize; conclude",
       "exampleChinese": "主任总结了发言。",
@@ -9901,7 +9901,7 @@
     {
       "level": 4,
       "hanzi": "最终",
-      "pinyin": "zuìzhōng",
+      "pinyin": "zuì zhōng",
       "tones": "4 1",
       "meaning": "final; ultimate",
       "exampleChinese": "最终，他来了。",
@@ -9911,7 +9911,7 @@
     {
       "level": 4,
       "hanzi": "尊重",
-      "pinyin": "zūnzhòng",
+      "pinyin": "zūn zhòng",
       "tones": "1 4",
       "meaning": "esteem; to respect; to value",
       "exampleChinese": "他的行为值得尊重。",
@@ -9931,7 +9931,7 @@
     {
       "level": 4,
       "hanzi": "做法",
-      "pinyin": "zuòfǎ",
+      "pinyin": "zuò fǎ",
       "tones": "4 3",
       "meaning": "way of handling sth; method for making; work method",
       "exampleChinese": "请问鸡蛋要什么做法？",
@@ -9941,7 +9941,7 @@
     {
       "level": 4,
       "hanzi": "作家",
-      "pinyin": "zuòjiā",
+      "pinyin": "zuò jiā",
       "tones": "4 1",
       "meaning": "author; writer",
       "exampleChinese": "他是作家。",
@@ -9951,7 +9951,7 @@
     {
       "level": 4,
       "hanzi": "做梦",
-      "pinyin": "zuòmèng",
+      "pinyin": "zuò mèng",
       "tones": "4 4",
       "meaning": "to dream; to have a dream; (fig.) to indulge in wishful thinking",
       "exampleChinese": "我还以为我在做梦呢。",
@@ -9961,7 +9961,7 @@
     {
       "level": 4,
       "hanzi": "作品",
-      "pinyin": "zuòpǐn",
+      "pinyin": "zuò pǐn",
       "tones": "4 3",
       "meaning": "work (of art); opus",
       "exampleChinese": "她的花园是一件艺术作品。",
@@ -9971,7 +9971,7 @@
     {
       "level": 4,
       "hanzi": "作为",
-      "pinyin": "zuòwéi",
+      "pinyin": "zuò wéi",
       "tones": "4 2",
       "meaning": "one's conduct; deed; activity",
       "exampleChinese": "烹饪课程应该作为学校的必修课。",
@@ -9981,7 +9981,7 @@
     {
       "level": 4,
       "hanzi": "座位",
-      "pinyin": "zuòwèi",
+      "pinyin": "zuò wèi",
       "tones": "4 4",
       "meaning": "seat; place",
       "exampleChinese": "这个座位没人。",
@@ -9991,7 +9991,7 @@
     {
       "level": 4,
       "hanzi": "作文",
-      "pinyin": "zuòwén",
+      "pinyin": "zuò wén",
       "tones": "4 2",
       "meaning": "to write an essay; composition (student essay)",
       "exampleChinese": "这篇英语作文离完美还差得远。",
@@ -10001,7 +10001,7 @@
     {
       "level": 4,
       "hanzi": "作用",
-      "pinyin": "zuòyòng",
+      "pinyin": "zuò yòng",
       "tones": "4 4",
       "meaning": "action; activity; effect",
       "exampleChinese": "电视在日常生活中起着重要的作用。",
@@ -10011,7 +10011,7 @@
     {
       "level": 4,
       "hanzi": "左右",
-      "pinyin": "zuǒyòu",
+      "pinyin": "zuǒ yòu",
       "tones": "3 4",
       "meaning": "about; approximate; around",
       "exampleChinese": "他左右看了看。",
@@ -10021,7 +10021,7 @@
     {
       "level": 4,
       "hanzi": "作者",
-      "pinyin": "zuòzhě",
+      "pinyin": "zuò zhě",
       "tones": "4 3",
       "meaning": "author; writer",
       "exampleChinese": "这本小说的作者是谁？",
