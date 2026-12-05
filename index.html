@@ -170,8 +170,10 @@
       <select id="game-mode">
         <option value="paint" selected>Paint</option>
         <option value="type-pinyin">Type Pinyin</option>
-        <option value="recognize">Recognize</option>
       </select>
+      <label class="check">
+        <input type="checkbox" id="no-tone-mode"> Write tones (ni3hao3 vs nihao)
+      </label>
       <label for="deck-level">HSK level</label>
       <select id="deck-level">
         <option value="1">HSK 1</option>
@@ -181,6 +183,8 @@
         <option value="5">HSK 5</option>
         <option value="6">HSK 6</option>
         <option value="7">HSK 7</option>
+        <option value="8">HSK 8</option>
+        <option value="9">HSK 9</option>
       </select>
       <label for="card-count">Number of characters</label>
       <select id="card-count">
@@ -193,7 +197,7 @@
       </select>
        <label class="check">
         <input type="checkbox" id="practice-mode">
-        Practice mode
+        Practice mode (no damage, but no score)
       </label>
     </div>
     <div id="start-error" class="feedback bad"></div>
@@ -327,6 +331,10 @@
     $("player-hp-text").textContent = practice ? "∞" : `${state.player_hp} / ${PLAYER_MAX_HP}`;
     $("player-hp-fill").classList.toggle("practice",practice);
     updatePlayerHp();
+  }
+
+  function removeToneDigits(pinyinStr) {
+    return pinyinStr.replace(/[0-9]/g, "");
   }
 
   function practiceMode(){
@@ -672,11 +680,6 @@
       return { full: syl + t, loose: t === "5" ? syl : syl + t };
     });
   }
-  
-
-  function normalizeUserPinyin(input) {
-  return input.trim().toLowerCase().replace(/\s+/g, "");
-  }
 
   function normalizeUserPinyin(input) {
     return input.trim().toLowerCase().replace(/\s+/g, "");
@@ -687,18 +690,33 @@
     const user = normalizeUserPinyin(rawInput);
     const syllableInfo = buildDigitPinyin(state.currentCard);
 
+    if (!Array.isArray(syllableInfo)) {
+      setFeedback("Pinyin parse error", "bad");
+      return;
+    }
+
     // build both strict and loose concatenated answer
     const strictExpected = syllableInfo.map(s => s.full).join("");
     const looseExpected = syllableInfo.map(s => s.loose).join("");
+    const noToneExpected = removeToneDigits(strictExpected);
+    const userNoTone = removeToneDigits(user);
+
+    const noToneCheckbox = document.getElementById("no-tone-mode").checked;
+
+    let correct = false;
+    if (noToneCheckbox) {
+      correct = userNoTone === noToneExpected;
+    } else {
+      correct = user === strictExpected || user === looseExpected;
+    }
 
     $("pinyin-guess").value = "";
 
-    if (user === strictExpected || user === looseExpected) {
+    if (correct) {
       state.pos = currentChars().length;
       onHit();
     } else {
       onGetHit();
-      // Show the clean spaced answer as feedback
       const spacedExpected = syllableInfo.map(s => s.loose).join(" ");
       setFeedback(`❌ Wrong! Expected: ${spacedExpected}`, "bad");
     }
