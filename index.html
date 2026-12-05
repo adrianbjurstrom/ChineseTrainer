@@ -42,7 +42,7 @@
   .battle-info {
     display:flex;
     flex-direction:column;
-    font-size: 6px;
+    gap: 4px;
   }
   .battle-name {
     display:flex;
@@ -101,6 +101,10 @@
   .feedback.good{color:var(--accent);}
   .feedback.bad{color:var(--muted);}
 
+  .example-row > div{
+    line-height:1.4;
+  }
+
   .controls{display:flex; gap:10px; margin-top:6px;}
   button{
     background:#2a313d; color:var(--ink); border:1px solid var(--line); border-radius:10px;
@@ -121,6 +125,12 @@
   .meaning-row{
     font-size: 1rem;
     color: var(--muted);
+  }
+  .example-row{
+    font-size:1rem;
+    color: var(--muted);
+    margin-top:8px;
+    display:none;
   }
   .speak-btn{
     background:transparent;
@@ -145,7 +155,7 @@
 
   .check{display:flex; align-items:center; gap:8px; color:var(--ink) !important;}
   .check input{width:18px; height:18px;}
-
+  
   #btn-restart{flex:1; background:var(--danger); font-weight:700;}
 
 </style>
@@ -181,9 +191,9 @@
         <option value="100">100</option>
         <option value="all">All</option>
       </select>
-       <label class="check-practice">
+       <label class="check">
         <input type="checkbox" id="practice-mode">
-        Practice mode (no damage)
+        Practice mode
       </label>
     </div>
     <div id="start-error" class="feedback bad"></div>
@@ -225,9 +235,18 @@
           <div class="meaning-row">
             <span id="meaning-text"></span>
           </div>
+          <div id="example-area" class="example-row">
+            <div id="ex-cn"></div>
+            <div id="ex-py"></div>
+            <div id="ex-en"></div>
+          </div>
         </div>
+        <div class="slots" id="slots"></div>
       </div>
       <div class="feedback" id="feedback"></div>
+      <div id="pinyin-input-wrap" style="margin-top:10px; display:none;">
+        <input id="pinyin-guess" placeholder="Type pinyin e.g. ni3hao3" style="width:100%; padding:8px; border-radius:8px; background:#262c37; color:white; border:1px solid var(--line);">
+      </div>
       <div class="pad-wrap">
         <div id="pad"></div>
         <div class="controls">
@@ -289,6 +308,10 @@
     return voices.find(v => v.lang.startsWith("zh-CN")) || null;
   }
 
+  function getGameMode(){
+  return $("game-mode").value;
+}
+
   function speakChinese(text){
     speechSynthesis.cancel();
     const utter = new SpeechSynthesisUtterance(text);
@@ -303,6 +326,7 @@
     $("player-icon").textContent = practice ? "🛡" : "❤️";
     $("player-hp-text").textContent = practice ? "∞" : `${state.player_hp} / ${PLAYER_MAX_HP}`;
     $("player-hp-fill").classList.toggle("practice",practice);
+    updatePlayerHp();
   }
 
   function practiceMode(){
@@ -363,15 +387,19 @@
       const response = await fetch(filePath);
       if(!response.ok) throw new Error("JSON file could not be fetched");
       const rawData = await response.json();
-      DECK = rawData.map(item => {
+      const wordArray = rawData.data;
+      if (!Array.isArray(wordArray)) {
+        throw new Error("Could not find word data array inside JSON file");
+      }
+      DECK = wordArray.map(item => {
         return {
           hanzi: item.hanzi,
           pinyin: item.pinyin,
           tones: item.tones,
           meaning: item.meaning,
-          exampleChinese: item.exampleChinese,
-          examplePinyin: item.examplePinyin,
-          exampleEnglish: item.exampleEnglish,
+          exampleChinese: item.exampleChinese ?? "",
+          examplePinyin: item.examplePinyin ?? "",
+          exampleEnglish: item.exampleEnglish ?? ""
         };
       }); 
   }
@@ -437,6 +465,16 @@
     applyPracticeVisuals();
     advanceEnemy();
     nextCard();
+
+    // Show/hide pinyin input based on game mode
+    const mode = getGameMode();
+    if(mode === "type-pinyin"){
+      $("pinyin-input-wrap").style.display = "block";
+      $("pad").style.display = "none";
+    }else{
+      $("pinyin-input-wrap").style.display = "none";
+      $("pad").style.display = "block";
+    }
   }
 
   function renderSlots(chars){
@@ -464,7 +502,10 @@
 
     $("pinyin-text").textContent = state.currentCard.pinyin;
     $("meaning-text").textContent = state.currentCard.meaning;
+    $("example-area").style.display = "none";
+
     renderSlots(chars);
+    showTarget();
   }
 
   function winGame(){
@@ -488,9 +529,12 @@
     $("enemy-hp-fill").style.width = (state.enemy_hp / state.enemy.hp * 100) + "%";
   }
   function updatePlayerHp(){
-    if(practiceMode()) return;
-    $("player-hp-text").textContent = `${state.player_hp} / ${PLAYER_MAX_HP}`;
-    $("player-hp-fill").style.width = (state.player_hp / PLAYER_MAX_HP * 100) + "%";
+    $("player-hp-text").textContent = practiceMode() ? "∞" : `${state.player_hp} / ${PLAYER_MAX_HP}`;
+    if(!practiceMode()){
+      $("player-hp-fill").style.width = (state.player_hp / PLAYER_MAX_HP * 100) + "%";
+    }else{
+      $("player-hp-fill").style.width = "100%"; // full blue shield bar
+    }
   }
 
   function onHit(){
@@ -520,7 +564,6 @@
     setFeedback(`✅ Correct! ${state.currentCard.hanzi} = ${state.currentCard.pinyin} (${state.currentCard.meaning}) now next word!`, "good");
     if (state.pad) state.pad.clear();
     nextCard(); 
-    showTarget();
   }
 
   function onGetHit(){
@@ -539,6 +582,17 @@
       }
       state.revealed = true;
       if(state.pad) state.pad.clear();
+      // Example sentences
+      const exArea = $("example-area");
+      if(state.currentCard.exampleChinese){
+        exArea.style.display = "block";
+        $("ex-cn").textContent = state.currentCard.exampleChinese;
+        $("ex-py").textContent = state.currentCard.examplePinyin;
+        $("ex-en").textContent = state.currentCard.exampleEnglish;
+      }else{
+        exArea.style.display = "none";
+      }
+      
       showTarget();
       //setFeedback(`Not quite — closest: ${results[0].char} draw: ${state.current.word} to move on`, "bad");
   }
@@ -601,6 +655,55 @@
     }
   }
 
+  function stripToneMarks(pinyin) {
+    console.log("Original pinyin: " + pinyin);
+    return pinyin.normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .toLowerCase();
+  }
+
+  function buildDigitPinyin(card) {
+    const plainPinyin = stripToneMarks(card.pinyin);
+    const syllables = plainPinyin.split(" ");
+    const toneParts = card.tones.split(" ");
+
+    return syllables.map((syl, i) => {
+      const t = toneParts[i] ?? "";
+      return { full: syl + t, loose: t === "5" ? syl : syl + t };
+    });
+  }
+  
+
+  function normalizeUserPinyin(input) {
+  return input.trim().toLowerCase().replace(/\s+/g, "");
+  }
+
+  function normalizeUserPinyin(input) {
+    return input.trim().toLowerCase().replace(/\s+/g, "");
+  }
+
+  function checkPinyinGuess() {
+    const rawInput = $("pinyin-guess").value;
+    const user = normalizeUserPinyin(rawInput);
+    const syllableInfo = buildDigitPinyin(state.currentCard);
+
+    // build both strict and loose concatenated answer
+    const strictExpected = syllableInfo.map(s => s.full).join("");
+    const looseExpected = syllableInfo.map(s => s.loose).join("");
+
+    $("pinyin-guess").value = "";
+
+    if (user === strictExpected || user === looseExpected) {
+      state.pos = currentChars().length;
+      onHit();
+    } else {
+      onGetHit();
+      // Show the clean spaced answer as feedback
+      const spacedExpected = syllableInfo.map(s => s.loose).join(" ");
+      setFeedback(`❌ Wrong! Expected: ${spacedExpected}`, "bad");
+    }
+  }
+
   document.addEventListener("touchstart", (e) => {
     maxTouches = e.touches.length;
     hasMovedFinger = false;
@@ -628,7 +731,12 @@
       const tag = e.target.tagName;
       if(tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
       e.preventDefault();
-      submitGuess();
+
+      if(getGameMode() === "type-pinyin"){
+        checkPinyinGuess();
+      }else{
+        submitGuess();
+      }
     }
   });
 
@@ -640,6 +748,7 @@
 
   $("btn-start").onclick = async () => {
     const path = selectedDeckPath();
+    console.log("Loading deck from: " + path);
     $("start-error").textContent = "";
     $("btn-start").disabled = true;
     try {
@@ -654,7 +763,13 @@
     }
   };
   $("btn-restart").onclick = () => startGame();
-  $("btn-submit").onclick = () => submitGuess();
+  $("btn-submit").onclick = () => {
+    if(getGameMode() === "type-pinyin"){
+      checkPinyinGuess();
+    }else{
+      submitGuess();
+    }
+  } 
   $("btn-clear").onclick = () => state.pad && state.pad.clear();
   $("btn-undo").onclick = () => state.pad && state.pad.undo();
   $("btn-back").onclick = () => {
