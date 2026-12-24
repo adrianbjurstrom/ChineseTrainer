@@ -73,6 +73,9 @@
     border:1px dashed var(--line);
     border-radius:12px;
     padding:12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
   }
   .target .ch{font-size:56px; line-height:1.1;}
   .target .meta{color:var(--muted); font-size:15px; margin-top:4px;}
@@ -90,12 +93,6 @@
     background-size:25% 25%;
   }
   #canvas canvas{display:block; width:100% !important; height:100% !important;}
-
-  .slots{display:flex; gap:10px; justify-content:center; margin-top:10px;}
-  .slot{font-size:30px; width:44px; height:44px; display:flex; align-items:center;
-      justify-content:center; border:1px solid var(--line) border-radius:10px; color:var(--muted);}
-  .slot.current{border-color:var(--accent);}
-  .slot.done{color:var(--accent); border-color:var(--accent);}
 
   .feedback{min-height:22px; font-size:15px; text-align:center; margin:6px 0;}
   .feedback.good{color:var(--accent);}
@@ -119,6 +116,11 @@
     text-align:center;
   }
   .pinyin-row{
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    
     font-size: 1.3rem;
     margin-bottom: 6px;
   }
@@ -144,6 +146,9 @@
   .speak-btn:active{
     transform:scale(0.92);
   }
+  .spacer{
+    width: 32px;
+  }
 
   .screen{display:none; width:100%; max-width:420px;}
   .screen.active{display:block;}
@@ -157,6 +162,41 @@
   .check input{width:18px; height:18px;}
   
   #btn-restart{flex:1; background:var(--danger); font-weight:700;}
+
+  .slots {
+  display: flex !important;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10px;
+  width: 100%;
+  }
+
+.slot{
+  font-size:30px; 
+  width:44px; 
+  height:44px; 
+  display:flex; 
+  align-items:center;
+  justify-content:center; 
+  border:1px solid var(--line); 
+  border-radius:10px; 
+  color:var(--muted);
+  flex-shrink:0;
+}
+
+.slot.current{
+  border-color:var(--accent);
+  box-shadow: 0 0 4px #4fc38a60;
+}
+
+.slot.done{
+  color:var(--accent); 
+  border-color:var(--accent);
+  background:rgba(79, 195, 138, 0.08);
+}
 
 </style>
 </head>
@@ -234,6 +274,7 @@
         <div class="ch" id="target-ch" style="display: none;"></div>
         <div class="meta" id="target-meta">
           <div class="pinyin-row">
+            <span class="spacer"></span>
             <span id="pinyin-text"></span>
             <button class="speak-btn" id="speak-btn">🔊</button>
           </div>
@@ -280,10 +321,9 @@
   <script>
 
   const ENEMY_TYPES = [
-    {key: "slime", name: "Slime", emoji:"🟢", hp:1, reward: 1, minTier:0},
-    {key: "rat", name: "Rat", emoji:"🐀", hp:1, reward: 2, minTier:0},
     {key: "mosquito", name: "Mosquito", emoji:"🦟", hp:1, reward: 2, minTier:0},
     {key: "spider", name: "Spider", emoji:"🕷️", hp:1, reward: 2, minTier:0},
+    {key: "rat", name: "Rat", emoji:"🐀", hp:2, reward: 2, minTier:0},
     {key: "bat", name: "Bat", emoji:"🦇", hp:2, reward: 3, minTier:0},
     {key: "goblin", name: "Goblin", emoji:"🧌", hp:10, reward: 20, minTier:1},
     {key: "eye", name: "Floating Eye", emoji:"🧿", hp:12, reward: 25, minTier:1},
@@ -446,22 +486,13 @@
     return `wordlists/${level}.json`;
   }
 
-  function combinedCurrentChars() {
-    const chars = currentChars();
-    const combined = "";
-    for (let i = 0; i > chars.length - 1; i++){
-        combined += chars[i];
-    }
-    return combined;
-  }
-
   function updateTargetBox(){
     const chars = currentChars();
     const targetBox = $("target-ch");
 
     if(getGameMode() === "type-pinyin"){
       targetBox.style.display = "";
-      targetBox.textContent = combinedCurrentChars() || state.currentCard.hanzi;
+      targetBox.textContent = state.currentCard.hanzi;
     } else
 
     if(state.revealedAnswer){
@@ -524,12 +555,28 @@
 
   function renderSlots(chars){
     const box = $("slots");
+    if(!box){
+      setFeedback("No slots found :(", "bad");
+      return;
+    }
+    if(getGameMode() === "type-pinyin"){
+        box.style.display = "none";
+    }
     box.innerHTML = "";
     box.style.display = "block";
+
     chars.forEach((ch, i) => {
       const slot = document.createElement("div");
-      slot.className = "slot" + (i < state.currentChar ? "done": i === state.currentChar ? "current": "");
-      slot.textContent = i < state.currentChar ? ch: "__";
+      let classes = "slot";
+      if (i < state.currentChar) classes += " done";
+      else if (i === state.currentChar) classes += " current";
+      slot.className = classes;
+
+      if (i < state.currentChar) {
+        slot.textContent = ch;
+      } else {
+        slot.textContent = ""; // empty instead of __
+      }
       box.appendChild(slot);
     });
   }
@@ -569,15 +616,21 @@
 
     if(getGameMode() === "type-pinyin"){
       //If we are typing pinyin hide the everything execp for target character
+      //Hidden
       $("pinyin-text").style.display = "none";
       $("meaning-text").style.display = "none";
+      $("speak-btn").style.display = "none";
+      $("slots").style.display = "none";
+
+      //Shown
       $("target-ch").style.display = "block";
-      $("slots").style.display = "block";
+      renderSlots(chars);
       updateTargetBox();
     }else{
       //we we are drawing the character, show the pinyin and meaning and hide the character
       $("pinyin-text").style.display = "block";
       $("meaning-text").style.display = "block";
+      $("speak-btn").style.display = "";
       updateTargetBox();
       renderSlots(chars);
     }
@@ -634,7 +687,6 @@
     }
 
     //Regardless of enemy answer was correct so set feedback and move to next card and clear canvas
-    setFeedback(`✅ Correct!`, "good");
     if (state.canvas) state.canvas.clear();
     nextCard(); 
   }
@@ -678,6 +730,7 @@
       //if we are typing pinyin reveal the meaning and pinyin
       $("pinyin-text").style.display = "block";
       $("meaning-text").style.display = "block";
+      $("speak-btn").style.display = "";
     } else{
       //If we are drawing the character reveal character wich is done in the updateTargetBox for now
       if(state.canvas) state.canvas.clear();
@@ -709,7 +762,7 @@
         //Still more characters in this word stay on same card
         renderSlots(chars);
         updateTargetBox();
-        setFeedback(`Good! Now the next one aswell`, "good");
+        setFeedback(`Correct!`, "good");
       } else {
         //Whole word completed
         correctGuess();
@@ -812,12 +865,17 @@
     $("pinyin-guess").value = "";
 
     if (correct) {
+      setFeedback(`✔️ Correct! ${state.currentCard.hanzi} = ${strictExpected}`, "good");
       state.currentChar = currentChars().length;
       correctGuess();
     } else {
       wrongGuess();
-      const spacedExpected = syllableInfo.map(s => s.loose).join(" ");
-      setFeedback(`❌ Wrong! Expected: ${spacedExpected}`, "bad");
+      
+      if(!noToneCheckbox){
+        setFeedback(`❌ Wrong! Expected: ${noToneExpected}`, "bad");
+      } else{
+        setFeedback(`❌ Wrong! Expected: ${strictExpected}`, "bad");
+      }
     }
   }
 
