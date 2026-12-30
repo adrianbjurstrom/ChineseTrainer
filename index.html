@@ -198,6 +198,37 @@
   background:rgba(79, 195, 138, 0.08);
 }
 
+.select-output {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.select-output label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border: 1px solid #444;
+  border-radius: 10px;
+  background: #222;
+  font-size: 16px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.select-output input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  accent-color: #4caf50;
+}
+
+.select-output label:has(input:checked) {
+  border-color: #4caf50;
+  background: #243524;
+}
+
 </style>
 </head>
 <body>
@@ -207,10 +238,20 @@
     <div class="sub">A fun way to practice chinese</div>
     <div class="options">
       <label for="select-output">Output</label>
-      <select id="select-output">
-        <option value="hanzi" selected>Hanzi</option>
-        <option value="pinyin">Pinyin</option>
-        <option value="meaning">Meaning</option>
+      <div class="select-output">
+        <label>
+          <input type="checkbox" id="output-hanzi" value="hanzi">
+          Hanzi
+        </label>
+        <label>
+          <input type="checkbox" id="output-pinyin" value="pinyin">
+            Pinyin
+        </label>
+        <label>
+          <input type="checkbox" id="output-meaning" value="meaning">
+            Meaning
+        </label>
+      </div>
       </select>
       <label class="check" id="show-example-checkbox-row">
         <input type="checkbox" id="no-example-mode"> 
@@ -389,6 +430,17 @@ const inputOptions = [
     locked:false
   };
   const $ = id => document.getElementById(id);
+
+  function getOutputSettings() {
+    const outputs = [];
+
+    document.querySelectorAll(".select-output input[type='checkbox']").forEach(input => {
+    if (input.checked)
+      outputs.push(input.value);
+    });
+
+  return outputs;
+  }
 
   //return the chinese manadarin tts voice if available, otherwise null
   function getMandarinVoice(){
@@ -604,25 +656,22 @@ const inputOptions = [
   // Renders the output you see at the top like a character or pinyin based on settings
   function renderOutput() {
     $("example-area").style.display = "none";
-    $("speak-btn").style.display = "none";
-    
-    $("pinyin-text").style.display = "none";
-    $("meaning-text").style.display = "none";
-    $("hanzi-text").style.display = "none";
 
-    const outputType = getOutputSetting();
-    switch(outputType) {
-      case "hanzi":
-        $("hanzi-text").style.display = "block";
-        break;
-      case "pinyin":
-        $("pinyin-text").style.display = "block";
-        $("speak-btn").style.display = "";
-        break;
-      case "meaning":
-        $("meaning-text").style.display = "block";
-        break;
-    }
+    const outputs = getOutputSettings();
+
+    console.log(outputs);
+
+    $("hanzi-text").style.display =
+    outputs.includes("hanzi") ? "block" : "none";
+
+    $("pinyin-text").style.display =
+    outputs.includes("pinyin") ? "block" : "none";
+
+    $("meaning-text").style.display =
+    outputs.includes("meaning") ? "block" : "none";
+
+    $("speak-btn").style.display =
+    outputs.includes("pinyin") ? "" : "none";
   }
 
   function renderInput() {
@@ -694,7 +743,7 @@ const inputOptions = [
     state.enemy_hp = 0;
     updateEnemyHp();
 
-    $("enemy").textContent = "❌";
+    $("enemy").textContent = "💀";
 
     $("hanzi-text").style.display = "";
     $("hanzi-text").textContent = "WIN";
