@@ -317,13 +317,11 @@
           color:white;
           border:1px solid var(--line);">
       </div>
-      <div id="know-skip-wrap" style="display:none; margin-top:10px;">
-        <button id="btn-know">Know ✅</button>
-        <button id="btn-dont-know">Don't know ❌</button>
-      </div>
       <div class="canvas-wrap">
         <div id="canvas"></div>
         <div class="controls">
+          <button id="btn-know">Know ✅</button>
+          <button id="btn-dont-know">Don't know ❌</button>
           <button id="btn-submit">Submit ✅</button>
           <button id="btn-clear">Clear ❌</button>
           <button id="btn-undo">Undo ↩️</button>
@@ -553,6 +551,7 @@ const inputOptions = [
 
   //Gets called once when the game starts the game loop is then just handled bu button presses afterwards
   function startGame(){
+    setFeedback("Lets get started!", "good")
     initNewGame();
     advanceEnemy();
     nextCard();
@@ -630,23 +629,35 @@ const inputOptions = [
     $("slots").style.display = "none";
     $("pinyin-input-wrap").style.display = "none";
     $("canvas").style.display = "none";
-    $("know-skip-wrap").style.display = "none";
+    $("btn-know").style.display = "none";
+    $("btn-dont-know").style.display = "none";
     
+    $("btn-submit").style.display = "none";
+    $("btn-clear").style.display = "none";
+    $("btn-undo").style.display = "none";
+
     renderSlots();
 
     const inputType = getInputSetting();
     switch(inputType) {
       case "draw":
         $("canvas").style.display = "";
+
+        $("btn-submit").style.display = "";
+        $("btn-clear").style.display = "";
+        $("btn-undo").style.display = "";
         break;
       case "type-pinyin":
         $("pinyin-input-wrap").style.display = "block";
+        $("btn-submit").style.display = "";
         break;
       case "type-character":
         $("pinyin-input-wrap").style.display = "block";
+        $("btn-submit").style.display = "";
         break;
       case "know-skip":
-        $("know-skip-wrap").style.display = "block";
+        $("btn-know").style.display = "block";
+        $("btn-dont-know").style.display = "block";
         break;
     }
   }
@@ -678,6 +689,25 @@ const inputOptions = [
     const clearedBoss = state.enemies.some(e => e.key === "dragon");
     const msg = clearedBoss ? `Victory! You defeated the dragon and cleared the deck!` : `Victory! You defeated all the monsters!`;
     setFeedback(msg, "good");
+
+    state.enemy = state.enemies[state.enemies.length - 1] || state.enemy;
+    state.enemy_hp = 0;
+    updateEnemyHp();
+
+    $("enemy").textContent = "❌";
+
+    $("hanzi-text").style.display = "";
+    $("hanzi-text").textContent = "WIN";
+    $("pinyin-text").style.display = "none";
+    $("meaning-text").style.display = "none";
+    $("speak-btn").style.display = "none";
+    $("example-area").style.display = "none";
+    $("slots").style.display = "none";
+    $("canvas").style.display = "none";
+    $("pinyin-input-wrap").style.display = "none";
+    $("btn-know").style.display = "none";
+    $("btn-dont-know").style.display = "none";
+
     $("btn-restart").style.display = "";
   }
 
