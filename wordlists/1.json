@@ -780,16 +780,6 @@
     },
     {
       "level": 1,
-      "hanzi": "好玩儿",
-      "pinyin": "hǎo wán ér",
-      "tones": "3 2 2",
-      "meaning": "erhua variant of 好玩",
-      "exampleChinese": "这个游戏很好玩儿。",
-      "examplePinyin": "Zhège yóuxì hěn hǎowánr.",
-      "exampleEnglish": "This game is a lot of fun."
-    },
-    {
-      "level": 1,
       "hanzi": "和",
       "pinyin": "hé",
       "tones": "2",
@@ -1277,16 +1267,6 @@
       "exampleChinese": "我吃面包。",
       "examplePinyin": "Wǒ chī miànbāo.",
       "exampleEnglish": "I eat bread."
-    },
-    {
-      "level": 1,
-      "hanzi": "面条儿",
-      "pinyin": "miàn tiáo ér",
-      "tones": "4 2 2",
-      "meaning": "erhua variant of 面条",
-      "exampleChinese": "中午我吃了一碗面条儿。",
-      "examplePinyin": "Zhōngwǔ wǒ chī le yì wǎn miàntiáor.",
-      "exampleEnglish": "At noon I ate a bowl of noodles."
     },
     {
       "level": 1,

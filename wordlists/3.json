@@ -2560,16 +2560,6 @@
     },
     {
       "level": 3,
-      "hanzi": "聊天儿",
-      "pinyin": "liáo tiān ér",
-      "tones": "2 1 2",
-      "meaning": "erhua variant of 聊天",
-      "exampleChinese": "我们聊天儿吧。",
-      "examplePinyin": "Wǒmen liáotiānr ba.",
-      "exampleEnglish": "Let's chat."
-    },
-    {
-      "level": 3,
       "hanzi": "离开",
       "pinyin": "lí kāi",
       "tones": "2 1",
@@ -4287,16 +4277,6 @@
       "exampleChinese": "你以后再也不会看到它了。",
       "examplePinyin": "Nǐ yǐhòu zàiyě búhuì kàndào tā le.",
       "exampleEnglish": "You'll never see that again."
-    },
-    {
-      "level": 3,
-      "hanzi": "一块儿",
-      "pinyin": "yī kuài ér",
-      "tones": "1 4 2",
-      "meaning": "erhua variant of 一块",
-      "exampleChinese": "周末我们一块儿去公园吧。",
-      "examplePinyin": "Zhōumò wǒmen yíkuàir qù gōngyuán ba.",
-      "exampleEnglish": "Let us go to the park together this weekend."
     },
     {
       "level": 3,
