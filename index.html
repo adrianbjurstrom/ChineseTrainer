@@ -206,10 +206,22 @@
     <h1>Hanzi Battler</h1>
     <div class="sub">A fun way to practice chinese</div>
     <div class="options">
-      <label for="game-mode">Input</label>
-      <select id="game-mode">
-        <option value="paint" selected>Draw character</option>
+      <label for="select-output">Output</label>
+      <select id="select-output">
+        <option value="hanzi" selected>Hanzi</option>
+        <option value="pinyin">Pinyin</option>
+        <option value="meaning">Meaning</option>
+      </select>
+      <label class="check" id="show-example-checkbox-row">
+        <input type="checkbox" id="no-example-mode"> 
+        Show an example sentance
+      </label>
+      <label for="select-input">Input</label>
+      <select id="select-input">
+        <option value="draw" selected>Draw character</option>
         <option value="type-pinyin">Type Pinyin</option>
+        <option value="type-character">Type character</option>
+        <option value="know-skip">Know / Dont know</option>
       </select>
       <label class="check" id="write-tone-checkbox-row">
         <input type="checkbox" id="no-tone-mode"> 
@@ -271,7 +283,7 @@
         </div>
       </div>
       <div class="target">
-        <div class="ch" id="target-ch" style="display: none;"></div>
+        <div class="ch" id="hanzi-text" style="display: none;"></div>
         <div class="meta" id="target-meta">
           <div class="pinyin-row">
             <span class="spacer"></span>
@@ -305,6 +317,10 @@
           color:white;
           border:1px solid var(--line);">
       </div>
+      <div id="know-skip-wrap" style="display:none; margin-top:10px;">
+        <button id="btn-know">Know ✅</button>
+        <button id="btn-dont-know">Don't know ❌</button>
+      </div>
       <div class="canvas-wrap">
         <div id="canvas"></div>
         <div class="controls">
@@ -320,11 +336,27 @@
   <script src="https://fastly.jsdelivr.net/npm/hanscribe@0.4.0/dist/hanscribe.umd.js"></script>
   <script>
 
+
+  // What can be shown
+const outputOptions = [
+  { id: "hanzi", label: "Hanzi" },
+  { id: "pinyin", label: "Pinyin" },
+  { id: "meaning", label: "Meaning" },
+];
+
+// What can be used to answer
+const inputOptions = [
+  { id: "draw", label: "Draw character" },
+  { id: "type-pinyin", label: "Type pinyin" },
+  { id: "type-hanzi", label: "Type character"},
+  { id: "know-skip", label: "Know / Dont know" }
+];
+
   const ENEMY_TYPES = [
     {key: "mosquito", name: "Mosquito", emoji:"🦟", hp:1, reward: 2, minTier:0},
-    {key: "spider", name: "Spider", emoji:"🕷️", hp:1, reward: 2, minTier:0},
-    {key: "rat", name: "Rat", emoji:"🐀", hp:2, reward: 2, minTier:0},
-    {key: "bat", name: "Bat", emoji:"🦇", hp:2, reward: 3, minTier:0},
+    {key: "spider", name: "Spider", emoji:"🕷️", hp: 2, reward: 2, minTier:0},
+    {key: "rat", name: "Rat", emoji:"🐀", hp:2, reward: 3, minTier:0},
+    {key: "bat", name: "Bat", emoji:"🦇", hp:2, reward: 4, minTier:0},
     {key: "goblin", name: "Goblin", emoji:"🧌", hp:10, reward: 20, minTier:1},
     {key: "eye", name: "Floating Eye", emoji:"🧿", hp:12, reward: 25, minTier:1},
     {key: "zombie", name: "Zombie", emoji:"🧟", hp:15, reward: 30, minTier:1},
@@ -366,20 +398,24 @@
     return voices.find(v => v.lang.startsWith("zh-CN")) || null;
   }
 
-  //Show or hide the "write tones" checkbox based on the selected game mode
+  //Show or hide the "write tones" checkbox based on the selected input
   function updateToneCheckboxVisibility() {
-    const modeSelect = $("game-mode");
+    const inputSelected = getInputSetting();
     const toneRow = $("write-tone-checkbox-row");
-    if (modeSelect.value === "type-pinyin") {
+    if (inputSelected === "type-pinyin") {
       toneRow.style.display = "block";
     } else {
       toneRow.style.display = "none";
     }
   }
 
-  function getGameMode(){
-  return $("game-mode").value;
-}
+  function getOutputSetting(){
+    return $("select-output").value;
+  }
+  
+  function getInputSetting(){
+    return $("select-input").value;
+  }
 
   //Speak the given text in Chinese using the browser's speech synthesis API
   function speakChinese(text){
@@ -436,8 +472,8 @@
       else if(progress > 0.5) maxTier = 2;
       let pool = ENEMY_TYPES.filter(e => e.minTier <= maxTier);
 
-      if(allMode && remaining <= ENEMY_TYPES[3].hp){
-        pool = [ENEMY_TYPES[3]]; //Always spawn dragon if we are at the end and in all mode
+      if(allMode && remaining <= ENEMY_TYPES[10].hp){
+        pool = [ENEMY_TYPES[10]]; //Always spawn dragon if we are at the end and in all mode
       }
 
       const weighted = pool.map(t => ({type: t, weight: t.minTier === 0 ? 3 - progress * 2:
@@ -445,6 +481,10 @@
         1 + progress * 2
       }));
       const pick = pickWeightedEnemy(weighted).type;
+      if (pick.hp <= 0) {
+        throw new Error("Invalid enemy HP");
+      }
+
       const hp = Math.min(pick.hp, remaining);
       enemies.push({ ...pick, hp, enemyHp:hp });
       remaining -= hp;
@@ -453,28 +493,30 @@
   }
 
   async function loadDeck(filePath) {
-    const res = await fetch(filePath);
-    if(!res.ok) throw new Error("Could not load deck: " + filePath);  
-      const response = await fetch(filePath);
-      if(!response.ok) throw new Error("JSON file could not be fetched");
-      const rawData = await response.json();
-      const wordArray = rawData.data;
-      if (!Array.isArray(wordArray)) {
-        throw new Error("Could not find word data array inside JSON file");
-      }
-      DECK = wordArray.map(item => {
-        return {
-          hanzi: item.hanzi,
-          pinyin: item.pinyin,
-          tones: item.tones,
-          meaning: item.meaning,
-          exampleChinese: item.exampleChinese ?? "",
-          examplePinyin: item.examplePinyin ?? "",
-          exampleEnglish: item.exampleEnglish ?? ""
-        };
-      }); 
+  const response = await fetch(filePath);
+  if (!response.ok) {
+    throw new Error("Could not load deck: " + filePath);
   }
 
+  const rawData = await response.json();
+  const wordArray = rawData.data;
+
+  if (!Array.isArray(wordArray)) {
+    throw new Error("Could not find word data array inside JSON file");
+  }
+
+  DECK = wordArray.map(item => ({
+    hanzi: item.hanzi,
+    pinyin: item.pinyin,
+    tones: item.tones,
+    meaning: item.meaning,
+    exampleChinese: item.exampleChinese ?? "",
+    examplePinyin: item.examplePinyin ?? "",
+    exampleEnglish: item.exampleEnglish ?? ""
+  }));
+}
+
+  //Returns how many cards should be in the deck when playing
   function practiceCount(){
     const v = $("card-count").value;
     if(v === "all") return DECK.length;
@@ -486,24 +528,7 @@
     return `wordlists/${level}.json`;
   }
 
-  function updateTargetBox(){
-    const chars = currentChars();
-    const targetBox = $("target-ch");
-
-    if(getGameMode() === "type-pinyin"){
-      targetBox.style.display = "";
-      targetBox.textContent = state.currentCard.hanzi;
-    } else
-
-    if(state.revealedAnswer){
-      targetBox.textContent = chars[state.currentChar] || state.currentCard.hanzi;
-      targetBox.style.display = "";
-    } else {
-      targetBox.textContent = "-";
-      targetBox.style.display = "none";
-    }
-  }
-
+  //Changes the current screen (battle or start screen)
   function showScreen(name){
     document.querySelectorAll(".screen").forEach(s => s.classList.remove("active"));
     $("screen-" + name).classList.add("active");
@@ -526,7 +551,15 @@
     return a;
   }
 
+  //Gets called once when the game starts the game loop is then just handled bu button presses afterwards
   function startGame(){
+    initNewGame();
+    advanceEnemy();
+    nextCard();
+  }
+  
+  //Sets up the deck and prepares some ui and state things
+  function initNewGame(){
     const count = practiceCount();
     state.wordQueue = shuffle(DECK).slice(0, count);
     state.totalCards = state.wordQueue.length;
@@ -539,31 +572,19 @@
     $("btn-restart").style.display = "none";
     updatePlayerHp();
     updatePracticeVisuals();
-    advanceEnemy();
-    nextCard();
-
-    // Show/hide pinyin input based on game mode
-    const mode = getGameMode();
-    if(mode === "type-pinyin"){
-      $("pinyin-input-wrap").style.display = "block";
-      $("canvas").style.display = "none";
-    }else{
-      $("pinyin-input-wrap").style.display = "none";
-      $("canvas").style.display = "block";
-    }
   }
 
-  function renderSlots(chars){
+  function renderSlots(){
+    if (!state.currentCard) return;
+    const chars = currentChars();
     const box = $("slots");
     if(!box){
       setFeedback("No slots found :(", "bad");
       return;
     }
-    if(getGameMode() === "type-pinyin"){
-        box.style.display = "none";
-    }
+
     box.innerHTML = "";
-    box.style.display = "block";
+    box.style.display = "flex";
 
     chars.forEach((ch, i) => {
       const slot = document.createElement("div");
@@ -575,26 +596,60 @@
       if (i < state.currentChar) {
         slot.textContent = ch;
       } else {
-        slot.textContent = ""; // empty instead of __
+        slot.textContent = "";
       }
       box.appendChild(slot);
     });
   }
 
-  // function renderCard(){
-  //   switch(getGameMode()){
-  //     case "paint":
-  //       $("pinyin-text").style.display = "block";
-  //       $("meaning-text").style.display = "block";
-  //       $("target-ch").style.display = "none";
-  //       break;
-  //     case "type-pinyin":
-  //       $("pinyin-text").style.display = "none";
-  //       $("meaning-text").style.display = "none";
-  //       $("target-ch").style.display = "none";
-  //       break;
-  //   }
-  // }
+  // Renders the output you see at the top like a character or pinyin based on settings
+  function renderOutput() {
+    $("example-area").style.display = "none";
+    $("speak-btn").style.display = "none";
+    
+    $("pinyin-text").style.display = "none";
+    $("meaning-text").style.display = "none";
+    $("hanzi-text").style.display = "none";
+
+    const outputType = getOutputSetting();
+    switch(outputType) {
+      case "hanzi":
+        $("hanzi-text").style.display = "block";
+        break;
+      case "pinyin":
+        $("pinyin-text").style.display = "block";
+        $("speak-btn").style.display = "";
+        break;
+      case "meaning":
+        $("meaning-text").style.display = "block";
+        break;
+    }
+  }
+
+  function renderInput() {
+    $("slots").style.display = "none";
+    $("pinyin-input-wrap").style.display = "none";
+    $("canvas").style.display = "none";
+    $("know-skip-wrap").style.display = "none";
+    
+    renderSlots();
+
+    const inputType = getInputSetting();
+    switch(inputType) {
+      case "draw":
+        $("canvas").style.display = "";
+        break;
+      case "type-pinyin":
+        $("pinyin-input-wrap").style.display = "block";
+        break;
+      case "type-character":
+        $("pinyin-input-wrap").style.display = "block";
+        break;
+      case "know-skip":
+        $("know-skip-wrap").style.display = "block";
+        break;
+    }
+  }
 
   function nextCard(){
     //If there are no more words in the queue, we win the game
@@ -612,28 +667,10 @@
     const chars = currentChars();
     $("pinyin-text").textContent = state.currentCard.pinyin;
     $("meaning-text").textContent = state.currentCard.meaning;
-    $("example-area").style.display = "none";
+    $("hanzi-text").textContent = state.currentCard.hanzi;
 
-    if(getGameMode() === "type-pinyin"){
-      //If we are typing pinyin hide the everything execp for target character
-      //Hidden
-      $("pinyin-text").style.display = "none";
-      $("meaning-text").style.display = "none";
-      $("speak-btn").style.display = "none";
-      $("slots").style.display = "none";
-
-      //Shown
-      $("target-ch").style.display = "block";
-      renderSlots(chars);
-      updateTargetBox();
-    }else{
-      //we we are drawing the character, show the pinyin and meaning and hide the character
-      $("pinyin-text").style.display = "block";
-      $("meaning-text").style.display = "block";
-      $("speak-btn").style.display = "";
-      updateTargetBox();
-      renderSlots(chars);
-    }
+    renderOutput()
+    renderInput()
   }
 
   function winGame(){
@@ -700,7 +737,6 @@
     //if there are no enemies we win
     if(state.wordQueue.length > 0){
       advanceEnemy();
-      setTimeout(nextCard, 700);
     } else {
       winGame();
     }
@@ -726,16 +762,17 @@
   function revealAnswer(){
     state.revealedAnswer = true;
 
-    if(getGameMode() === "type-pinyin"){
-      //if we are typing pinyin reveal the meaning and pinyin
-      $("pinyin-text").style.display = "block";
-      $("meaning-text").style.display = "block";
-      $("speak-btn").style.display = "";
-    } else{
-      //If we are drawing the character reveal character wich is done in the updateTargetBox for now
-      if(state.canvas) state.canvas.clear();
-    }
+    $("pinyin-text").style.display = "block";
+    $("meaning-text").style.display = "block";
+    $("hanzi-text").style.display = "block";
+    $("speak-btn").style.display = "";
+
+    if(state.canvas) state.canvas.clear();
     
+    const showExample = $("no-example-mode").checked;
+
+    if(!showExample) return;
+
     // Example sentences
     const exArea = $("example-area");
     if(state.currentCard.exampleChinese){
@@ -746,7 +783,6 @@
     }else{
       exArea.style.display = "none";
     }
-    updateTargetBox();
   }
 
   function handleResults(results){
@@ -760,8 +796,7 @@
       if(state.canvas) state.canvas.clear();
       if(state.currentChar < chars.length){
         //Still more characters in this word stay on same card
-        renderSlots(chars);
-        updateTargetBox();
+        renderSlots();
         setFeedback(`Correct!`, "good");
       } else {
         //Whole word completed
@@ -836,6 +871,26 @@
     return input.trim().toLowerCase().replace(/\s+/g, "");
   }
 
+  function submitAnswer(){
+
+    const inputType = getInputSetting();
+    switch(inputType) {
+      case "draw":
+        submitDrawing();
+        break;
+      case "type-pinyin":
+        checkPinyinGuess();
+        break;
+      case "type-character":
+        console.log("hdwda");
+        checkCharacterGuess();
+        break;
+      case "know-skip":
+        
+        break;
+    }
+  }
+
   // Check the user's pinyin guess against the expected answer, considering tone and no-tone modes
   function checkPinyinGuess() {
     const rawInput = $("pinyin-guess").value;
@@ -856,10 +911,10 @@
     const noToneCheckbox = $("no-tone-mode").checked;
 
     let correct = false;
-    if (!noToneCheckbox) {
-      correct = userNoTone === noToneExpected;
-    } else {
+    if (noToneCheckbox) {
       correct = user === strictExpected || user === looseExpected;
+    } else {
+      correct = userNoTone === noToneExpected;
     }
 
     $("pinyin-guess").value = "";
@@ -879,6 +934,23 @@
     }
   }
 
+  function checkCharacterGuess() {
+    const rawInput = $("pinyin-guess").value;
+
+    let correct = false;
+
+    correct = rawInput === state.currentCard.hanzi;    
+
+    $("pinyin-guess").value = "";
+
+    if (correct) {
+      state.currentChar = currentChars().length;
+      correctGuess();
+    } else {
+      wrongGuess();
+    }
+  }
+
   function setupPinyinEnter() {
     const input = $("pinyin-guess");
     if (!input || input.dataset.enterBound === "1") return;
@@ -891,7 +963,7 @@
         e.preventDefault();          // stops form submit / newline
         if (justSubmitted) return;   // stops double fire on some mobile IMEs
         justSubmitted = true;
-        checkPinyinGuess();
+        submitAnswer()
         setTimeout(() => { justSubmitted = false; }, 250);
       }
     });
@@ -906,6 +978,8 @@
   });
   document.addEventListener("touchend", (e) => {
     if(hasMovedFinger) return;
+    if(getInputSetting() != "draw") return;
+
     if(maxTouches === 2){
       submitDrawing();
     } else if(maxTouches === 3){
@@ -924,12 +998,7 @@
       const tag = e.target.tagName;
       if(tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
       e.preventDefault();
-
-      if(getGameMode() === "type-pinyin"){
-        checkPinyinGuess();
-      }else{
-        submitDrawing();
-      }
+      submitAnswer();
     }
   });
 
@@ -939,6 +1008,8 @@
 
   speechSynthesis.onvoiceschanged = () => getMandarinVoice(); //Refresh voice list when it changes
 
+  $("btn-know").onclick = () => correctGuess();
+  $("btn-dont-know").onclick = () => wrongGuess();
   $("btn-start").onclick = async () => {
     const path = selectedDeckPath();
     $("start-error").textContent = "";
@@ -956,11 +1027,7 @@
   };
   $("btn-restart").onclick = () => startGame();
   $("btn-submit").onclick = () => {
-    if(getGameMode() === "type-pinyin"){
-      checkPinyinGuess();
-    }else{
-      submitDrawing();
-    }
+    submitAnswer();
   } 
   $("btn-clear").onclick = () => state.canvas && state.canvas.clear();
   $("btn-undo").onclick = () => state.canvas && state.canvas.undo();
@@ -970,7 +1037,7 @@
     }
   }
   updateToneCheckboxVisibility();
-  $("game-mode").addEventListener("change", updateToneCheckboxVisibility);
+  $("select-input").addEventListener("change", updateToneCheckboxVisibility);
   setupPinyinEnter();
   initRecognizer();
   </script>
